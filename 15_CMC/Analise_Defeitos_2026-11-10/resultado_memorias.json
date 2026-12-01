@@ -1,0 +1,48 @@
+{
+  "escopo": "Aritmetica local e conferencia da fotografia de SELECTs; sem homologacao de DDL",
+  "casos": [
+    {
+      "caso": "183168_valor_e_quantidade_banco",
+      "obtido": "31.158856",
+      "esperado": "31.158856",
+      "ok": true
+    },
+    {
+      "caso": "183922_codigo_local_omite_bonus",
+      "obtido": "16.666667",
+      "esperado": "16.666667",
+      "ok": true
+    },
+    {
+      "caso": "183922_quantidade_bonus_incluida",
+      "obtido": "17.500000",
+      "esperado": "17.500000",
+      "ok": true
+    },
+    {
+      "caso": "186827_base_fisica_relato",
+      "obtido": "17.000000",
+      "esperado": "17.000000",
+      "ok": true
+    },
+    {
+      "caso": "186827_base_inicial_normalizada",
+      "obtido": "16.500000",
+      "esperado": "16.500000",
+      "ok": true
+    },
+    {
+      "caso": "186827_primeira_compra_ainda_negativa_base_custo",
+      "obtido": "16.500000",
+      "esperado": "16.500000",
+      "ok": true
+    },
+    {
+      "caso": "186827_normalizar_acumulado_nao_resolve",
+      "obtido": "18.000000",
+      "esperado": "18.000000",
+      "ok": true
+    }
+  ],
+  "fotografia_banco_conferida": true
+}

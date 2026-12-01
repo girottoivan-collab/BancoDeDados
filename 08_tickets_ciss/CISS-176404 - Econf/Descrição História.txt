@@ -1,0 +1,33 @@
+Critérios de aceitação / Impacto de Negócio / Segurança e Privacidade
+
+Parametrização Liga/Desliga por Empresa
+
+Configuração (CompanyConfiguration): Adicionar na configuração da empresa o parâmetro de Habilitação do ECONF (Liga/Desliga) e a lista configurável de meios eletrônicos (:MEIOS_ELETRONICOS), sem necessidade de campo de data de ativação.
+
+Interface de Configuração: Expor o controle de habilitação na tela de configuração de empresas do Painel NFC-e.
+
+Respeito ao Parâmetro e Janela de 7 Dias: Garantir que os schedulers de captura (EconfColetorScheduler) e envio (EconfEnvioScheduler) ignorem empresas com o parâmetro desligado e, quando habilitado, capturem apenas as baixas dos últimos 7 dias a partir da data atual (DTPAGAMENTO >= CURRENT DATE - 7 DAYS).
+
+Estrutura de Persistência no DB2
+
+Migration de Tabelas Definitivas: Criar via migration SQL no DB2 a estrutura de guarda definitiva para eventos e pagamentos (reaproveitando NOTA_FISCAL_ELETRONICA_EVENTO / NOTA_FISCAL_ELETRONICA_EVENTO_XML ou criando ECONF_EVENTO / ECONF_EVENTO_XML conforme validação fiscal, acrescida da tabela filha ECONF_EVENTO_PAGAMENTO para armazenar os itens de detPag).
+
+Sincronização MongoDB → DB2 (SynchronizerTaskEconf)
+
+Tarefa de Sincronização: Registrar SynchronizerTaskEconf no SchedulerSynchronizer para ler documentos EconfEvento em estado final (AUTORIZADO, CANCELADO, REJEITADO_DEFINITIVO) com synchronizationDate nulo e gravá-los no DB2 via EJB REQUIRES_NEW.
+
+Re-sincronização de Cancelamentos: Ao autorizar um evento 110751 que altera o evento 110750 original de AUTORIZADO para CANCELADO, zerar o campo synchronizationDate do evento original para que o sincronizador atualize (MERGE) seu status no DB2 e grave o evento de cancelamento.
+
+Política de Retenção e Limpeza:
+
+Remover os documentos pesados de EconfEventoXML no MongoDB após 90 dias da sincronização final, mantendo os metadados resumidos em EconfEvento e utilizando o DB2 como repositório oficial da guarda fiscal.
+
+Remover registros consumidos da staging ECONF_FILA_CAPTURA após 30 dias, preservando obrigatoriamente as linhas OPERACAO = 'B' cujo evento ainda seja passível de estorno/cancelamento.
+
+Descrição
+
+Como administrador do sistema e usuário do ERP (CISSPoder),
+
+quero habilitar ou desabilitar o ECONF por empresa e ter os eventos fiscais definitivos sincronizados de volta no banco DB2,
+
+para controlar a ativação do módulo por filial e manter a guarda fiscal e a rastreabilidade diretamente na base do ERP.

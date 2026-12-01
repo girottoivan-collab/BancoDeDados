@@ -1,0 +1,2263 @@
+{
+  "version": [
+    {
+      "SERVICE_LEVEL": "DB2 v11.5.9.0"
+    }
+  ],
+  "version_seconds": 0.041,
+  "tables": [
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFIG_ATRIBUTO_VALORES",
+      "CARD": 2238,
+      "NPAGES": 61,
+      "STATS_TIME": "2026-06-17 02:10:13.432098"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTAS_VFUTURA",
+      "CARD": 8467,
+      "NPAGES": 95,
+      "STATS_TIME": "2026-06-17 02:10:33.520216"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFIG_ENTIDADE",
+      "CARD": 5415,
+      "NPAGES": 168,
+      "STATS_TIME": "2026-06-17 02:10:49.526028"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "CARD": 8628392,
+      "NPAGES": 616771,
+      "STATS_TIME": "2026-06-17 02:14:34.915056"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "PRODUTO_CUSTO",
+      "CARD": 1551601,
+      "NPAGES": 70710,
+      "STATS_TIME": "2026-06-17 02:17:13.331967"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "CARD": 4577289,
+      "NPAGES": 1143184,
+      "STATS_TIME": "2026-06-17 02:17:50.463340"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "CARD": 5446617,
+      "NPAGES": 1816907,
+      "STATS_TIME": "2026-06-17 02:19:16.177133"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "PRODUTO_GRADE",
+      "CARD": 55992,
+      "NPAGES": 11204,
+      "STATS_TIME": "2026-06-17 02:19:25.573554"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTAS",
+      "CARD": 5833780,
+      "NPAGES": 343155,
+      "STATS_TIME": "2026-06-17 02:19:51.965636"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "CARD": 172243,
+      "NPAGES": 3616,
+      "STATS_TIME": "2026-06-17 02:21:08.293012"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "ESTOQUE_CADASTRO_LOCAL",
+      "CARD": 21,
+      "NPAGES": 1,
+      "STATS_TIME": "2026-06-17 02:25:29.075611"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "CARD": 9510,
+      "NPAGES": 168,
+      "STATS_TIME": "2026-06-17 02:45:35.602832"
+    }
+  ],
+  "tables_seconds": 0.031,
+  "indexes": [
+    {
+      "TABNAME": "CONFIG_ATRIBUTO_VALORES",
+      "INDNAME": "IU_CONFATRIVAL_ATRIEMPSEQ",
+      "UNIQUERULE": "D",
+      "NLEAF": 12,
+      "FULLKEYCARD": 862,
+      "COLNAME": "IDATRIBUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "CONFIG_ATRIBUTO_VALORES",
+      "INDNAME": "IU_CONFATRIVAL_ATRIEMPSEQ",
+      "UNIQUERULE": "D",
+      "NLEAF": 12,
+      "FULLKEYCARD": 862,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "CONFIG_ATRIBUTO_VALORES",
+      "INDNAME": "IU_CONFATRIVAL_ATRIEMPSEQ",
+      "UNIQUERULE": "D",
+      "NLEAF": 12,
+      "FULLKEYCARD": 862,
+      "COLNAME": "NUMSEQUENCIA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "CONFIG_ATRIBUTO_VALORES",
+      "INDNAME": "PK_CONFIG_ATRIBUTOS_VALORES",
+      "UNIQUERULE": "P",
+      "NLEAF": 10,
+      "FULLKEYCARD": 2238,
+      "COLNAME": "IDATRIBUTOVALOR",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "CONFIG_ENTIDADE",
+      "INDNAME": "SQL140117153104990",
+      "UNIQUERULE": "P",
+      "NLEAF": 46,
+      "FULLKEYCARD": 5415,
+      "COLNAME": "ENTIDADE",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "CONFIG_ENTIDADE",
+      "INDNAME": "SQL140117153104990",
+      "UNIQUERULE": "P",
+      "NLEAF": 46,
+      "FULLKEYCARD": 5415,
+      "COLNAME": "CHAVE1",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "CONFIG_ENTIDADE",
+      "INDNAME": "SQL140117153104990",
+      "UNIQUERULE": "P",
+      "NLEAF": 46,
+      "FULLKEYCARD": 5415,
+      "COLNAME": "CHAVE2",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_CADASTRO_LOCAL",
+      "INDNAME": "EST_CAD_LOC_DTA",
+      "UNIQUERULE": "D",
+      "NLEAF": 1,
+      "FULLKEYCARD": 21,
+      "COLNAME": "DTALTERACAO",
+      "COLSEQ": 1,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "ESTOQUE_CADASTRO_LOCAL",
+      "INDNAME": "SQL140117153432260",
+      "UNIQUERULE": "P",
+      "NLEAF": 1,
+      "FULLKEYCARD": 21,
+      "COLNAME": "IDLOCALESTOQUE",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_DSPLE",
+      "UNIQUERULE": "D",
+      "NLEAF": 76047,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 1,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_DSPLE",
+      "UNIQUERULE": "D",
+      "NLEAF": 76047,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_DSPLE",
+      "UNIQUERULE": "D",
+      "NLEAF": 76047,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_DSPLE",
+      "UNIQUERULE": "D",
+      "NLEAF": 76047,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDLOCALESTOQUE",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_DSPLE",
+      "UNIQUERULE": "D",
+      "NLEAF": 76047,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_GIRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 91243,
+      "FULLKEYCARD": 8529122,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_GIRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 91243,
+      "FULLKEYCARD": 8529122,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_GIRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 91243,
+      "FULLKEYCARD": 8529122,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_GIRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 91243,
+      "FULLKEYCARD": 8529122,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_GIRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 91243,
+      "FULLKEYCARD": 8529122,
+      "COLNAME": "QTDGIRO",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_LDPS",
+      "UNIQUERULE": "D",
+      "NLEAF": 76348,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDLOCALESTOQUE",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_LDPS",
+      "UNIQUERULE": "D",
+      "NLEAF": 76348,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_LDPS",
+      "UNIQUERULE": "D",
+      "NLEAF": 76348,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_LDPS",
+      "UNIQUERULE": "D",
+      "NLEAF": 76348,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "EST_SIN_LDPS",
+      "UNIQUERULE": "D",
+      "NLEAF": 76348,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "ESTSIT_EDPS",
+      "UNIQUERULE": "D",
+      "NLEAF": 65644,
+      "FULLKEYCARD": 8489659,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "ESTSIT_EDPS",
+      "UNIQUERULE": "D",
+      "NLEAF": 65644,
+      "FULLKEYCARD": 8489659,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 2,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "ESTSIT_EDPS",
+      "UNIQUERULE": "D",
+      "NLEAF": 65644,
+      "FULLKEYCARD": 8489659,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "ESTSIT_EDPS",
+      "UNIQUERULE": "D",
+      "NLEAF": 65644,
+      "FULLKEYCARD": 8489659,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "SQL140117154350000",
+      "UNIQUERULE": "P",
+      "NLEAF": 83318,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "SQL140117154350000",
+      "UNIQUERULE": "P",
+      "NLEAF": 83318,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "SQL140117154350000",
+      "UNIQUERULE": "P",
+      "NLEAF": 83318,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDLOCALESTOQUE",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "SQL140117154350000",
+      "UNIQUERULE": "P",
+      "NLEAF": 83318,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "ESTOQUE_SINTETICO",
+      "INDNAME": "SQL140117154350000",
+      "UNIQUERULE": "P",
+      "NLEAF": 83318,
+      "FULLKEYCARD": 8628392,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_DSPE",
+      "UNIQUERULE": "D",
+      "NLEAF": 51832,
+      "FULLKEYCARD": 5446549,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 1,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_DSPE",
+      "UNIQUERULE": "D",
+      "NLEAF": 51832,
+      "FULLKEYCARD": 5446549,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_DSPE",
+      "UNIQUERULE": "D",
+      "NLEAF": 51832,
+      "FULLKEYCARD": 5446549,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_DSPE",
+      "UNIQUERULE": "D",
+      "NLEAF": 51832,
+      "FULLKEYCARD": 5446549,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_IDEDTM",
+      "UNIQUERULE": "D",
+      "NLEAF": 38435,
+      "FULLKEYCARD": 5274232,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_IDEDTM",
+      "UNIQUERULE": "D",
+      "NLEAF": 38435,
+      "FULLKEYCARD": 5274232,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_IDP",
+      "UNIQUERULE": "D",
+      "NLEAF": 15911,
+      "FULLKEYCARD": 1127137,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_IDP",
+      "UNIQUERULE": "D",
+      "NLEAF": 15911,
+      "FULLKEYCARD": 1127137,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_ORM",
+      "UNIQUERULE": "D",
+      "NLEAF": 18292,
+      "FULLKEYCARD": 1127137,
+      "COLNAME": "ORIGEMMOVIMENTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_ORM",
+      "UNIQUERULE": "D",
+      "NLEAF": 18292,
+      "FULLKEYCARD": 1127137,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_ORM",
+      "UNIQUERULE": "D",
+      "NLEAF": 18292,
+      "FULLKEYCARD": 1127137,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_PDSBPDTOMQT",
+      "UNIQUERULE": "D",
+      "NLEAF": 79643,
+      "FULLKEYCARD": 5446586,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_PDSBPDTOMQT",
+      "UNIQUERULE": "D",
+      "NLEAF": 79643,
+      "FULLKEYCARD": 5446586,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_PDSBPDTOMQT",
+      "UNIQUERULE": "D",
+      "NLEAF": 79643,
+      "FULLKEYCARD": 5446586,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_PDSBPDTOMQT",
+      "UNIQUERULE": "D",
+      "NLEAF": 79643,
+      "FULLKEYCARD": 5446586,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_PDSBPDTOMQT",
+      "UNIQUERULE": "D",
+      "NLEAF": 79643,
+      "FULLKEYCARD": 5446586,
+      "COLNAME": "ORIGEMMOVIMENTO",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_PDSBPDTOMQT",
+      "UNIQUERULE": "D",
+      "NLEAF": 79643,
+      "FULLKEYCARD": 5446586,
+      "COLNAME": "QTDPRODUTO",
+      "COLSEQ": 6,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_UFLASTC",
+      "UNIQUERULE": "D",
+      "NLEAF": 59866,
+      "FULLKEYCARD": 5446549,
+      "COLNAME": "FLAGALTEROUCUSTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_UFLASTC",
+      "UNIQUERULE": "D",
+      "NLEAF": 59866,
+      "FULLKEYCARD": 5446549,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_UFLASTC",
+      "UNIQUERULE": "D",
+      "NLEAF": 59866,
+      "FULLKEYCARD": 5446549,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_UFLASTC",
+      "UNIQUERULE": "D",
+      "NLEAF": 59866,
+      "FULLKEYCARD": 5446549,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "MOV_CUS_UFLASTC",
+      "UNIQUERULE": "D",
+      "NLEAF": 59866,
+      "FULLKEYCARD": 5446549,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 5,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "SQL140117154424870",
+      "UNIQUERULE": "P",
+      "NLEAF": 49196,
+      "FULLKEYCARD": 5446617,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "SQL140117154424870",
+      "UNIQUERULE": "P",
+      "NLEAF": 49196,
+      "FULLKEYCARD": 5446617,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "SQL140117154424870",
+      "UNIQUERULE": "P",
+      "NLEAF": 49196,
+      "FULLKEYCARD": 5446617,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "SQL140117154424870",
+      "UNIQUERULE": "P",
+      "NLEAF": 49196,
+      "FULLKEYCARD": 5446617,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "MOVIMENTO_CUSTO",
+      "INDNAME": "SQL140117154424870",
+      "UNIQUERULE": "P",
+      "NLEAF": 49196,
+      "FULLKEYCARD": 5446617,
+      "COLNAME": "NUMSEQUENCIA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_CLIFORDTM",
+      "UNIQUERULE": "D",
+      "NLEAF": 41337,
+      "FULLKEYCARD": 4667213,
+      "COLNAME": "IDCLIFOR",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_CLIFORDTM",
+      "UNIQUERULE": "D",
+      "NLEAF": 41337,
+      "FULLKEYCARD": 4667213,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 2,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTAS_ENMSNPN",
+      "UNIQUERULE": "D",
+      "NLEAF": 75478,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTAS_ENMSNPN",
+      "UNIQUERULE": "D",
+      "NLEAF": 75478,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "FLAGNOTACANCEL",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTAS_ENMSNPN",
+      "UNIQUERULE": "D",
+      "NLEAF": 75478,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "FLAGMOVFISCAL",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTAS_ENMSNPN",
+      "UNIQUERULE": "D",
+      "NLEAF": 75478,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "FLAGMOVPISCOFINS",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTAS_ENMSNPN",
+      "UNIQUERULE": "D",
+      "NLEAF": 75478,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "MODELO",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTAS_ENMSNPN",
+      "UNIQUERULE": "D",
+      "NLEAF": 75478,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "SERIENOTA",
+      "COLSEQ": 6,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTAS_ENMSNPN",
+      "UNIQUERULE": "D",
+      "NLEAF": 75478,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "NUMSEQUENCIA",
+      "COLSEQ": 7,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTAS_ENMSNPN",
+      "UNIQUERULE": "D",
+      "NLEAF": 75478,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 8,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTAS_ENMSNPN",
+      "UNIQUERULE": "D",
+      "NLEAF": 75478,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "NUMNOTA",
+      "COLSEQ": 9,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTEMPPLANICONCI",
+      "UNIQUERULE": "D",
+      "NLEAF": 16291,
+      "FULLKEYCARD": 664595,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IDX_NOTEMPPLANICONCI",
+      "UNIQUERULE": "D",
+      "NLEAF": 16291,
+      "FULLKEYCARD": 664595,
+      "COLNAME": "IDPLANILHACONCILIACAO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IE_DBA_NOTAS_IMFNII",
+      "UNIQUERULE": "D",
+      "NLEAF": 64343,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDCAIXA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IE_DBA_NOTAS_IMFNII",
+      "UNIQUERULE": "D",
+      "NLEAF": 64343,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "MODELO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IE_DBA_NOTAS_IMFNII",
+      "UNIQUERULE": "D",
+      "NLEAF": 64343,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "FLAGMOVFISCAL",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IE_DBA_NOTAS_IMFNII",
+      "UNIQUERULE": "D",
+      "NLEAF": 64343,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "NUMNOTA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IE_DBA_NOTAS_IMFNII",
+      "UNIQUERULE": "D",
+      "NLEAF": 64343,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IE_DBA_NOTAS_IMFNII",
+      "UNIQUERULE": "D",
+      "NLEAF": 64343,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 6,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "IX_NOTADTALTERA",
+      "UNIQUERULE": "D",
+      "NLEAF": 37511,
+      "FULLKEYCARD": 4851340,
+      "COLNAME": "DTALTERACAO",
+      "COLSEQ": 1,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CNSFEI",
+      "UNIQUERULE": "D",
+      "NLEAF": 63749,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDCLIFOR",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CNSFEI",
+      "UNIQUERULE": "D",
+      "NLEAF": 63749,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "NUMNOTA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CNSFEI",
+      "UNIQUERULE": "D",
+      "NLEAF": 63749,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "SERIENOTA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CNSFEI",
+      "UNIQUERULE": "D",
+      "NLEAF": 63749,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "FLAGNOTACANCEL",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CNSFEI",
+      "UNIQUERULE": "D",
+      "NLEAF": 63749,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CNSFEI",
+      "UNIQUERULE": "D",
+      "NLEAF": 63749,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 6,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CUPCXPLACLIEMP",
+      "UNIQUERULE": "D",
+      "NLEAF": 61434,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "NUMCUPOMFISCAL",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CUPCXPLACLIEMP",
+      "UNIQUERULE": "D",
+      "NLEAF": 61434,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDCAIXA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CUPCXPLACLIEMP",
+      "UNIQUERULE": "D",
+      "NLEAF": 61434,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CUPCXPLACLIEMP",
+      "UNIQUERULE": "D",
+      "NLEAF": 61434,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDCLIFOR",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_CUPCXPLACLIEMP",
+      "UNIQUERULE": "D",
+      "NLEAF": 61434,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_DTM",
+      "UNIQUERULE": "D",
+      "NLEAF": 31990,
+      "FULLKEYCARD": 4484595,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 1,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_ENSTFCN",
+      "UNIQUERULE": "U",
+      "NLEAF": 82610,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_ENSTFCN",
+      "UNIQUERULE": "U",
+      "NLEAF": 82610,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "NUMNOTA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_ENSTFCN",
+      "UNIQUERULE": "U",
+      "NLEAF": 82610,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "SERIENOTA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_ENSTFCN",
+      "UNIQUERULE": "U",
+      "NLEAF": 82610,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "FLAGNOTAPROPRIA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_ENSTFCN",
+      "UNIQUERULE": "U",
+      "NLEAF": 82610,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDCAIXA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_ENSTFCN",
+      "UNIQUERULE": "U",
+      "NLEAF": 82610,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "NUMCUPOMFISCAL",
+      "COLSEQ": 6,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_ENSTFCN",
+      "UNIQUERULE": "U",
+      "NLEAF": 82610,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "NUMSEQUENCIA",
+      "COLSEQ": 7,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_ENSTFCN",
+      "UNIQUERULE": "U",
+      "NLEAF": 82610,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "MODELO",
+      "COLSEQ": 8,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_IDETIPIDC",
+      "UNIQUERULE": "D",
+      "NLEAF": 13785,
+      "FULLKEYCARD": 47,
+      "COLNAME": "IDCAIXA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_IDETIPIDC",
+      "UNIQUERULE": "D",
+      "NLEAF": 13785,
+      "FULLKEYCARD": 47,
+      "COLNAME": "TIPONOTAFISCAL",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_IDETIPIDC",
+      "UNIQUERULE": "D",
+      "NLEAF": 13785,
+      "FULLKEYCARD": 47,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_IDP",
+      "UNIQUERULE": "D",
+      "NLEAF": 45721,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_IDP",
+      "UNIQUERULE": "D",
+      "NLEAF": 45721,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 2,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_NOTCANEMPPLAN",
+      "UNIQUERULE": "D",
+      "NLEAF": 35856,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "FLAGNOTACANCEL",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_NOTCANEMPPLAN",
+      "UNIQUERULE": "D",
+      "NLEAF": 35856,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_NOTCANEMPPLAN",
+      "UNIQUERULE": "D",
+      "NLEAF": 35856,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_NUMSER",
+      "UNIQUERULE": "D",
+      "NLEAF": 30031,
+      "FULLKEYCARD": 3621072,
+      "COLNAME": "NUMNOTA",
+      "COLSEQ": 1,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_NUMSER",
+      "UNIQUERULE": "D",
+      "NLEAF": 30031,
+      "FULLKEYCARD": 3621072,
+      "COLNAME": "SERIENOTA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_TIPOORIGEXT",
+      "UNIQUERULE": "D",
+      "NLEAF": 13156,
+      "FULLKEYCARD": 5,
+      "COLNAME": "TIPOORIGEMEXTERNA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_TIPSER",
+      "UNIQUERULE": "D",
+      "NLEAF": 14110,
+      "FULLKEYCARD": 244,
+      "COLNAME": "TIPONOTAFISCAL",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "NOT_TIPSER",
+      "UNIQUERULE": "D",
+      "NLEAF": 14110,
+      "FULLKEYCARD": 244,
+      "COLNAME": "SERIENOTA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "SQL140117154414920",
+      "UNIQUERULE": "P",
+      "NLEAF": 33343,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS",
+      "INDNAME": "SQL140117154414920",
+      "UNIQUERULE": "P",
+      "NLEAF": 33343,
+      "FULLKEYCARD": 5833780,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "NOT_DEV_IDP",
+      "UNIQUERULE": "D",
+      "NLEAF": 557,
+      "FULLKEYCARD": 88225,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "NOT_DEV_IDPD",
+      "UNIQUERULE": "D",
+      "NLEAF": 556,
+      "FULLKEYCARD": 84078,
+      "COLNAME": "IDPLANILHADEVOLUCAO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "NOT_DEV_IDSIDPR",
+      "UNIQUERULE": "D",
+      "NLEAF": 469,
+      "FULLKEYCARD": 21364,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "NOT_DEV_IDSIDPR",
+      "UNIQUERULE": "D",
+      "NLEAF": 469,
+      "FULLKEYCARD": 21364,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "NOT_DEV_PLAPROSUB",
+      "UNIQUERULE": "D",
+      "NLEAF": 1048,
+      "FULLKEYCARD": 153240,
+      "COLNAME": "IDPLANILHADEVOLUCAO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "NOT_DEV_PLAPROSUB",
+      "UNIQUERULE": "D",
+      "NLEAF": 1048,
+      "FULLKEYCARD": 153240,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "NOT_DEV_PLAPROSUB",
+      "UNIQUERULE": "D",
+      "NLEAF": 1048,
+      "FULLKEYCARD": 153240,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "SQL140117153108130",
+      "UNIQUERULE": "P",
+      "NLEAF": 1567,
+      "FULLKEYCARD": 172243,
+      "COLNAME": "IDCLIFOR",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "SQL140117153108130",
+      "UNIQUERULE": "P",
+      "NLEAF": 1567,
+      "FULLKEYCARD": 172243,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "SQL140117153108130",
+      "UNIQUERULE": "P",
+      "NLEAF": 1567,
+      "FULLKEYCARD": 172243,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "SQL140117153108130",
+      "UNIQUERULE": "P",
+      "NLEAF": 1567,
+      "FULLKEYCARD": 172243,
+      "COLNAME": "IDPLANILHADEVOLUCAO",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_DEVOLUCAO",
+      "INDNAME": "SQL140117153108130",
+      "UNIQUERULE": "P",
+      "NLEAF": 1567,
+      "FULLKEYCARD": 172243,
+      "COLNAME": "NUMSEQUENCIADEVOLUCAO",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "IDX_NES_DTEXT",
+      "UNIQUERULE": "D",
+      "NLEAF": 10818,
+      "FULLKEYCARD": 4,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "IDX_NES_DTEXT",
+      "UNIQUERULE": "D",
+      "NLEAF": 10818,
+      "FULLKEYCARD": 4,
+      "COLNAME": "SITUACAOEXTEMPORANEA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "IDX_NES_DTEXT",
+      "UNIQUERULE": "D",
+      "NLEAF": 10818,
+      "FULLKEYCARD": 4,
+      "COLNAME": "DTEXTEMPORANEA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "IDX_NOTENSAI_EUFDM",
+      "UNIQUERULE": "D",
+      "NLEAF": 11249,
+      "FULLKEYCARD": 82623,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "IDX_NOTENSAI_EUFDM",
+      "UNIQUERULE": "D",
+      "NLEAF": 11249,
+      "FULLKEYCARD": 82623,
+      "COLNAME": "UF",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "IDX_NOTENSAI_EUFDM",
+      "UNIQUERULE": "D",
+      "NLEAF": 11249,
+      "FULLKEYCARD": 82623,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOT_ENT_SAI_DTE",
+      "UNIQUERULE": "D",
+      "NLEAF": 10613,
+      "FULLKEYCARD": 4206,
+      "COLNAME": "DTEMISSAO",
+      "COLSEQ": 1,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOT_ENT_SAI_DTMIDE",
+      "UNIQUERULE": "D",
+      "NLEAF": 10585,
+      "FULLKEYCARD": 11404,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 1,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOT_ENT_SAI_DTMIDE",
+      "UNIQUERULE": "D",
+      "NLEAF": 10585,
+      "FULLKEYCARD": 11404,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOT_ENT_SAI_IDP",
+      "UNIQUERULE": "D",
+      "NLEAF": 20791,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOT_ENT_SAI_PDOE",
+      "UNIQUERULE": "D",
+      "NLEAF": 37447,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOT_ENT_SAI_PDOE",
+      "UNIQUERULE": "D",
+      "NLEAF": 37447,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOT_ENT_SAI_PDOE",
+      "UNIQUERULE": "D",
+      "NLEAF": 37447,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDOPERACAO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOT_ENT_SAI_PDOE",
+      "UNIQUERULE": "D",
+      "NLEAF": 37447,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOTENSAI_CLIENT",
+      "UNIQUERULE": "D",
+      "NLEAF": 11939,
+      "FULLKEYCARD": 270724,
+      "COLNAME": "IDCLIFORENTREGA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "NOTENTSAI_DTM",
+      "UNIQUERULE": "D",
+      "NLEAF": 10622,
+      "FULLKEYCARD": 3968,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "PISCOF_0150_NES1",
+      "UNIQUERULE": "D",
+      "NLEAF": 43001,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "UF",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "PISCOF_0150_NES1",
+      "UNIQUERULE": "D",
+      "NLEAF": 43001,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "PISCOF_0150_NES1",
+      "UNIQUERULE": "D",
+      "NLEAF": 43001,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDOPERACAO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "PISCOF_0150_NES1",
+      "UNIQUERULE": "D",
+      "NLEAF": 43001,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "PISCOF_0150_NES1",
+      "UNIQUERULE": "D",
+      "NLEAF": 43001,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "PISCOF_0150_NES2",
+      "UNIQUERULE": "D",
+      "NLEAF": 37697,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDOPERACAO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "PISCOF_0150_NES2",
+      "UNIQUERULE": "D",
+      "NLEAF": 37697,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "PISCOF_0150_NES2",
+      "UNIQUERULE": "D",
+      "NLEAF": 37697,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "PISCOF_0150_NES2",
+      "UNIQUERULE": "D",
+      "NLEAF": 37697,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "SQL140117154411610",
+      "UNIQUERULE": "P",
+      "NLEAF": 27007,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_ENTRADA_SAIDA",
+      "INDNAME": "SQL140117154411610",
+      "UNIQUERULE": "P",
+      "NLEAF": 27007,
+      "FULLKEYCARD": 4577289,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "NOT_REM_VFU_IDP",
+      "UNIQUERULE": "D",
+      "NLEAF": 23,
+      "FULLKEYCARD": 314,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "NOT_REM_VFU_SPE",
+      "UNIQUERULE": "D",
+      "NLEAF": 40,
+      "FULLKEYCARD": 2759,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "NOT_REM_VFU_SPE",
+      "UNIQUERULE": "D",
+      "NLEAF": 40,
+      "FULLKEYCARD": 2759,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "NOT_REM_VFU_SPE",
+      "UNIQUERULE": "D",
+      "NLEAF": 40,
+      "FULLKEYCARD": 2759,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "SQL140117152625040",
+      "UNIQUERULE": "P",
+      "NLEAF": 126,
+      "FULLKEYCARD": 9510,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "SQL140117152625040",
+      "UNIQUERULE": "P",
+      "NLEAF": 126,
+      "FULLKEYCARD": 9510,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "SQL140117152625040",
+      "UNIQUERULE": "P",
+      "NLEAF": 126,
+      "FULLKEYCARD": 9510,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "SQL140117152625040",
+      "UNIQUERULE": "P",
+      "NLEAF": 126,
+      "FULLKEYCARD": 9510,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "SQL140117152625040",
+      "UNIQUERULE": "P",
+      "NLEAF": 126,
+      "FULLKEYCARD": 9510,
+      "COLNAME": "NUMNOTAREMESSA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "SQL140117152625040",
+      "UNIQUERULE": "P",
+      "NLEAF": 126,
+      "FULLKEYCARD": 9510,
+      "COLNAME": "SERIENOTAREMESSA",
+      "COLSEQ": 6,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_REMESSA_VFUTURA",
+      "INDNAME": "SQL140117152625040",
+      "UNIQUERULE": "P",
+      "NLEAF": 126,
+      "FULLKEYCARD": 9510,
+      "COLNAME": "NUMSEQUENCIA",
+      "COLSEQ": 7,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "IX_NOTVFUT_ENTREPRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 99,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "FLAGENTREGUE",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "IX_NOTVFUT_ENTREPRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 99,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "IX_NOTVFUT_ENTREPRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 99,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "IX_NOTVFUT_ENTREPRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 99,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "IX_NOTVFUT_ENTREPRO",
+      "UNIQUERULE": "D",
+      "NLEAF": 99,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "IX_NOTVFUT_PROEMPPLA",
+      "UNIQUERULE": "D",
+      "NLEAF": 82,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "IX_NOTVFUT_PROEMPPLA",
+      "UNIQUERULE": "D",
+      "NLEAF": 82,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "IX_NOTVFUT_PROEMPPLA",
+      "UNIQUERULE": "D",
+      "NLEAF": 82,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "IX_NOTVFUT_PROEMPPLA",
+      "UNIQUERULE": "D",
+      "NLEAF": 82,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "NOT_VFU_IDP",
+      "UNIQUERULE": "D",
+      "NLEAF": 20,
+      "FULLKEYCARD": 324,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "NOT_VFU_IDSIDPIDE",
+      "UNIQUERULE": "D",
+      "NLEAF": 35,
+      "FULLKEYCARD": 2960,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "NOT_VFU_IDSIDPIDE",
+      "UNIQUERULE": "D",
+      "NLEAF": 35,
+      "FULLKEYCARD": 2960,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "NOT_VFU_IDSIDPIDE",
+      "UNIQUERULE": "D",
+      "NLEAF": 35,
+      "FULLKEYCARD": 2960,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "SQL140117152755620",
+      "UNIQUERULE": "P",
+      "NLEAF": 96,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "SQL140117152755620",
+      "UNIQUERULE": "P",
+      "NLEAF": 96,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "SQL140117152755620",
+      "UNIQUERULE": "P",
+      "NLEAF": 96,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "SQL140117152755620",
+      "UNIQUERULE": "P",
+      "NLEAF": 96,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "NOTAS_VFUTURA",
+      "INDNAME": "SQL140117152755620",
+      "UNIQUERULE": "P",
+      "NLEAF": 96,
+      "FULLKEYCARD": 8467,
+      "COLNAME": "NUMSEQUENCIA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "PROCUS_DTEM",
+      "UNIQUERULE": "D",
+      "NLEAF": 10484,
+      "FULLKEYCARD": 1407337,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "PROCUS_DTEM",
+      "UNIQUERULE": "D",
+      "NLEAF": 10484,
+      "FULLKEYCARD": 1407337,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "PROCUS_EPSD",
+      "UNIQUERULE": "D",
+      "NLEAF": 15407,
+      "FULLKEYCARD": 1551586,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "PROCUS_EPSD",
+      "UNIQUERULE": "D",
+      "NLEAF": 15407,
+      "FULLKEYCARD": 1551586,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "PROCUS_EPSD",
+      "UNIQUERULE": "D",
+      "NLEAF": 15407,
+      "FULLKEYCARD": 1551586,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "PROCUS_EPSD",
+      "UNIQUERULE": "D",
+      "NLEAF": 15407,
+      "FULLKEYCARD": 1551586,
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 4,
+      "COLORDER": "D"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "SQL140117154408690",
+      "UNIQUERULE": "P",
+      "NLEAF": 13847,
+      "FULLKEYCARD": 1551601,
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "SQL140117154408690",
+      "UNIQUERULE": "P",
+      "NLEAF": 13847,
+      "FULLKEYCARD": 1551601,
+      "COLNAME": "IDPLANILHA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "SQL140117154408690",
+      "UNIQUERULE": "P",
+      "NLEAF": 13847,
+      "FULLKEYCARD": 1551601,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "SQL140117154408690",
+      "UNIQUERULE": "P",
+      "NLEAF": 13847,
+      "FULLKEYCARD": 1551601,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_CUSTO",
+      "INDNAME": "SQL140117154408690",
+      "UNIQUERULE": "P",
+      "NLEAF": 13847,
+      "FULLKEYCARD": 1551601,
+      "COLNAME": "NUMSEQUENCIA",
+      "COLSEQ": 5,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "IDX_PRODUTO_NSU",
+      "UNIQUERULE": "D",
+      "NLEAF": 122,
+      "FULLKEYCARD": 1,
+      "COLNAME": "NSU",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "IU_PROGRA_IDSUB",
+      "UNIQUERULE": "U",
+      "NLEAF": 239,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "IX_PROGRADE",
+      "UNIQUERULE": "D",
+      "NLEAF": 439,
+      "FULLKEYCARD": 54634,
+      "COLNAME": "CODBAR",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_CADPRECO",
+      "UNIQUERULE": "D",
+      "NLEAF": 125,
+      "FULLKEYCARD": 1,
+      "COLNAME": "IDCADEIAPRECO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_CODBAR",
+      "UNIQUERULE": "U",
+      "NLEAF": 325,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDCODBARPROD",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_DTALTERA",
+      "UNIQUERULE": "D",
+      "NLEAF": 1094,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "DTALTERACAO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_IDPIDSIDSU",
+      "UNIQUERULE": "U",
+      "NLEAF": 383,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_IDPIDSIDSU",
+      "UNIQUERULE": "U",
+      "NLEAF": 383,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_IDPIDSIDSU",
+      "UNIQUERULE": "U",
+      "NLEAF": 383,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDSUBPRODUTOEXTERNO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_IDSIDPGRCE",
+      "UNIQUERULE": "D",
+      "NLEAF": 398,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_IDSIDPGRCE",
+      "UNIQUERULE": "D",
+      "NLEAF": 398,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_IDSIDPGRCE",
+      "UNIQUERULE": "D",
+      "NLEAF": 398,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "FLAGTRIBUTAGRUPOCENARIO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_IDSIDPGRCE",
+      "UNIQUERULE": "D",
+      "NLEAF": 398,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDGRUPOCENARIOFISCAL",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_SUBD",
+      "UNIQUERULE": "D",
+      "NLEAF": 142,
+      "FULLKEYCARD": 1550,
+      "COLNAME": "SUBDESCRICAO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_UNQ01",
+      "UNIQUERULE": "U",
+      "NLEAF": 476,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_UNQ01",
+      "UNIQUERULE": "U",
+      "NLEAF": 476,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "PRO_GRA_UNQ01",
+      "UNIQUERULE": "U",
+      "NLEAF": 476,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "DTALTERACAO",
+      "COLSEQ": 3,
+      "COLORDER": "I"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "SQL140117153808010",
+      "UNIQUERULE": "P",
+      "NLEAF": 303,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "TABNAME": "PRODUTO_GRADE",
+      "INDNAME": "SQL140117153808010",
+      "UNIQUERULE": "P",
+      "NLEAF": 303,
+      "FULLKEYCARD": 55992,
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    }
+  ],
+  "indexes_seconds": 0.064,
+  "routines": [
+    {
+      "ROUTINESCHEMA": "DBA     ",
+      "ROUTINENAME": "UF_BUSCACUSTOMEDIO",
+      "SPECIFICNAME": "SQL260908112427262",
+      "LANGUAGE": "SQL     ",
+      "DETERMINISTIC": "Y",
+      "EXTERNAL_ACTION": "E",
+      "TEXT": "CREATE OR REPLACE FUNCTION DBA.UF_BUSCACUSTOMEDIO (\r\n    @EMPRESA        INTEGER,\r\n    @PRODUTO        INTEGER,\r\n    @SUBPRODUTO     INTEGER,\r\n    @LOCALESTOQUE   INTEGER,\r\n    @MOVIMENTO      DATE\r\n)\r\nRETURNS NUMERIC(15,6)\r\nLANGUAGE SQL\r\nREADS SQL DATA\r\nDETERMINISTIC\r\nBEGIN ATOMIC\r\n    DECLARE LDE_CUSTOMEDIO          DECIMAL(15,6);\r\n    DECLARE LI_TIPOCUSTO            INTEGER;\r\n    DECLARE LC_CUSTOMEDIOREPLICADO  CHAR(1);   /* DB2 NAO ACEITA BOOLEAN EM FUNCOES... DISPARA ERRO SQLSTATE 428H2. VAI ENTENDER... */\r\n\r\n    SET LC_CUSTOMEDIOREPLICADO = DBA.UF_GET_CUSTO_REPLICADO(@EMPRESA,@MOVIMENTO);\r\n\r\n    -- 1-Local de estoque com custo m\u00e9dio maior que 0\r\n    -- 2-Local de estoque com custo m\u00e9dio e quantidade em estoque maior que 0\r\n    -- 3-Local de estoque com quantidade em estoque maior que 0\r\n    -- 4-Considerar o saldo inicial como 0 do local de estoque caso negativo\r\n    SET LI_TIPOCUSTO = ( SELECT IDTIPOCUSTO\r\n                         FROM   DBA.CONFIG_ESCRITURACAO_FISCAL\r\n                         WHERE  IDEMPRESA = @EMPRESA );\r\n\r\n    --\r\n    -- HABILITADO: Custo medio replicado para locais da mesma empresa\r\n    --\r\n    IF LC_CUSTOMEDIOREPLICADO = 'T' THEN\r\n        -- CUSTO MEDIO REPLICADO, IGNORA LOCAL DE ESTOQUE EM TODAS AS CONDICOES\r\n        SET LDE_CUSTOMEDIO = (\r\n            SELECT\r\n                MAX(CME.VALCUSTOMEDIO)\r\n            FROM\r\n                DBA.CUSTO_MEDIO_EMPRESA AS CME\r\n            WHERE\r\n                CME.IDEMPRESA       = @EMPRESA      AND\r\n                CME.IDPRODUTO       = @PRODUTO      AND\r\n                CME.IDSUBPRODUTO    = @SUBPRODUTO   AND\r\n                CME.DTMOVIMENTO     = (\r\n                    SELECT\r\n                        MAX(CME2.DTMOVIMENTO)\r\n                    FROM\r\n                        DBA.CUSTO_MEDIO_EMPRESA AS CME2\r\n                    WHERE\r\n                        CME2.IDEMPRESA       = @EMPRESA      AND\r\n                        CME2.IDPRODUTO       = @PRODUTO      AND\r\n                        CME2.IDSUBPRODUTO    = @SUBPRODUTO   AND\r\n                        CME2.DTMOVIMENTO    <= @MOVIMENTO\r\n                )\r\n        );\r\n\r\n        SET LDE_CUSTOMEDIO = COALESCE(LDE_CUSTOMEDIO,0);\r\n\r\n        IF LDE_CUSTOMEDIO <= 0 THEN\r\n            --\r\n            -- 1-Local de estoque com custo m\u00e9dio maior que 0\r\n            --\r\n            IF LI_TIPOCUSTO = 1 THEN\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        CASE\r\n                            WHEN(SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) > 0 THEN\r\n                                CASE\r\n                                    WHEN SUM(ESTOQUE.VALSALDOINICIAL) = 0 AND SUM(ESTOQUE.QTDSALDOINICIAL) < 0 THEN\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                    ELSE\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                END\r\n                            ELSE\r\n                                CAST(0 AS DECIMAL(15,6))\r\n                        END AS CUSTOMEDIO\r\n                    FROM\r\n                        (\r\n                        SELECT\r\n                            V0.QTDATUALESTOQUE,\r\n                            V0.VALATUALESTOQUE,\r\n                            V0.QTDSALDOINICIAL,\r\n                            V0.QTDENTRAESTOQUE,\r\n                            V0.QTDAJUSTEBALANCO,\r\n                            V0.VALSALDOINICIAL,\r\n                            V0.VALENTRAESTOQUE,\r\n                            V0.VALAJUSTEBALANCO,\r\n                            ROW_NUMBER() OVER(\r\n                                PARTITION BY\r\n                                    COALESCE(V0.IDEMPRESAPROPRIETARIA, V0.IDEMPRESA),\r\n                                    V0.IDPRODUTO,\r\n                                    V0.IDSUBPRODUTO\r\n                                ORDER BY\r\n                                    V0.DTMOVIMENTO DESC\r\n                            ) AS LINHA\r\n                         FROM\r\n                            (\r\n                            SELECT\r\n                                ECL.IDEMPRESAPROPRIETARIA,\r\n                                ES.IDEMPRESA,\r\n                                ES.IDPRODUTO,\r\n                                ES.IDSUBPRODUTO,\r\n                                ES.DTMOVIMENTO,\r\n                                SUM(ES.QTDATUALESTOQUE) AS QTDATUALESTOQUE,\r\n                                SUM(ES.VALATUALESTOQUE) AS VALATUALESTOQUE,\r\n                                SUM(ES.QTDSALDOINICIAL) AS QTDSALDOINICIAL,\r\n                                SUM(ES.QTDENTRAESTOQUE) AS QTDENTRAESTOQUE,\r\n                                SUM(ES.QTDAJUSTEBALANCO) AS QTDAJUSTEBALANCO,\r\n                                SUM(ES.VALSALDOINICIAL) AS VALSALDOINICIAL,\r\n                                SUM(ES.VALENTRAESTOQUE) AS VALENTRAESTOQUE,\r\n                                SUM(ES.VALAJUSTEBALANCO) AS VALAJUSTEBALANCO\r\n                             FROM\r\n                                DBA.ESTOQUE_SINTETICO AS ES\r\n                             JOIN\r\n                                DBA.ESTOQUE_CADASTRO_LOCAL ECL\r\n                                    ON ( ES.IDLOCALESTOQUE = ECL.IDLOCALESTOQUE )\r\n                             WHERE\r\n                                LI_TIPOCUSTO = 1 AND\r\n                                COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA) = @EMPRESA AND\r\n                                ES.IDPRODUTO    = @PRODUTO AND\r\n                                ES.IDSUBPRODUTO = @SUBPRODUTO AND\r\n                                ES.DTMOVIMENTO <= @MOVIMENTO AND\r\n                                COALESCE(ECL.FLAGESTOQUETERCEIROS,'F') = 'F'\r\n\r\n                            GROUP BY\r\n                                ECL.IDEMPRESAPROPRIETARIA,\r\n                                ES.IDEMPRESA,\r\n                                ES.IDPRODUTO,\r\n                                ES.IDSUBPRODUTO,\r\n                                ES.DTMOVIMENTO\r\n                            ) AS V0\r\n                        WHERE\r\n                            ( QTDSALDOINICIAL + QTDENTRAESTOQUE + QTDAJUSTEBALANCO ) > 0 AND\r\n                            ( VALSALDOINICIAL + VALENTRAESTOQUE + VALAJUSTEBALANCO ) > 0\r\n                        ) AS ESTOQUE\r\n                    WHERE\r\n                        LINHA = 1\r\n                );\r\n\r\n            END IF;\r\n\r\n            --\r\n            -- 2-Local de estoque com custo m\u00e9dio e quantidade em estoque maior que 0\r\n            --\r\n            IF LI_TIPOCUSTO = 2 THEN\r\n\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        CASE\r\n                            WHEN(SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) > 0 THEN\r\n                                CASE\r\n                                    WHEN SUM(ESTOQUE.VALSALDOINICIAL) = 0 AND SUM(ESTOQUE.QTDSALDOINICIAL) < 0 THEN\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                    ELSE\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                END\r\n                            ELSE\r\n                                CAST(0 AS DECIMAL(15,6))\r\n                        END AS CUSTOMEDIO\r\n                    FROM\r\n                        (\r\n                        SELECT\r\n                            V0.QTDATUALESTOQUE,\r\n                            V0.VALATUALESTOQUE,\r\n                            V0.QTDSALDOINICIAL,\r\n                            V0.QTDENTRAESTOQUE,\r\n                            V0.QTDAJUSTEBALANCO,\r\n                            V0.VALSALDOINICIAL,\r\n                            V0.VALENTRAESTOQUE,\r\n                            V0.VALAJUSTEBALANCO,\r\n                            ROW_NUMBER() OVER(\r\n                                PARTITION BY\r\n                                    COALESCE(V0.IDEMPRESAPROPRIETARIA, V0.IDEMPRESA),\r\n                                    V0.IDPRODUTO,\r\n                                    V0.IDSUBPRODUTO\r\n                                ORDER BY\r\n                                    V0.DTMOVIMENTO DESC\r\n                            ) AS LINHA\r\n                         FROM\r\n                            (\r\n                            SELECT\r\n                                ECL.IDEMPRESAPROPRIETARIA,\r\n                                ES.IDEMPRESA,\r\n                                ES.IDPRODUTO,\r\n                                ES.IDSUBPRODUTO,\r\n                                ES.DTMOVIMENTO,\r\n                                SUM(ES.QTDATUALESTOQUE) AS QTDATUALESTOQUE,\r\n                                SUM(ES.VALATUALESTOQUE) AS VALATUALESTOQUE,\r\n                                SUM(ES.QTDSALDOINICIAL) AS QTDSALDOINICIAL,\r\n                                SUM(ES.QTDENTRAESTOQUE) AS QTDENTRAESTOQUE,\r\n                                SUM(ES.QTDAJUSTEBALANCO) AS QTDAJUSTEBALANCO,\r\n                                SUM(ES.VALSALDOINICIAL) AS VALSALDOINICIAL,\r\n                                SUM(ES.VALENTRAESTOQUE) AS VALENTRAESTOQUE,\r\n                                SUM(ES.VALAJUSTEBALANCO) AS VALAJUSTEBALANCO\r\n                             FROM\r\n                                DBA.ESTOQUE_SINTETICO AS ES\r\n                             JOIN\r\n                                DBA.ESTOQUE_CADASTRO_LOCAL ECL\r\n                                    ON ( ES.IDLOCALESTOQUE = ECL.IDLOCALESTOQUE )\r\n                             WHERE\r\n                                LI_TIPOCUSTO = 2 AND\r\n                                COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA) = @EMPRESA AND\r\n                                ES.IDPRODUTO    = @PRODUTO    AND\r\n                                ES.IDSUBPRODUTO = @SUBPRODUTO AND\r\n                                ES.DTMOVIMENTO <= @MOVIMENTO  AND\r\n                                COALESCE(ECL.FLAGESTOQUETERCEIROS,'F') = 'F'\r\n                            GROUP BY\r\n                                ECL.IDEMPRESAPROPRIETARIA,\r\n                                ES.IDEMPRESA,\r\n                                ES.IDPRODUTO,\r\n                                ES.IDSUBPRODUTO,\r\n                                ES.DTMOVIMENTO\r\n                            ) AS V0\r\n                        WHERE\r\n                            ( QTDSALDOINICIAL + QTDENTRAESTOQUE + QTDAJUSTEBALANCO ) > 0 AND\r\n                            ( VALSALDOINICIAL + VALENTRAESTOQUE + VALAJUSTEBALANCO ) > 0\r\n                        ) AS ESTOQUE\r\n                    WHERE\r\n                        LINHA = 1 AND\r\n                        QTDATUALESTOQUE > 0\r\n                );\r\n\r\n            END IF;\r\n\r\n            --\r\n            -- 3-Local de estoque com quantidade em estoque maior que 0\r\n            --\r\n            IF LI_TIPOCUSTO = 3 THEN\r\n\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        CASE\r\n                            WHEN(SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) > 0 THEN\r\n                                CASE\r\n                                    WHEN SUM(ESTOQUE.VALSALDOINICIAL) = 0 AND SUM(ESTOQUE.QTDSALDOINICIAL) < 0 THEN\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                    ELSE\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                END\r\n                            ELSE\r\n                                CAST(0 AS DECIMAL(15,6))\r\n                        END AS CUSTOMEDIO\r\n                    FROM\r\n                        (\r\n                        SELECT\r\n                            V0.QTDATUALESTOQUE,\r\n                            V0.VALATUALESTOQUE,\r\n                            V0.QTDSALDOINICIAL,\r\n                            V0.QTDENTRAESTOQUE,\r\n                            V0.QTDAJUSTEBALANCO,\r\n                            V0.VALSALDOINICIAL,\r\n                            V0.VALENTRAESTOQUE,\r\n                            V0.VALAJUSTEBALANCO,\r\n                            ROW_NUMBER() OVER(\r\n                                PARTITION BY\r\n                                    COALESCE(V0.IDEMPRESAPROPRIETARIA, V0.IDEMPRESA),\r\n                                    V0.IDPRODUTO,\r\n                                    V0.IDSUBPRODUTO\r\n                                ORDER BY\r\n                                    V0.DTMOVIMENTO DESC\r\n                            ) AS LINHA\r\n                         FROM\r\n                            (\r\n                            SELECT\r\n                                ECL.IDEMPRESAPROPRIETARIA,\r\n                                ES.IDEMPRESA,\r\n                                ES.IDPRODUTO,\r\n                                ES.IDSUBPRODUTO,\r\n                                ES.DTMOVIMENTO,\r\n                                SUM(ES.QTDATUALESTOQUE) AS QTDATUALESTOQUE,\r\n                                SUM(ES.VALATUALESTOQUE) AS VALATUALESTOQUE,\r\n                                SUM(ES.QTDSALDOINICIAL) AS QTDSALDOINICIAL,\r\n                                SUM(ES.QTDENTRAESTOQUE) AS QTDENTRAESTOQUE,\r\n                                SUM(ES.QTDAJUSTEBALANCO) AS QTDAJUSTEBALANCO,\r\n                                SUM(ES.VALSALDOINICIAL) AS VALSALDOINICIAL,\r\n                                SUM(ES.VALENTRAESTOQUE) AS VALENTRAESTOQUE,\r\n                                SUM(ES.VALAJUSTEBALANCO) AS VALAJUSTEBALANCO\r\n                             FROM\r\n                                DBA.ESTOQUE_SINTETICO AS ES\r\n                             JOIN\r\n                                DBA.ESTOQUE_CADASTRO_LOCAL ECL\r\n                                    ON ( ES.IDLOCALESTOQUE = ECL.IDLOCALESTOQUE )\r\n                             WHERE\r\n                                LI_TIPOCUSTO = 3 AND\r\n                                COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA) = @EMPRESA AND\r\n                                ES.IDPRODUTO    = @PRODUTO    AND\r\n                                ES.IDSUBPRODUTO = @SUBPRODUTO AND\r\n                                ES.DTMOVIMENTO <= @MOVIMENTO  AND\r\n                                COALESCE(ECL.FLAGESTOQUETERCEIROS,'F') = 'F'\r\n                            GROUP BY\r\n                                ECL.IDEMPRESAPROPRIETARIA,\r\n                                ES.IDEMPRESA,\r\n                                ES.IDPRODUTO,\r\n                                ES.IDSUBPRODUTO,\r\n                                ES.DTMOVIMENTO\r\n                            ) AS V0\r\n                        ) AS ESTOQUE\r\n                    WHERE\r\n                        LINHA = 1 AND\r\n                        QTDATUALESTOQUE > 0\r\n                );\r\n\r\n            END IF;\r\n\r\n            --\r\n            -- 4-Considerar o saldo inicial como 0 do local de estoque caso negativo\r\n            --\r\n            IF LI_TIPOCUSTO = 4 THEN\r\n                -- Na teoria, este c\u00e1lculo deve funcionar se removermos o IDLOCALESTOQUE.\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        CASE\r\n                            WHEN(SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) > 0 THEN\r\n                                    CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                    CAST((SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                            ELSE\r\n                                    CAST(0 AS DECIMAL(15,6))\r\n                        END AS CUSTOMEDIO\r\n                    FROM\r\n                        (\r\n                        SELECT\r\n                            V0.QTDATUALESTOQUE,\r\n                            V0.VALATUALESTOQUE,\r\n                            V0.QTDSALDOINICIAL,\r\n                            V0.QTDENTRAESTOQUE,\r\n                            V0.QTDAJUSTEBALANCO,\r\n                            V0.VALSALDOINICIAL,\r\n                            V0.VALENTRAESTOQUE,\r\n                            V0.VALAJUSTEBALANCO,\r\n                            ROW_NUMBER() OVER(\r\n                                PARTITION BY\r\n                                    COALESCE(V0.IDEMPRESAPROPRIETARIA, V0.IDEMPRESA),\r\n                                    V0.IDPRODUTO,\r\n                                    V0.IDSUBPRODUTO\r\n                                ORDER BY\r\n                                    V0.DTMOVIMENTO DESC\r\n                            ) AS LINHA\r\n                         FROM\r\n                            (\r\n                            SELECT\r\n                                ECL.IDEMPRESAPROPRIETARIA,\r\n                                ES.IDEMPRESA,\r\n                                ES.IDPRODUTO,\r\n                                ES.IDSUBPRODUTO,\r\n                                ES.DTMOVIMENTO,\r\n                                SUM(ES.QTDATUALESTOQUE) AS QTDATUALESTOQUE,\r\n                                SUM(ES.VALATUALESTOQUE) AS VALATUALESTOQUE,\r\n                                SUM(CASE WHEN ES.VALSALDOINICIAL = 0 AND ES.QTDSALDOINICIAL < 0 THEN 0 ELSE ES.QTDSALDOINICIAL END) AS QTDSALDOINICIAL,\r\n                                SUM(ES.QTDENTRAESTOQUE) AS QTDENTRAESTOQUE,\r\n                                SUM(ES.QTDAJUSTEBALANCO) AS QTDAJUSTEBALANCO,\r\n                                SUM(ES.VALSALDOINICIAL) AS VALSALDOINICIAL,\r\n                                SUM(ES.VALENTRAESTOQUE) AS VALENTRAESTOQUE,\r\n                                SUM(ES.VALAJUSTEBALANCO) AS VALAJUSTEBALANCO\r\n                            FROM\r\n                                DBA.ESTOQUE_SINTETICO AS ES\r\n                            JOIN\r\n                                DBA.ESTOQUE_CADASTRO_LOCAL ECL\r\n                                    ON ( ES.IDLOCALESTOQUE = ECL.IDLOCALESTOQUE )\r\n                            WHERE\r\n                                LI_TIPOCUSTO = 4 AND\r\n                                COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA) = @EMPRESA AND\r\n                                ES.IDPRODUTO    = @PRODUTO    AND\r\n                                ES.IDSUBPRODUTO = @SUBPRODUTO AND\r\n                                ES.DTMOVIMENTO <= @MOVIMENTO  AND\r\n                                COALESCE(ECL.FLAGESTOQUETERCEIROS,'F') = 'F'\r\n                            GROUP BY\r\n                                ECL.IDEMPRESAPROPRIETARIA,\r\n                                ES.IDEMPRESA,\r\n                                ES.IDPRODUTO,\r\n                                ES.IDSUBPRODUTO,\r\n                                ES.DTMOVIMENTO\r\n                            ) AS V0\r\n                        ) AS ESTOQUE\r\n                    WHERE\r\n                        LINHA = 1 AND\r\n                        QTDATUALESTOQUE > 0\r\n                );\r\n\r\n            END IF;\r\n        END IF;\r\n    END IF;\r\n\r\n    --\r\n    -- DESABILITADO: Custo medio n\u00e3o \u00e9 replicado para locais da mesma empresa\r\n    --               Considera o custo individualmente para cada local.\r\n    --\r\n    IF LC_CUSTOMEDIOREPLICADO = 'F' THEN\r\n        IF @LOCALESTOQUE > 0 THEN\r\n            SET LDE_CUSTOMEDIO = (\r\n                SELECT\r\n                    ESA.VALCUSTOMEDIO\r\n                FROM\r\n                    DBA.ESTOQUE_SALDO_ATUAL AS ESA\r\n                WHERE\r\n                    ESA.IDEMPRESA      = @EMPRESA       AND\r\n                    ESA.IDPRODUTO      = @PRODUTO       AND\r\n                    ESA.IDSUBPRODUTO   = @SUBPRODUTO    AND\r\n                    ESA.IDLOCALESTOQUE = @LOCALESTOQUE  AND\r\n                    ESA.DTMOVIMENTO   <= @MOVIMENTO );\r\n\r\n            IF COALESCE(LDE_CUSTOMEDIO,0) <= 0 THEN\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        VALCUSTOMEDIO\r\n                    FROM\r\n                        (\r\n                        SELECT\r\n                            EST_SIN.VALCUSTOMEDIO,\r\n                            ROW_NUMBER()\r\n                                OVER(PARTITION BY EST_SIN.IDEMPRESA,\r\n                                                  EST_SIN.IDPRODUTO,\r\n                                                  EST_SIN.IDSUBPRODUTO,\r\n                                                  EST_SIN.IDLOCALESTOQUE\r\n                                     ORDER BY EST_SIN.DTMOVIMENTO DESC ) AS LINHA\r\n                        FROM\r\n                            DBA.ESTOQUE_SINTETICO AS EST_SIN\r\n                        WHERE\r\n                            EST_SIN.IDEMPRESA       = @EMPRESA      AND\r\n                            EST_SIN.IDPRODUTO       = @PRODUTO      AND\r\n                            EST_SIN.IDSUBPRODUTO    = @SUBPRODUTO   AND\r\n                            EST_SIN.IDLOCALESTOQUE  = @LOCALESTOQUE AND\r\n                            EST_SIN.DTMOVIMENTO    <= @MOVIMENTO\r\n                        ) AS TMP\r\n                    WHERE\r\n                        TMP.LINHA = 1\r\n                );\r\n            END IF;\r\n\r\n            IF COALESCE(LDE_CUSTOMEDIO,0) <= 0 THEN\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        MAX(CUSTOMEDIO)\r\n                    FROM\r\n                        (SELECT\r\n                            CASE\r\n                                WHEN EST_SIN.VALSALDOINICIAL = 0 AND EST_SIN.QTDSALDOINICIAL < 0 THEN\r\n                                    CAST((EST_SIN.VALSALDOINICIAL+EST_SIN.VALENTRAESTOQUE+EST_SIN.VALAJUSTEBALANCO)/(EST_SIN.QTDENTRAESTOQUE+EST_SIN.QTDAJUSTEBALANCO) AS DECIMAL(15,6))\r\n                                ELSE\r\n                                    CAST((EST_SIN.VALSALDOINICIAL+EST_SIN.VALENTRAESTOQUE+EST_SIN.VALAJUSTEBALANCO)/(EST_SIN.QTDSALDOINICIAL+EST_SIN.QTDENTRAESTOQUE+EST_SIN.QTDAJUSTEBALANCO) AS DECIMAL(15,6))\r\n                            END AS CUSTOMEDIO,\r\n                            ROW_NUMBER() OVER(PARTITION BY IDEMPRESA, IDPRODUTO, IDSUBPRODUTO, IDLOCALESTOQUE\r\n                                              ORDER BY DTMOVIMENTO DESC) AS LINHA\r\n                        FROM\r\n                            DBA.ESTOQUE_SINTETICO AS EST_SIN\r\n                        WHERE\r\n                            IDEMPRESA       = @EMPRESA        AND\r\n                            IDPRODUTO       = @PRODUTO        AND\r\n                            IDSUBPRODUTO    = @SUBPRODUTO     AND\r\n                            DTMOVIMENTO    <= @MOVIMENTO      AND\r\n                            IDLOCALESTOQUE  = @LOCALESTOQUE   AND\r\n                            (QTDSALDOINICIAL+QTDENTRAESTOQUE+QTDAJUSTEBALANCO) > 0 AND\r\n                            (VALSALDOINICIAL+VALENTRAESTOQUE+VALAJUSTEBALANCO) > 0\r\n                        ) AS EST\r\n                    WHERE\r\n                        EST.LINHA = 1\r\n                );\r\n            END IF;\r\n        ELSE\r\n            --\r\n            -- 1-Local de estoque com custo m\u00e9dio maior que 0\r\n            --\r\n            IF LI_TIPOCUSTO = 1 THEN\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        CASE\r\n                            WHEN(SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) > 0 THEN\r\n                                CASE\r\n                                    WHEN SUM(ESTOQUE.VALSALDOINICIAL) = 0 AND SUM(ESTOQUE.QTDSALDOINICIAL) < 0 THEN\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                    ELSE\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                END\r\n                            ELSE\r\n                                CAST(0 AS DECIMAL(15,6))\r\n                        END AS CUSTOMEDIO\r\n                    FROM\r\n                        (\r\n                        SELECT\r\n                            ES.QTDATUALESTOQUE,\r\n                            ES.VALATUALESTOQUE,\r\n                            ES.QTDSALDOINICIAL,\r\n                            ES.QTDENTRAESTOQUE,\r\n                            ES.QTDAJUSTEBALANCO,\r\n                            ES.VALSALDOINICIAL,\r\n                            ES.VALENTRAESTOQUE,\r\n                            ES.VALAJUSTEBALANCO,\r\n                            ROW_NUMBER() OVER(PARTITION BY COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA),\r\n                                                           ES.IDPRODUTO,\r\n                                                           ES.IDSUBPRODUTO,\r\n                                                           ES.IDLOCALESTOQUE\r\n                                              ORDER BY     ES.DTMOVIMENTO DESC ) AS LINHA\r\n                         FROM\r\n                            DBA.ESTOQUE_SINTETICO AS ES\r\n                         JOIN\r\n                            DBA.ESTOQUE_CADASTRO_LOCAL ECL\r\n                                ON ( ES.IDLOCALESTOQUE = ECL.IDLOCALESTOQUE )\r\n                         WHERE\r\n                            LI_TIPOCUSTO = 1 AND\r\n                            COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA) = @EMPRESA AND\r\n                            ES.IDPRODUTO    = @PRODUTO AND\r\n                            ES.IDSUBPRODUTO = @SUBPRODUTO AND\r\n                            ES.DTMOVIMENTO <= @MOVIMENTO AND\r\n                            COALESCE(ECL.FLAGESTOQUETERCEIROS,'F') = 'F' AND\r\n                            ( ES.QTDSALDOINICIAL + ES.QTDENTRAESTOQUE + ES.QTDAJUSTEBALANCO ) > 0 AND\r\n                            ( ES.VALSALDOINICIAL + ES.VALENTRAESTOQUE + ES.VALAJUSTEBALANCO ) > 0\r\n                        ) AS ESTOQUE\r\n                    WHERE\r\n                        LINHA = 1\r\n                );\r\n\r\n            END IF;\r\n\r\n            --\r\n            -- 2-Local de estoque com custo m\u00e9dio e quantidade em estoque maior que 0\r\n            --\r\n            IF LI_TIPOCUSTO = 2 THEN\r\n\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        CASE\r\n                            WHEN(SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) > 0 THEN\r\n                                CASE\r\n                                    WHEN SUM(ESTOQUE.VALSALDOINICIAL) = 0 AND SUM(ESTOQUE.QTDSALDOINICIAL) < 0 THEN\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                    ELSE\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                END\r\n                            ELSE\r\n                                CAST(0 AS DECIMAL(15,6))\r\n                        END AS CUSTOMEDIO\r\n                    FROM\r\n                        (\r\n                        SELECT\r\n                            ES.QTDATUALESTOQUE,\r\n                            ES.VALATUALESTOQUE,\r\n                            ES.QTDSALDOINICIAL,\r\n                            ES.QTDENTRAESTOQUE,\r\n                            ES.QTDAJUSTEBALANCO,\r\n                            ES.VALSALDOINICIAL,\r\n                            ES.VALENTRAESTOQUE,\r\n                            ES.VALAJUSTEBALANCO,\r\n                            ROW_NUMBER() OVER( PARTITION BY COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA),\r\n                                                            ES.IDPRODUTO,\r\n                                                            ES.IDSUBPRODUTO,\r\n                                                            ES.IDLOCALESTOQUE\r\n                                                 ORDER BY   ES.DTMOVIMENTO DESC ) AS LINHA\r\n                         FROM\r\n                            DBA.ESTOQUE_SINTETICO AS ES\r\n                         JOIN\r\n                            DBA.ESTOQUE_CADASTRO_LOCAL ECL\r\n                                ON ( ES.IDLOCALESTOQUE = ECL.IDLOCALESTOQUE )\r\n                         WHERE\r\n                            LI_TIPOCUSTO = 2 AND\r\n                            COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA) = @EMPRESA AND\r\n                            ES.IDPRODUTO    = @PRODUTO    AND\r\n                            ES.IDSUBPRODUTO = @SUBPRODUTO AND\r\n                            ES.DTMOVIMENTO <= @MOVIMENTO  AND\r\n                            COALESCE(ECL.FLAGESTOQUETERCEIROS,'F') = 'F' AND\r\n                            ( ES.QTDSALDOINICIAL + ES.QTDENTRAESTOQUE + ES.QTDAJUSTEBALANCO ) > 0 AND\r\n                            ( ES.VALSALDOINICIAL + ES.VALENTRAESTOQUE + ES.VALAJUSTEBALANCO ) > 0\r\n                        ) AS ESTOQUE\r\n                    WHERE\r\n                        LINHA = 1 AND\r\n                        QTDATUALESTOQUE > 0\r\n                );\r\n\r\n            END IF;\r\n\r\n            --\r\n            -- 3-Local de estoque com quantidade em estoque maior que 0\r\n            --\r\n            IF LI_TIPOCUSTO = 3 THEN\r\n\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        CASE\r\n                            WHEN(SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) > 0 THEN\r\n                                CASE\r\n                                    WHEN SUM(ESTOQUE.VALSALDOINICIAL) = 0 AND SUM(ESTOQUE.QTDSALDOINICIAL) < 0 THEN\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                    ELSE\r\n                                        CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                        CAST((SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                                END\r\n                            ELSE\r\n                                CAST(0 AS DECIMAL(15,6))\r\n                        END AS CUSTOMEDIO\r\n                    FROM\r\n                        (\r\n                        SELECT\r\n                            ES.QTDATUALESTOQUE,\r\n                            ES.VALATUALESTOQUE,\r\n                            ES.QTDSALDOINICIAL,\r\n                            ES.QTDENTRAESTOQUE,\r\n                            ES.QTDAJUSTEBALANCO,\r\n                            ES.VALSALDOINICIAL,\r\n                            ES.VALENTRAESTOQUE,\r\n                            ES.VALAJUSTEBALANCO,\r\n                            ROW_NUMBER() OVER( PARTITION BY COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA),\r\n                                                            ES.IDPRODUTO,\r\n                                                            ES.IDSUBPRODUTO,\r\n                                                            ES.IDLOCALESTOQUE\r\n                                                ORDER BY    ES.DTMOVIMENTO DESC ) AS LINHA\r\n                         FROM\r\n                            DBA.ESTOQUE_SINTETICO AS ES\r\n                         JOIN\r\n                            DBA.ESTOQUE_CADASTRO_LOCAL ECL\r\n                                ON ( ES.IDLOCALESTOQUE = ECL.IDLOCALESTOQUE )\r\n                         WHERE\r\n                            LI_TIPOCUSTO = 3 AND\r\n                            COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA) = @EMPRESA AND\r\n                            ES.IDPRODUTO    = @PRODUTO    AND\r\n                            ES.IDSUBPRODUTO = @SUBPRODUTO AND\r\n                            ES.DTMOVIMENTO <= @MOVIMENTO  AND\r\n                            COALESCE(ECL.FLAGESTOQUETERCEIROS,'F') = 'F'\r\n                        ) AS ESTOQUE\r\n                    WHERE\r\n                        LINHA = 1 AND\r\n                        QTDATUALESTOQUE > 0\r\n                );\r\n\r\n            END IF;\r\n\r\n            --\r\n            -- 4-Considerar o saldo inicial como 0 do local de estoque caso negativo\r\n            --\r\n            IF LI_TIPOCUSTO = 4 THEN\r\n                SET LDE_CUSTOMEDIO = (\r\n                    SELECT\r\n                        CASE\r\n                            WHEN(SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) > 0 THEN\r\n                                    CAST(CAST((SUM(ESTOQUE.VALSALDOINICIAL)+SUM(ESTOQUE.VALENTRAESTOQUE)+SUM(ESTOQUE.VALAJUSTEBALANCO)) AS DECIMAL(15,6))/\r\n                                    CAST((SUM(ESTOQUE.QTDSALDOINICIAL)+SUM(ESTOQUE.QTDENTRAESTOQUE)+SUM(ESTOQUE.QTDAJUSTEBALANCO)) AS DECIMAL(15,6)) AS DECIMAL(15,6))\r\n                            ELSE\r\n                                    CAST(0 AS DECIMAL(15,6))\r\n                        END AS CUSTOMEDIO\r\n                    FROM\r\n                        (\r\n                        SELECT\r\n                            ES.QTDATUALESTOQUE,\r\n                            ES.VALATUALESTOQUE,\r\n                            CASE WHEN ES.VALSALDOINICIAL = 0 AND ES.QTDSALDOINICIAL < 0 THEN 0 ELSE ES.QTDSALDOINICIAL END AS QTDSALDOINICIAL,\r\n                            ES.QTDENTRAESTOQUE,\r\n                            ES.QTDAJUSTEBALANCO,\r\n                            ES.VALSALDOINICIAL,\r\n                            ES.VALENTRAESTOQUE,\r\n                            ES.VALAJUSTEBALANCO,\r\n                            ROW_NUMBER() OVER( PARTITION BY COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA),\r\n                                                            ES.IDPRODUTO,\r\n                                                            ES.IDSUBPRODUTO,\r\n                                                            ES.IDLOCALESTOQUE\r\n                                               ORDER BY     ES.DTMOVIMENTO DESC ) AS LINHA\r\n                         FROM\r\n                            DBA.ESTOQUE_SINTETICO AS ES\r\n                         JOIN\r\n                            DBA.ESTOQUE_CADASTRO_LOCAL ECL\r\n                                ON ( ES.IDLOCALESTOQUE = ECL.IDLOCALESTOQUE )\r\n                         WHERE\r\n                            LI_TIPOCUSTO = 4 AND\r\n                            COALESCE(ECL.IDEMPRESAPROPRIETARIA, ES.IDEMPRESA) = @EMPRESA AND\r\n                            ES.IDPRODUTO    = @PRODUTO    AND\r\n                            ES.IDSUBPRODUTO = @SUBPRODUTO AND\r\n                            ES.DTMOVIMENTO <= @MOVIMENTO  AND\r\n                            COALESCE(ECL.FLAGESTOQUETERCEIROS,'F') = 'F'\r\n                        ) AS ESTOQUE\r\n                    WHERE\r\n                        LINHA = 1 AND\r\n                        QTDATUALESTOQUE > 0\r\n                );\r\n\r\n            END IF;\r\n\r\n        END IF;\r\n    END IF;\r\n\r\n    IF ( COALESCE(LDE_CUSTOMEDIO,0) = 0 ) THEN\r\n        IF ( SELECT COUNT(*) FROM DBA.PRODUTO_GRADE WHERE IDPRODUTO = @PRODUTO AND IDSUBPRODUTO = @SUBPRODUTO AND FLAGTINTA = 'T' ) > 0 THEN\r\n            SET LDE_CUSTOMEDIO = (SELECT CUSTOULTIMACOMPRA FROM PRODUTO_CUSTO WHERE IDPRODUTO = @PRODUTO AND IDSUBPRODUTO = @SUBPRODUTO AND IDEMPRESA = @EMPRESA AND DATE(DTMOVIMENTO) <= @MOVIMENTO ORDER BY DTMOVIMENTO DESC FETCH FIRST 1 ROWS ONLY);\r\n        END IF;\r\n    END IF;\r\n\r\n    RETURN COALESCE(LDE_CUSTOMEDIO,0);\r\nEND"
+    }
+  ],
+  "routines_seconds": 0.085,
+  "views": [
+    {
+      "VIEWSCHEMA": "DBA     ",
+      "VIEWNAME": "PRODUTOS_VIEW",
+      "TEXT": "CREATE OR REPLACE VIEW DBA.PRODUTOS_VIEW (      IDPRODUTO,                    IDSUBGRUPO,                   IDGRUPO,                 IDSECAO,                 IDDIVISAO,           DESCRCOMPRODUTO,     VALGRAMAENTRADA,      VALGRAMASAIDA,                FLAGTRIBUTACAOGRUPO,          FABRICANTE,              IDMARCAFABRICANTE,       FLAGEXPBALANCA,      FLAGETIQUETAPROD,    FLAGEXPFRENTE,      TIPOBAIXAMESTRE,              PERMARGEMSUBSTI,              PERIPI,                  PERISS,                  DIASVALIDADE,        EMBALAGEMENTRADA,    EMBALAGEMSAIDA,      MODELO,                       QTDETQGONDOLA,                CLASSFISCAL,             DIASESTOQUE,             FLAGMARGEMSUBSTGRUPO,IDSUBPRODUTO,        SUBDESCRICAO,      DESCRRESPRODUTO,              VALMULTIVENDAS,               VALMESESGARANTIA,        FLAGINATIVO,             FLAGPRECOVIGIADO,    FLAGESTNEGATIVO,     DTCADASTRO,      PESOLIQUIDO,                  PESOBRUTO,                    PERCOMAVISTA,            DESCRICAOPRODUTO,        IDCODBARPROD,        IDSUBPRODUTOEXTERNO, FLAGLOTE,      REFERENCIA,                   FLAGLACRE,                    EMBALAGEMPRODUCAO,       IDLINHAMIXENTRADA,       IDLINHAMIXSAIDA,     FLAGINATIVOCOMPRA,   NCM,      FLAGCALCULAVLRVENDAM3,        FLAGBLOQUEIASOLCENARIOFISCAL, IDGRUPOCENARIOFISCAL,    FLAGTRIBUTAGRUPOCENARIO, DIASVALIDADEREC,     DTALTERACAO,         FLAGPRODSOBENCOMENDA,       CODCEST,                      IDPERFIL  ) AS  SELECT      PRODUTO.IDPRODUTO,      PRODUTO.IDSUBGRUPO,      PRODUTO.IDGRUPO,      PRODUTO.IDSECAO,      PRODUTO.IDDIVISAO,      PRODUTO.DESCRCOMPRODUTO,      PRODUTO.VALGRAMAENTRADA,      PRODUTO.VALGRAMASAIDA,      PRODUTO.FLAGTRIBUTACAOGRUPO,      PRODUTO.FABRICANTE,      PRODUTO.IDMARCAFABRICANTE,      PRODUTO.FLAGEXPBALANCA,      PRODUTO.FLAGETIQUETAPROD,      PRODUTO.FLAGEXPFRENTE,      PRODUTO.TIPOBAIXAMESTRE,      PRODUTO.PERMARGEMSUBSTI,      PRODUTO.PERIPI,      PRODUTO.PERISS,      PRODUTO_GRADE.DIASVALIDADE,      PRODUTO.EMBALAGEMENTRADA,      PRODUTO.EMBALAGEMSAIDA,      PRODUTO.MODELO,      PRODUTO.QTDETQGONDOLA,      PRODUTO.CLASSFISCAL,      PRODUTO.DIASESTOQUE,      PRODUTO.FLAGMARGEMSUBSTGRUPO,      PRODUTO_GRADE.IDSUBPRODUTO,      COALESCE(PRODUTO_GRADE.SUBDESCRICAO, '') AS SUBDESCRICAO,      PRODUTO_GRADE.DESCRRESPRODUTO,      PRODUTO_GRADE.VALMULTIVENDAS,      PRODUTO_GRADE.VALMESESGARANTIA,      PRODUTO_GRADE.FLAGINATIVO,      PRODUTO_GRADE.FLAGPRECOVIGIADO,      PRODUTO_GRADE.FLAGESTNEGATIVO,      PRODUTO_GRADE.DTCADASTRO,      PRODUTO_GRADE.PESOLIQUIDO,      PRODUTO_GRADE.PESOBRUTO,      PRODUTO_GRADE.PERCOMAVISTA,      TRIM(PRODUTO.DESCRCOMPRODUTO || ' ' || COALESCE(PRODUTO_GRADE.SUBDESCRICAO, '')) AS DESCRICAOPRODUTO,      PRODUTO_GRADE.IDCODBARPROD,      PRODUTO_GRADE.IDSUBPRODUTOEXTERNO,      PRODUTO_GRADE.FLAGLOTE,      PRODUTO_GRADE.REFERENCIA,      PRODUTO_GRADE.FLAGLACRE,      PRODUTO_GRADE.EMBALAGEMPRODUCAO,      PRODUTO_GRADE.IDLINHAMIXENTRADA,      PRODUTO_GRADE.IDLINHAMIXSAIDA,      PRODUTO_GRADE.FLAGINATIVOCOMPRA,      PRODUTO_GRADE.NCM,      PRODUTO.FLAGCALCULAVLRVENDAM3,      PRODUTO_GRADE.FLAGBLOQUEIASOLCENARIOFISCAL,      PRODUTO_GRADE.IDGRUPOCENARIOFISCAL,      PRODUTO_GRADE.FLAGTRIBUTAGRUPOCENARIO,      PRODUTO_GRADE.DIASVALIDADEREC,      PRODUTO_GRADE.DTALTERACAO,      PRODUTO_GRADE.FLAGPRODSOBENCOMENDA,      PRODUTO_GRADE.CODCEST,      PRODUTO_GRADE.IDPERFIL  FROM      DBA.PRODUTO,      DBA.PRODUTO_GRADE  WHERE      DBA.PRODUTO.IDPRODUTO = DBA.PRODUTO_GRADE.IDPRODUTO"
+    }
+  ],
+  "views_seconds": 0.04,
+  "config": [
+    {
+      "ENTIDADE": "SPE",
+      "CHAVE1": 6,
+      "CHAVE2": 1,
+      "DADOS": "F",
+      "OBSERVACAO": "Entidade para Descontar Vendas Futuras no Invent\u00e1rio de Estoque (Bloco H)",
+      "DTALTERACAO": "2026-04-09 14:34:07.064747"
+    }
+  ],
+  "config_seconds": 0.021,
+  "cache": [],
+  "cache_seconds": 0.212,
+  "explain_tables": [],
+  "explain_tables_seconds": 0.026
+}

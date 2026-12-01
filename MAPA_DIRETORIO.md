@@ -1,4 +1,4 @@
-﻿# Mapa do diretorio BancoDeDados
+# Mapa do diretorio BancoDeDados
 
 ## Objetivo
 
@@ -47,6 +47,24 @@ Quando o usuario digitar exatamente a expressao `VersioneGit`, executar a verifi
 - `18_Validação_Notas`: Validacao de notas fiscais e comparativos tributarios.
 - `19_DtFim_TabSinteticas`: Scripts e resumo tecnico de DTFIM em tabelas sinteticas.
 - `Cards`: Anotacoes rapidas e listas de acompanhamento.
+
+- `20_SP_Audlog`: Diretorio de trabalho; consultar mapa local e documentacao.
+
+- `21_CissHubPDV`: Diretorio de trabalho; consultar mapa local e documentacao.
+
+- `22_MapeamentoTributacao`: Diretorio de trabalho; consultar mapa local e documentacao.
+
+- `23_CMV_EstoqueSintetico`: Diretorio de trabalho; consultar mapa local e documentacao.
+
+- `24_CATSP_Processamento`: Diretorio de trabalho; consultar mapa local e documentacao.
+
+- `25_Custo_Medio_Empresa`: Diretorio de trabalho; consultar mapa local e documentacao.
+
+- `26_ProjetoEscada`: Diretorio de trabalho; consultar mapa local e documentacao.
+
+- `27_OPERACAO_INTERNA_CLASSIFICACAO`: Diretorio de trabalho; consultar mapa local e documentacao.
+
+- `output`: Diretorio de trabalho; consultar mapa local e documentacao.
 
 ## Arquivos imediatos
 
@@ -111,34 +129,42 @@ Quando o usuario digitar exatamente a expressao `VersioneGit`, executar a verifi
 
 ## Inventario de diretorios
 
-| Diretorio | Arquivos | Subdiretorios | Mapa local | Assunto |
-| --- | ---: | ---: | --- | --- |
-| `.agents` | 1 | 0 | sim | Arquivos locais de apoio a agentes do workspace. |
-| `.codex` | 1 | 0 | sim | Arquivos locais de configuracao e apoio do Codex neste workspace. |
-| `.vscode` | 3 | 0 | sim | Configuracoes do Visual Studio Code para o projeto. |
-| `00_referencias` | 3 | 0 | sim | Referencias de ambiente, conexoes e bases acessiveis. |
-| `01_padroes_sql` | 6 | 0 | sim | Padroes de desenvolvimento, formatacao e boas praticas SQL. |
-| `02_taxas_administradoras` | 5 | 0 | sim | Arquitetura e objetos de historico de taxas de administradoras. |
-| `03_produto_fornecedor` | 3 | 0 | sim | Consultas e analises de produto x fornecedor. |
-| `04_pedido_compra` | 5 | 0 | sim | Procedures, views e ajustes de pedido de compra. |
-| `05_wms` | 5 | 0 | sim | Integracao WMS, conferencia de pedido e views de entrada. |
-| `06_cenario_fiscal` | 2 | 0 | sim | Cenario fiscal e origem do produto. |
-| `07_validade_fifo` | 2 | 0 | sim | Controle de validade FIFO. |
-| `08_tickets_ciss` | 36 | 0 | sim | Scripts, evidencias e documentacao vinculados a tickets CISS. |
-| `09_catalogo_dbadmin` | 2 | 1 | sim | Exportacao e catalogo do DbAdmin. |
-| `09_catalogo_dbadmin\dbadmin_catalog` | 1 | 0 | sim | Saida do catalogo exportado do DbAdmin. |
-| `10_integracoes_integrin` | 2 | 0 | sim | Integracoes INTEGRIM/Integrin. |
-| `11_Artigos` | 8 | 0 | sim | Artigos, estudos e resumos tecnicos. |
-| `12_CONTROL` | 2 | 0 | sim | Demandas e scripts da aplicacao Control. |
-| `14_DRE_Caixa` | 3 | 0 | sim | Consultas e estudos de DRE de caixa. |
-| `15_CMC` | 7 | 0 | sim | Objetos de custo medio de compra. |
-| `16_MonitorFront` | 9 | 1 | sim | Consultas e propostas para Monitor CissFront. |
-| `16_MonitorFront\Arquitetura_Cache_CenarioFiscal` | 7 | 0 | sim | Arquitetura proposta de cache de cenario fiscal. |
-| `17_GEFOX` | 5 | 0 | sim | Ajustes e documentacoes do projeto GEFOX. |
-| `18_Validação_Notas` | 24 | 1 | sim | Mapa local do diretorio 18_Validação_Notas. |
-| `18_Validação_Notas\Formato 19 - Consultas Individuais` | 13 | 0 | sim | Mapa local do diretorio Formato 19 - Consultas Individuais. |
-| `19_DtFim_TabSinteticas` | 3 | 0 | sim | Scripts e resumo tecnico de DTFIM em tabelas sinteticas. |
-| `Cards` | 3 | 0 | sim | Anotacoes rapidas e listas de acompanhamento. |
+Inventario atualizado em 2026-12-01, considerando arquivos versionaveis.
+
+| Diretorio | Arquivos (recursivo) | Mapa local |
+| --- | ---: | --- |
+| `.agents` | 1 | sim |
+| `.codex` | 1 | sim |
+| `.vscode` | 2 | sim |
+| `00_referencias` | 3 | sim |
+| `01_padroes_sql` | 6 | sim |
+| `02_taxas_administradoras` | 5 | sim |
+| `03_produto_fornecedor` | 3 | sim |
+| `04_pedido_compra` | 5 | sim |
+| `05_wms` | 9 | sim |
+| `06_cenario_fiscal` | 2 | sim |
+| `07_validade_fifo` | 2 | sim |
+| `08_tickets_ciss` | 359 | sim |
+| `09_catalogo_dbadmin` | 3 | sim |
+| `10_integracoes_integrin` | 2 | sim |
+| `11_Artigos` | 9 | sim |
+| `12_CONTROL` | 2 | sim |
+| `14_DRE_Caixa` | 33 | sim |
+| `15_CMC` | 41 | sim |
+| `16_MonitorFront` | 16 | sim |
+| `17_GEFOX` | 5 | sim |
+| `18_Validação_Notas` | 91 | sim |
+| `19_DtFim_TabSinteticas` | 3 | sim |
+| `20_SP_Audlog` | 5 | sim |
+| `21_CissHubPDV` | 3 | nao |
+| `22_MapeamentoTributacao` | 29 | sim |
+| `23_CMV_EstoqueSintetico` | 7 | nao |
+| `24_CATSP_Processamento` | 5 | nao |
+| `25_Custo_Medio_Empresa` | 6 | sim |
+| `26_ProjetoEscada` | 21 | sim |
+| `27_OPERACAO_INTERNA_CLASSIFICACAO` | 6 | sim |
+| `Cards` | 3 | sim |
+| `output` | 48 | sim |
 
 ## Regras locais
 

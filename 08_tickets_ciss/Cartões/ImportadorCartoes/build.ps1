@@ -16,7 +16,7 @@ try {
     Copy-Item -LiteralPath 'README.md' -Destination "$Destination\ImportadorCartoes\LEIA-ME.md"
     $sqlDestination = Join-Path $Destination 'ImportadorCartoes\sql'
     New-Item -ItemType Directory -Path $sqlDestination -Force | Out-Null
-    Copy-Item -LiteralPath 'sql\releases\objetos_v1.3.2.sql', 'sql\13_consultar_checkpoint.sql', 'sql\README.md' -Destination $sqlDestination
+    Copy-Item -LiteralPath 'sql\releases\objetos_v1.3.4.sql', 'sql\13_consultar_checkpoint.sql', 'sql\README.md' -Destination $sqlDestination
     foreach ($doc in @('APRESENTACAO_SOLUCAO_CLIENTE.md', 'VALIDACAO.md', 'output\pdf\APRESENTACAO_SOLUCAO_CLIENTE.pdf')) {
         if (Test-Path -LiteralPath $doc) { Copy-Item -LiteralPath $doc -Destination "$Destination\ImportadorCartoes" -Force }
     }

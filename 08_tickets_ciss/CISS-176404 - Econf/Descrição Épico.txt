@@ -1,0 +1,19 @@
+Problemática atual
+
+Necessário implementação do ECONF Evento de Conciliação Financeira, para se adequar a obrigatoriedade fiscal que abrange NF-e (modelo 55) e NFC-e (modelo 65), instituído pelos Ajustes SINIEF nº 3/2023 e 10/2023, e detalhado na Nota Técnica 2024.002 versão 1.00, publicada em maio de 2024. O ECONF permite que as empresas registrem no documento fiscal eletrônico NF-e (modelo 55) e NFC-e (modelo 65) as transações financeiras relacionadas à operação de transações de cartões de débito, crédito e PIX em máquinas POS onde não houve integração para impressão do comprovante da transação no documento fiscal.
+
+Descrição da Solução
+
+Implementar mecanismos para consulta, validações e processamento de movimentos realizados sob formas de pagamento Cartão POS onde através do processamento seja disparado as devidas rotinas para que o Serviço ECONF realize os envios dos eventos. Tanto para vendas realizadas mediante documento fiscal NF-e e NFC-e.
+
+ 
+
+Premissas Iniciais:
+
+Atender Movimentos - Retaguarda e Frente de caixa
+
+Independente de documento - Modelos 55 e 65
+
+Ser centralizado em uma aplicação - Serviço Econf
+
+Atender ao prazo máximo de envio - 120 meses (10 anos).

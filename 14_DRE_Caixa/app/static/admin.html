@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DRE Caixa · Administração</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Cpath d='M8 22V10m6 12V14m6 8V8m4 14' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo" aria-hidden="true"></span><div><h1>Administração</h1><p id="subtitulo">Conexões e carga de dados</p></div></div>
+    <div class="actions">
+      <a class="btn" href="/">← Voltar à DRE</a>
+      <button id="btn-tema" class="btn icon" type="button" aria-label="Alternar tema" title="Alternar tema">◐</button>
+    </div>
+  </header>
+
+  <form id="token-form" class="tokenbar" autocomplete="off">
+    <label>Token de administração
+      <input type="password" id="token" placeholder="valor de ETL_ADMIN_TOKEN" autocomplete="off">
+    </label>
+    <button class="btn primary" type="submit">Entrar</button>
+    <span id="token-msg" class="muted">O token libera iniciar cargas e gerir conexões. Fica só nesta aba do navegador.</span>
+  </form>
+
+  <nav class="tabs" role="tablist" aria-label="Seções">
+    <button role="tab" id="tab-carga" aria-controls="painel-carga" aria-selected="true">Carga de dados</button>
+    <button role="tab" id="tab-conexoes" aria-controls="painel-conexoes" aria-selected="false">Conexões</button>
+  </nav>
+
+  <main>
+    <div id="aviso" class="aviso" hidden role="status"></div>
+
+    <!-- ===================== CARGA ===================== -->
+    <section id="painel-carga" role="tabpanel" aria-labelledby="tab-carga">
+      <div class="toolbar">
+        <label>Base de dados
+          <select id="sel-base"></select>
+        </label>
+        <span id="live" class="live" aria-live="polite"></span>
+      </div>
+
+      <div class="cards" id="cards"></div>
+
+      <section id="progresso" class="panel progresso" hidden aria-live="polite">
+        <div class="progresso-topo">
+          <strong id="prog-titulo">Carga em andamento</strong>
+          <button id="btn-cancelar" class="btn danger" type="button">Cancelar carga</button>
+        </div>
+        <div class="barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="prog-barra"><span id="prog-preench"></span></div>
+        <p id="prog-detalhe" class="muted"></p>
+      </section>
+
+      <section class="panel">
+        <h2>Carga manual por período</h2>
+        <form id="form-carga" class="form-linha">
+          <label>De <input type="date" id="c-inicio" required></label>
+          <label>Até <input type="date" id="c-fim" required></label>
+          <label class="check"><input type="checkbox" id="c-config" checked> Recarregar configuração da DRE</label>
+          <button class="btn primary" type="submit" id="btn-carga">Iniciar carga</button>
+        </form>
+        <div class="atalhos">
+          <span class="muted">Atalhos:</span>
+          <button type="button" class="btn small" data-atalho="ontem">Ontem</button>
+          <button type="button" class="btn small" data-atalho="7">Últimos 7 dias</button>
+          <button type="button" class="btn small" data-atalho="mes">Mês atual</button>
+          <button type="button" class="btn small" data-atalho="mesant">Mês anterior</button>
+          <button type="button" class="btn small" data-atalho="ano">Ano atual</button>
+        </div>
+        <p id="estimativa" class="muted"></p>
+        <p class="muted">A carga substitui os lançamentos do período (apaga e regrava por janela), então pode ser repetida sem duplicar.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Histórico de cargas</h2>
+        <div class="tabela-wrap"><table id="hist"><thead><tr>
+          <th>#</th><th>Origem</th><th>Período</th><th>Situação</th><th class="num">Janelas</th><th class="num">Linhas</th><th>Início</th><th class="num">Duração</th>
+        </tr></thead><tbody></tbody></table></div>
+      </section>
+
+      <section class="panel">
+        <h2>Cobertura por mês</h2>
+        <p class="muted">Dias com dados em cada mês e dias em que o saldo da DRE diverge do saldo contábil das contas base.</p>
+        <div class="tabela-wrap"><table id="cob"><thead><tr>
+          <th>Mês</th><th>Dias com dados</th><th class="num">Linhas</th><th class="num">Dias divergentes</th>
+        </tr></thead><tbody></tbody></table></div>
+      </section>
+    </section>
+
+    <!-- ===================== CONEXOES ===================== -->
+    <section id="painel-conexoes" role="tabpanel" aria-labelledby="tab-conexoes" hidden>
+      <div class="toolbar">
+        <p class="muted grow">Cada conexão liga uma base <strong>DB2</strong> (origem) a um banco <strong>PostgreSQL</strong> próprio na mesma instância. A conexão <strong>ativa</strong> define quais dados a aplicação apresenta.</p>
+        <button id="btn-nova" class="btn primary" type="button">+ Nova conexão</button>
+      </div>
+      <div class="tabela-wrap panel"><table id="tab-con"><thead><tr>
+        <th>Nome</th><th>DB2 (origem)</th><th>Banco PostgreSQL</th><th>Carga automática</th><th>Situação</th><th class="num">Ações</th>
+      </tr></thead><tbody></tbody></table></div>
+    </section>
+  </main>
+
+  <dialog id="dlg">
+    <form id="form-con" method="dialog" autocomplete="off">
+      <h2 id="dlg-titulo">Nova conexão</h2>
+      <div class="grid-form">
+        <label class="span2">Nome da conexão <input id="f-nome" required maxlength="60" placeholder="ex.: Queiroz produção"></label>
+        <label>Host do DB2 <input id="f-host" required placeholder="10.250.4.67"></label>
+        <label>Porta <input id="f-porta" type="number" min="1" max="65535" required value="50000"></label>
+        <label>Base DB2 <input id="f-db2" required placeholder="QUEIROZ"></label>
+        <label>Usuário <input id="f-user" required autocomplete="off"></label>
+        <label class="span2">Senha <input id="f-senha" type="password" autocomplete="new-password"><small id="f-senha-dica" class="muted"></small></label>
+        <label class="span2">Banco PostgreSQL de destino <input id="f-pg" required pattern="[a-z][a-z0-9_]{2,40}" placeholder="dre_queiroz"><small class="muted">Minúsculas, números e _. Criado automaticamente se não existir. Não pode ser alterado depois.</small></label>
+        <label class="check span2"><input type="checkbox" id="f-agendar" checked> Incluir na carga automática diária</label>
+      </div>
+      <div id="teste-res" class="teste-res" hidden></div>
+      <div class="dlg-botoes">
+        <button type="button" class="btn" id="btn-testar">Testar conexão</button>
+        <span class="grow"></span>
+        <button type="button" class="btn" id="btn-cancelar-dlg">Cancelar</button>
+        <button type="submit" class="btn primary" id="btn-salvar">Salvar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="admin.js"></script>
+</body>
+</html>

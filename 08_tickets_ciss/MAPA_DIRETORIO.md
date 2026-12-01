@@ -54,3 +54,63 @@ Scripts, evidencias e documentacao vinculados a tickets CISS.
 
 - Atualize este mapa quando arquivos ou subpastas deste diretorio forem adicionados, removidos ou renomeados.
 - Mantenha arquivos relacionados ao mesmo assunto juntos para facilitar busca e versionamento.
+
+## Inventario validado em 2026-12-01
+
+Arquivos versionados ou preparados para versionamento; arquivos locais ignorados nao sao listados.
+
+### Arquivos
+
+- `CISS-171466.sql`
+- `CISS-172088.sql`
+- `CISS-174814.sql`
+- `CISS-175870.sql`
+- `CISS-176404_analise_arquitetura.md`
+- `CISS-179195.sql`
+- `CISS-181148 - CHECKLIST v2.sql`
+- `CISS-181148 - CHECKLIST.sql`
+- `CISS-181212 - SQL Lentidão.sql`
+- `CISS-181212 - analise_plano.md`
+- `CISS-181212 - explain.sql`
+- `CISS-181212 - sugestoes_melhoria.sql`
+- `CISS-183652.sql`
+- `CISS-183652_ROLLBACK.sql`
+- `CISS-187727.sql`
+- `CISS-192088.sql`
+- `CISS-192088_DER.mmd`
+- `CISS-192088_analise_arquitetura.md`
+- `CISS_181212_explain.sql`
+- `CISS_181212_explain_objects.sql`
+- `CISS_181212_indexes.out`
+- `CISS_181212_indexes.sql`
+- `CISS_181212_indexes_compact.out`
+- `CISS_181212_indexes_compact.sql`
+- `CISS_181212_plan_columns.sql`
+- `CISS_181212_plan_lookup.sql`
+- `CISS_181212_plan_summary.out`
+- `CISS_181212_plan_summary.sql`
+- `CISS_181212_predicate_columns.sql`
+- `CISS_181212_predicates.out`
+- `CISS_181212_predicates.sql`
+- `CISS_181212_predicates_compact.out`
+- `CISS_181212_predicates_compact.sql`
+- `CISS_181212_stats.out`
+- `CISS_181212_stats.sql`
+- `Consulta CissHub.sql`
+- `DER_CISS-181148_CHECKLIST.mmd`
+- `DER_CISS-181148_CHECKLIST.png`
+- `DER_CISS-181148_CHECKLIST_V2_DETALHADO.mmd`
+- `DER_CISS-181148_CHECKLIST_V2_DETALHADO.png`
+- `Explicativo_CISS-181148_CHECKLIST.md`
+- `GP-6439 - Integração TagSell V2.pdf`
+- `PROCEDURE_FIDC.sql`
+- `SP_CONNECTIONS.sql`
+
+### Subdiretorios
+
+- `CISS-176404 - Econf`
+- `CISS-191305`
+- `CISS-191565`
+- `CISS-193153`
+- `Cartões`
+- `NT_IBS-CBS`

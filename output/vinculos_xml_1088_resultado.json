@@ -1,0 +1,2224 @@
+{
+  "resumo": {
+    "fornecedor": {
+      "IDCLIFOR": 1791,
+      "NOME": "W & W BOULEVARD COMERCIO DE ALIMENTOS LTDA"
+    },
+    "inseridos": 0,
+    "atualizados": 295,
+    "ja_corretos": 147,
+    "verificados_apos_commit": 442
+  },
+  "vinculos": [
+    {
+      "IDPRODUTO": 80068,
+      "IDSUBPRODUTO": 80068,
+      "CODIGOINTERNOFORN": "80068"
+    },
+    {
+      "IDPRODUTO": 80135,
+      "IDSUBPRODUTO": 80135,
+      "CODIGOINTERNOFORN": "80135"
+    },
+    {
+      "IDPRODUTO": 80141,
+      "IDSUBPRODUTO": 80141,
+      "CODIGOINTERNOFORN": "80141"
+    },
+    {
+      "IDPRODUTO": 80142,
+      "IDSUBPRODUTO": 80142,
+      "CODIGOINTERNOFORN": "80142"
+    },
+    {
+      "IDPRODUTO": 80165,
+      "IDSUBPRODUTO": 80165,
+      "CODIGOINTERNOFORN": "80165"
+    },
+    {
+      "IDPRODUTO": 80210,
+      "IDSUBPRODUTO": 80210,
+      "CODIGOINTERNOFORN": "80210"
+    },
+    {
+      "IDPRODUTO": 80221,
+      "IDSUBPRODUTO": 80221,
+      "CODIGOINTERNOFORN": "80221"
+    },
+    {
+      "IDPRODUTO": 80222,
+      "IDSUBPRODUTO": 80222,
+      "CODIGOINTERNOFORN": "80222"
+    },
+    {
+      "IDPRODUTO": 80228,
+      "IDSUBPRODUTO": 80228,
+      "CODIGOINTERNOFORN": "80228"
+    },
+    {
+      "IDPRODUTO": 80248,
+      "IDSUBPRODUTO": 80248,
+      "CODIGOINTERNOFORN": "80248"
+    },
+    {
+      "IDPRODUTO": 80349,
+      "IDSUBPRODUTO": 80349,
+      "CODIGOINTERNOFORN": "80349"
+    },
+    {
+      "IDPRODUTO": 80352,
+      "IDSUBPRODUTO": 80352,
+      "CODIGOINTERNOFORN": "80352"
+    },
+    {
+      "IDPRODUTO": 80356,
+      "IDSUBPRODUTO": 80356,
+      "CODIGOINTERNOFORN": "80356"
+    },
+    {
+      "IDPRODUTO": 80526,
+      "IDSUBPRODUTO": 80526,
+      "CODIGOINTERNOFORN": "80526"
+    },
+    {
+      "IDPRODUTO": 80598,
+      "IDSUBPRODUTO": 80598,
+      "CODIGOINTERNOFORN": "80598"
+    },
+    {
+      "IDPRODUTO": 80777,
+      "IDSUBPRODUTO": 80777,
+      "CODIGOINTERNOFORN": "80777"
+    },
+    {
+      "IDPRODUTO": 80872,
+      "IDSUBPRODUTO": 80872,
+      "CODIGOINTERNOFORN": "80872"
+    },
+    {
+      "IDPRODUTO": 81334,
+      "IDSUBPRODUTO": 81334,
+      "CODIGOINTERNOFORN": "81334"
+    },
+    {
+      "IDPRODUTO": 81394,
+      "IDSUBPRODUTO": 81394,
+      "CODIGOINTERNOFORN": "81394"
+    },
+    {
+      "IDPRODUTO": 81398,
+      "IDSUBPRODUTO": 81398,
+      "CODIGOINTERNOFORN": "81398"
+    },
+    {
+      "IDPRODUTO": 81402,
+      "IDSUBPRODUTO": 81402,
+      "CODIGOINTERNOFORN": "81402"
+    },
+    {
+      "IDPRODUTO": 81455,
+      "IDSUBPRODUTO": 81455,
+      "CODIGOINTERNOFORN": "81455"
+    },
+    {
+      "IDPRODUTO": 81577,
+      "IDSUBPRODUTO": 81577,
+      "CODIGOINTERNOFORN": "81577"
+    },
+    {
+      "IDPRODUTO": 81844,
+      "IDSUBPRODUTO": 81844,
+      "CODIGOINTERNOFORN": "81844"
+    },
+    {
+      "IDPRODUTO": 82057,
+      "IDSUBPRODUTO": 82057,
+      "CODIGOINTERNOFORN": "82057"
+    },
+    {
+      "IDPRODUTO": 82061,
+      "IDSUBPRODUTO": 82061,
+      "CODIGOINTERNOFORN": "82061"
+    },
+    {
+      "IDPRODUTO": 82121,
+      "IDSUBPRODUTO": 82121,
+      "CODIGOINTERNOFORN": "82121"
+    },
+    {
+      "IDPRODUTO": 82124,
+      "IDSUBPRODUTO": 82124,
+      "CODIGOINTERNOFORN": "82124"
+    },
+    {
+      "IDPRODUTO": 82200,
+      "IDSUBPRODUTO": 82200,
+      "CODIGOINTERNOFORN": "82200"
+    },
+    {
+      "IDPRODUTO": 82252,
+      "IDSUBPRODUTO": 82252,
+      "CODIGOINTERNOFORN": "82252"
+    },
+    {
+      "IDPRODUTO": 82255,
+      "IDSUBPRODUTO": 82255,
+      "CODIGOINTERNOFORN": "82255"
+    },
+    {
+      "IDPRODUTO": 82268,
+      "IDSUBPRODUTO": 82268,
+      "CODIGOINTERNOFORN": "82268"
+    },
+    {
+      "IDPRODUTO": 82284,
+      "IDSUBPRODUTO": 82284,
+      "CODIGOINTERNOFORN": "82284"
+    },
+    {
+      "IDPRODUTO": 82351,
+      "IDSUBPRODUTO": 82351,
+      "CODIGOINTERNOFORN": "82351"
+    },
+    {
+      "IDPRODUTO": 82363,
+      "IDSUBPRODUTO": 82363,
+      "CODIGOINTERNOFORN": "82363"
+    },
+    {
+      "IDPRODUTO": 82385,
+      "IDSUBPRODUTO": 82385,
+      "CODIGOINTERNOFORN": "82385"
+    },
+    {
+      "IDPRODUTO": 82652,
+      "IDSUBPRODUTO": 82652,
+      "CODIGOINTERNOFORN": "82652"
+    },
+    {
+      "IDPRODUTO": 82708,
+      "IDSUBPRODUTO": 82708,
+      "CODIGOINTERNOFORN": "82708"
+    },
+    {
+      "IDPRODUTO": 82728,
+      "IDSUBPRODUTO": 82728,
+      "CODIGOINTERNOFORN": "82728"
+    },
+    {
+      "IDPRODUTO": 82802,
+      "IDSUBPRODUTO": 82802,
+      "CODIGOINTERNOFORN": "82802"
+    },
+    {
+      "IDPRODUTO": 82823,
+      "IDSUBPRODUTO": 82823,
+      "CODIGOINTERNOFORN": "82823"
+    },
+    {
+      "IDPRODUTO": 82953,
+      "IDSUBPRODUTO": 82953,
+      "CODIGOINTERNOFORN": "82953"
+    },
+    {
+      "IDPRODUTO": 82973,
+      "IDSUBPRODUTO": 82973,
+      "CODIGOINTERNOFORN": "82973"
+    },
+    {
+      "IDPRODUTO": 82987,
+      "IDSUBPRODUTO": 82987,
+      "CODIGOINTERNOFORN": "82987"
+    },
+    {
+      "IDPRODUTO": 83006,
+      "IDSUBPRODUTO": 83006,
+      "CODIGOINTERNOFORN": "83006"
+    },
+    {
+      "IDPRODUTO": 83020,
+      "IDSUBPRODUTO": 83020,
+      "CODIGOINTERNOFORN": "83020"
+    },
+    {
+      "IDPRODUTO": 83024,
+      "IDSUBPRODUTO": 83024,
+      "CODIGOINTERNOFORN": "83024"
+    },
+    {
+      "IDPRODUTO": 83030,
+      "IDSUBPRODUTO": 83030,
+      "CODIGOINTERNOFORN": "83030"
+    },
+    {
+      "IDPRODUTO": 83256,
+      "IDSUBPRODUTO": 83256,
+      "CODIGOINTERNOFORN": "83256"
+    },
+    {
+      "IDPRODUTO": 83291,
+      "IDSUBPRODUTO": 83291,
+      "CODIGOINTERNOFORN": "83291"
+    },
+    {
+      "IDPRODUTO": 83311,
+      "IDSUBPRODUTO": 83311,
+      "CODIGOINTERNOFORN": "83311"
+    },
+    {
+      "IDPRODUTO": 83365,
+      "IDSUBPRODUTO": 83365,
+      "CODIGOINTERNOFORN": "83365"
+    },
+    {
+      "IDPRODUTO": 83459,
+      "IDSUBPRODUTO": 83459,
+      "CODIGOINTERNOFORN": "83459"
+    },
+    {
+      "IDPRODUTO": 83499,
+      "IDSUBPRODUTO": 83499,
+      "CODIGOINTERNOFORN": "83499"
+    },
+    {
+      "IDPRODUTO": 83501,
+      "IDSUBPRODUTO": 83501,
+      "CODIGOINTERNOFORN": "83501"
+    },
+    {
+      "IDPRODUTO": 83509,
+      "IDSUBPRODUTO": 83509,
+      "CODIGOINTERNOFORN": "83509"
+    },
+    {
+      "IDPRODUTO": 83541,
+      "IDSUBPRODUTO": 83541,
+      "CODIGOINTERNOFORN": "83541"
+    },
+    {
+      "IDPRODUTO": 83679,
+      "IDSUBPRODUTO": 83679,
+      "CODIGOINTERNOFORN": "83679"
+    },
+    {
+      "IDPRODUTO": 83696,
+      "IDSUBPRODUTO": 83696,
+      "CODIGOINTERNOFORN": "83696"
+    },
+    {
+      "IDPRODUTO": 83705,
+      "IDSUBPRODUTO": 83705,
+      "CODIGOINTERNOFORN": "83705"
+    },
+    {
+      "IDPRODUTO": 83728,
+      "IDSUBPRODUTO": 83728,
+      "CODIGOINTERNOFORN": "83728"
+    },
+    {
+      "IDPRODUTO": 83760,
+      "IDSUBPRODUTO": 83760,
+      "CODIGOINTERNOFORN": "83760"
+    },
+    {
+      "IDPRODUTO": 83772,
+      "IDSUBPRODUTO": 83772,
+      "CODIGOINTERNOFORN": "83772"
+    },
+    {
+      "IDPRODUTO": 83793,
+      "IDSUBPRODUTO": 83793,
+      "CODIGOINTERNOFORN": "83793"
+    },
+    {
+      "IDPRODUTO": 83820,
+      "IDSUBPRODUTO": 83820,
+      "CODIGOINTERNOFORN": "83820"
+    },
+    {
+      "IDPRODUTO": 83835,
+      "IDSUBPRODUTO": 83835,
+      "CODIGOINTERNOFORN": "83835"
+    },
+    {
+      "IDPRODUTO": 83908,
+      "IDSUBPRODUTO": 83908,
+      "CODIGOINTERNOFORN": "83908"
+    },
+    {
+      "IDPRODUTO": 83927,
+      "IDSUBPRODUTO": 83927,
+      "CODIGOINTERNOFORN": "83927"
+    },
+    {
+      "IDPRODUTO": 83940,
+      "IDSUBPRODUTO": 83940,
+      "CODIGOINTERNOFORN": "83940"
+    },
+    {
+      "IDPRODUTO": 83979,
+      "IDSUBPRODUTO": 83979,
+      "CODIGOINTERNOFORN": "83979"
+    },
+    {
+      "IDPRODUTO": 84054,
+      "IDSUBPRODUTO": 84054,
+      "CODIGOINTERNOFORN": "84054"
+    },
+    {
+      "IDPRODUTO": 84068,
+      "IDSUBPRODUTO": 84068,
+      "CODIGOINTERNOFORN": "84068"
+    },
+    {
+      "IDPRODUTO": 84157,
+      "IDSUBPRODUTO": 84157,
+      "CODIGOINTERNOFORN": "84157"
+    },
+    {
+      "IDPRODUTO": 84382,
+      "IDSUBPRODUTO": 84382,
+      "CODIGOINTERNOFORN": "84382"
+    },
+    {
+      "IDPRODUTO": 84393,
+      "IDSUBPRODUTO": 84393,
+      "CODIGOINTERNOFORN": "84393"
+    },
+    {
+      "IDPRODUTO": 84410,
+      "IDSUBPRODUTO": 84410,
+      "CODIGOINTERNOFORN": "84410"
+    },
+    {
+      "IDPRODUTO": 84411,
+      "IDSUBPRODUTO": 84411,
+      "CODIGOINTERNOFORN": "84411"
+    },
+    {
+      "IDPRODUTO": 84421,
+      "IDSUBPRODUTO": 84421,
+      "CODIGOINTERNOFORN": "84421"
+    },
+    {
+      "IDPRODUTO": 84458,
+      "IDSUBPRODUTO": 84458,
+      "CODIGOINTERNOFORN": "84458"
+    },
+    {
+      "IDPRODUTO": 84498,
+      "IDSUBPRODUTO": 84498,
+      "CODIGOINTERNOFORN": "84498"
+    },
+    {
+      "IDPRODUTO": 84513,
+      "IDSUBPRODUTO": 84513,
+      "CODIGOINTERNOFORN": "84513"
+    },
+    {
+      "IDPRODUTO": 84547,
+      "IDSUBPRODUTO": 84547,
+      "CODIGOINTERNOFORN": "84547"
+    },
+    {
+      "IDPRODUTO": 84577,
+      "IDSUBPRODUTO": 84577,
+      "CODIGOINTERNOFORN": "84577"
+    },
+    {
+      "IDPRODUTO": 84602,
+      "IDSUBPRODUTO": 84602,
+      "CODIGOINTERNOFORN": "84602"
+    },
+    {
+      "IDPRODUTO": 84634,
+      "IDSUBPRODUTO": 84634,
+      "CODIGOINTERNOFORN": "84634"
+    },
+    {
+      "IDPRODUTO": 84647,
+      "IDSUBPRODUTO": 84647,
+      "CODIGOINTERNOFORN": "84647"
+    },
+    {
+      "IDPRODUTO": 84686,
+      "IDSUBPRODUTO": 84686,
+      "CODIGOINTERNOFORN": "84686"
+    },
+    {
+      "IDPRODUTO": 84700,
+      "IDSUBPRODUTO": 84700,
+      "CODIGOINTERNOFORN": "84700"
+    },
+    {
+      "IDPRODUTO": 84739,
+      "IDSUBPRODUTO": 84739,
+      "CODIGOINTERNOFORN": "84739"
+    },
+    {
+      "IDPRODUTO": 84841,
+      "IDSUBPRODUTO": 84841,
+      "CODIGOINTERNOFORN": "84841"
+    },
+    {
+      "IDPRODUTO": 84868,
+      "IDSUBPRODUTO": 84868,
+      "CODIGOINTERNOFORN": "84868"
+    },
+    {
+      "IDPRODUTO": 84882,
+      "IDSUBPRODUTO": 84882,
+      "CODIGOINTERNOFORN": "84882"
+    },
+    {
+      "IDPRODUTO": 85000,
+      "IDSUBPRODUTO": 85000,
+      "CODIGOINTERNOFORN": "85000"
+    },
+    {
+      "IDPRODUTO": 85003,
+      "IDSUBPRODUTO": 85003,
+      "CODIGOINTERNOFORN": "85003"
+    },
+    {
+      "IDPRODUTO": 85005,
+      "IDSUBPRODUTO": 85005,
+      "CODIGOINTERNOFORN": "85005"
+    },
+    {
+      "IDPRODUTO": 85006,
+      "IDSUBPRODUTO": 85006,
+      "CODIGOINTERNOFORN": "85006"
+    },
+    {
+      "IDPRODUTO": 85046,
+      "IDSUBPRODUTO": 85046,
+      "CODIGOINTERNOFORN": "85046"
+    },
+    {
+      "IDPRODUTO": 85055,
+      "IDSUBPRODUTO": 85055,
+      "CODIGOINTERNOFORN": "85055"
+    },
+    {
+      "IDPRODUTO": 85080,
+      "IDSUBPRODUTO": 85080,
+      "CODIGOINTERNOFORN": "85080"
+    },
+    {
+      "IDPRODUTO": 85289,
+      "IDSUBPRODUTO": 85289,
+      "CODIGOINTERNOFORN": "85289"
+    },
+    {
+      "IDPRODUTO": 85302,
+      "IDSUBPRODUTO": 85302,
+      "CODIGOINTERNOFORN": "85302"
+    },
+    {
+      "IDPRODUTO": 85307,
+      "IDSUBPRODUTO": 85307,
+      "CODIGOINTERNOFORN": "85307"
+    },
+    {
+      "IDPRODUTO": 85324,
+      "IDSUBPRODUTO": 85324,
+      "CODIGOINTERNOFORN": "85324"
+    },
+    {
+      "IDPRODUTO": 85325,
+      "IDSUBPRODUTO": 85325,
+      "CODIGOINTERNOFORN": "85325"
+    },
+    {
+      "IDPRODUTO": 85328,
+      "IDSUBPRODUTO": 85328,
+      "CODIGOINTERNOFORN": "85328"
+    },
+    {
+      "IDPRODUTO": 85329,
+      "IDSUBPRODUTO": 85329,
+      "CODIGOINTERNOFORN": "85329"
+    },
+    {
+      "IDPRODUTO": 85372,
+      "IDSUBPRODUTO": 85372,
+      "CODIGOINTERNOFORN": "85372"
+    },
+    {
+      "IDPRODUTO": 85418,
+      "IDSUBPRODUTO": 85418,
+      "CODIGOINTERNOFORN": "85418"
+    },
+    {
+      "IDPRODUTO": 85484,
+      "IDSUBPRODUTO": 85484,
+      "CODIGOINTERNOFORN": "85484"
+    },
+    {
+      "IDPRODUTO": 85508,
+      "IDSUBPRODUTO": 85508,
+      "CODIGOINTERNOFORN": "85508"
+    },
+    {
+      "IDPRODUTO": 85525,
+      "IDSUBPRODUTO": 85525,
+      "CODIGOINTERNOFORN": "85525"
+    },
+    {
+      "IDPRODUTO": 85564,
+      "IDSUBPRODUTO": 85564,
+      "CODIGOINTERNOFORN": "85564"
+    },
+    {
+      "IDPRODUTO": 85603,
+      "IDSUBPRODUTO": 85603,
+      "CODIGOINTERNOFORN": "85603"
+    },
+    {
+      "IDPRODUTO": 85607,
+      "IDSUBPRODUTO": 85607,
+      "CODIGOINTERNOFORN": "85607"
+    },
+    {
+      "IDPRODUTO": 85723,
+      "IDSUBPRODUTO": 85723,
+      "CODIGOINTERNOFORN": "85723"
+    },
+    {
+      "IDPRODUTO": 85725,
+      "IDSUBPRODUTO": 85725,
+      "CODIGOINTERNOFORN": "85725"
+    },
+    {
+      "IDPRODUTO": 85774,
+      "IDSUBPRODUTO": 85774,
+      "CODIGOINTERNOFORN": "85774"
+    },
+    {
+      "IDPRODUTO": 85784,
+      "IDSUBPRODUTO": 85784,
+      "CODIGOINTERNOFORN": "85784"
+    },
+    {
+      "IDPRODUTO": 85786,
+      "IDSUBPRODUTO": 85786,
+      "CODIGOINTERNOFORN": "85786"
+    },
+    {
+      "IDPRODUTO": 85809,
+      "IDSUBPRODUTO": 85809,
+      "CODIGOINTERNOFORN": "85809"
+    },
+    {
+      "IDPRODUTO": 85827,
+      "IDSUBPRODUTO": 85827,
+      "CODIGOINTERNOFORN": "85827"
+    },
+    {
+      "IDPRODUTO": 85863,
+      "IDSUBPRODUTO": 85863,
+      "CODIGOINTERNOFORN": "85863"
+    },
+    {
+      "IDPRODUTO": 85865,
+      "IDSUBPRODUTO": 85865,
+      "CODIGOINTERNOFORN": "85865"
+    },
+    {
+      "IDPRODUTO": 85938,
+      "IDSUBPRODUTO": 85938,
+      "CODIGOINTERNOFORN": "85938"
+    },
+    {
+      "IDPRODUTO": 85939,
+      "IDSUBPRODUTO": 85939,
+      "CODIGOINTERNOFORN": "85939"
+    },
+    {
+      "IDPRODUTO": 86027,
+      "IDSUBPRODUTO": 86027,
+      "CODIGOINTERNOFORN": "86027"
+    },
+    {
+      "IDPRODUTO": 86039,
+      "IDSUBPRODUTO": 86039,
+      "CODIGOINTERNOFORN": "86039"
+    },
+    {
+      "IDPRODUTO": 86080,
+      "IDSUBPRODUTO": 86080,
+      "CODIGOINTERNOFORN": "86080"
+    },
+    {
+      "IDPRODUTO": 86087,
+      "IDSUBPRODUTO": 86087,
+      "CODIGOINTERNOFORN": "86087"
+    },
+    {
+      "IDPRODUTO": 86095,
+      "IDSUBPRODUTO": 86095,
+      "CODIGOINTERNOFORN": "86095"
+    },
+    {
+      "IDPRODUTO": 86096,
+      "IDSUBPRODUTO": 86096,
+      "CODIGOINTERNOFORN": "86096"
+    },
+    {
+      "IDPRODUTO": 86114,
+      "IDSUBPRODUTO": 86114,
+      "CODIGOINTERNOFORN": "86114"
+    },
+    {
+      "IDPRODUTO": 86143,
+      "IDSUBPRODUTO": 86143,
+      "CODIGOINTERNOFORN": "86143"
+    },
+    {
+      "IDPRODUTO": 86212,
+      "IDSUBPRODUTO": 86212,
+      "CODIGOINTERNOFORN": "86212"
+    },
+    {
+      "IDPRODUTO": 86233,
+      "IDSUBPRODUTO": 86233,
+      "CODIGOINTERNOFORN": "86233"
+    },
+    {
+      "IDPRODUTO": 86238,
+      "IDSUBPRODUTO": 86238,
+      "CODIGOINTERNOFORN": "86238"
+    },
+    {
+      "IDPRODUTO": 86241,
+      "IDSUBPRODUTO": 86241,
+      "CODIGOINTERNOFORN": "86241"
+    },
+    {
+      "IDPRODUTO": 86267,
+      "IDSUBPRODUTO": 86267,
+      "CODIGOINTERNOFORN": "86267"
+    },
+    {
+      "IDPRODUTO": 86481,
+      "IDSUBPRODUTO": 86481,
+      "CODIGOINTERNOFORN": "86481"
+    },
+    {
+      "IDPRODUTO": 86497,
+      "IDSUBPRODUTO": 86497,
+      "CODIGOINTERNOFORN": "86497"
+    },
+    {
+      "IDPRODUTO": 86535,
+      "IDSUBPRODUTO": 86535,
+      "CODIGOINTERNOFORN": "86535"
+    },
+    {
+      "IDPRODUTO": 86581,
+      "IDSUBPRODUTO": 86581,
+      "CODIGOINTERNOFORN": "86581"
+    },
+    {
+      "IDPRODUTO": 86594,
+      "IDSUBPRODUTO": 86594,
+      "CODIGOINTERNOFORN": "86594"
+    },
+    {
+      "IDPRODUTO": 86616,
+      "IDSUBPRODUTO": 86616,
+      "CODIGOINTERNOFORN": "86616"
+    },
+    {
+      "IDPRODUTO": 86617,
+      "IDSUBPRODUTO": 86617,
+      "CODIGOINTERNOFORN": "86617"
+    },
+    {
+      "IDPRODUTO": 86638,
+      "IDSUBPRODUTO": 86638,
+      "CODIGOINTERNOFORN": "86638"
+    },
+    {
+      "IDPRODUTO": 86760,
+      "IDSUBPRODUTO": 86760,
+      "CODIGOINTERNOFORN": "86760"
+    },
+    {
+      "IDPRODUTO": 86767,
+      "IDSUBPRODUTO": 86767,
+      "CODIGOINTERNOFORN": "86767"
+    },
+    {
+      "IDPRODUTO": 86777,
+      "IDSUBPRODUTO": 86777,
+      "CODIGOINTERNOFORN": "86777"
+    },
+    {
+      "IDPRODUTO": 86889,
+      "IDSUBPRODUTO": 86889,
+      "CODIGOINTERNOFORN": "86889"
+    },
+    {
+      "IDPRODUTO": 87533,
+      "IDSUBPRODUTO": 87533,
+      "CODIGOINTERNOFORN": "87533"
+    },
+    {
+      "IDPRODUTO": 88011,
+      "IDSUBPRODUTO": 88011,
+      "CODIGOINTERNOFORN": "88011"
+    },
+    {
+      "IDPRODUTO": 88030,
+      "IDSUBPRODUTO": 88030,
+      "CODIGOINTERNOFORN": "88030"
+    },
+    {
+      "IDPRODUTO": 88031,
+      "IDSUBPRODUTO": 88031,
+      "CODIGOINTERNOFORN": "88031"
+    },
+    {
+      "IDPRODUTO": 88032,
+      "IDSUBPRODUTO": 88032,
+      "CODIGOINTERNOFORN": "88032"
+    },
+    {
+      "IDPRODUTO": 88119,
+      "IDSUBPRODUTO": 88119,
+      "CODIGOINTERNOFORN": "88119"
+    },
+    {
+      "IDPRODUTO": 88150,
+      "IDSUBPRODUTO": 88150,
+      "CODIGOINTERNOFORN": "88150"
+    },
+    {
+      "IDPRODUTO": 88185,
+      "IDSUBPRODUTO": 88185,
+      "CODIGOINTERNOFORN": "88185"
+    },
+    {
+      "IDPRODUTO": 88695,
+      "IDSUBPRODUTO": 88695,
+      "CODIGOINTERNOFORN": "88695"
+    },
+    {
+      "IDPRODUTO": 88743,
+      "IDSUBPRODUTO": 88743,
+      "CODIGOINTERNOFORN": "88743"
+    },
+    {
+      "IDPRODUTO": 88803,
+      "IDSUBPRODUTO": 88803,
+      "CODIGOINTERNOFORN": "88803"
+    },
+    {
+      "IDPRODUTO": 88857,
+      "IDSUBPRODUTO": 88857,
+      "CODIGOINTERNOFORN": "88857"
+    },
+    {
+      "IDPRODUTO": 88860,
+      "IDSUBPRODUTO": 88860,
+      "CODIGOINTERNOFORN": "88860"
+    },
+    {
+      "IDPRODUTO": 88864,
+      "IDSUBPRODUTO": 88864,
+      "CODIGOINTERNOFORN": "88864"
+    },
+    {
+      "IDPRODUTO": 89617,
+      "IDSUBPRODUTO": 89617,
+      "CODIGOINTERNOFORN": "89617"
+    },
+    {
+      "IDPRODUTO": 89618,
+      "IDSUBPRODUTO": 89618,
+      "CODIGOINTERNOFORN": "89618"
+    },
+    {
+      "IDPRODUTO": 89693,
+      "IDSUBPRODUTO": 89693,
+      "CODIGOINTERNOFORN": "89693"
+    },
+    {
+      "IDPRODUTO": 89754,
+      "IDSUBPRODUTO": 89754,
+      "CODIGOINTERNOFORN": "89754"
+    },
+    {
+      "IDPRODUTO": 89785,
+      "IDSUBPRODUTO": 89785,
+      "CODIGOINTERNOFORN": "89785"
+    },
+    {
+      "IDPRODUTO": 89788,
+      "IDSUBPRODUTO": 89788,
+      "CODIGOINTERNOFORN": "89788"
+    },
+    {
+      "IDPRODUTO": 89813,
+      "IDSUBPRODUTO": 89813,
+      "CODIGOINTERNOFORN": "89813"
+    },
+    {
+      "IDPRODUTO": 89879,
+      "IDSUBPRODUTO": 89879,
+      "CODIGOINTERNOFORN": "89879"
+    },
+    {
+      "IDPRODUTO": 89899,
+      "IDSUBPRODUTO": 89899,
+      "CODIGOINTERNOFORN": "89899"
+    },
+    {
+      "IDPRODUTO": 89903,
+      "IDSUBPRODUTO": 89903,
+      "CODIGOINTERNOFORN": "89903"
+    },
+    {
+      "IDPRODUTO": 89995,
+      "IDSUBPRODUTO": 89995,
+      "CODIGOINTERNOFORN": "89995"
+    },
+    {
+      "IDPRODUTO": 90000,
+      "IDSUBPRODUTO": 90000,
+      "CODIGOINTERNOFORN": "90000"
+    },
+    {
+      "IDPRODUTO": 90057,
+      "IDSUBPRODUTO": 90057,
+      "CODIGOINTERNOFORN": "90057"
+    },
+    {
+      "IDPRODUTO": 90076,
+      "IDSUBPRODUTO": 90076,
+      "CODIGOINTERNOFORN": "90076"
+    },
+    {
+      "IDPRODUTO": 90082,
+      "IDSUBPRODUTO": 90082,
+      "CODIGOINTERNOFORN": "90082"
+    },
+    {
+      "IDPRODUTO": 90146,
+      "IDSUBPRODUTO": 90146,
+      "CODIGOINTERNOFORN": "90146"
+    },
+    {
+      "IDPRODUTO": 90191,
+      "IDSUBPRODUTO": 90191,
+      "CODIGOINTERNOFORN": "90191"
+    },
+    {
+      "IDPRODUTO": 90198,
+      "IDSUBPRODUTO": 90198,
+      "CODIGOINTERNOFORN": "90198"
+    },
+    {
+      "IDPRODUTO": 90200,
+      "IDSUBPRODUTO": 90200,
+      "CODIGOINTERNOFORN": "90200"
+    },
+    {
+      "IDPRODUTO": 90206,
+      "IDSUBPRODUTO": 90206,
+      "CODIGOINTERNOFORN": "90206"
+    },
+    {
+      "IDPRODUTO": 90207,
+      "IDSUBPRODUTO": 90207,
+      "CODIGOINTERNOFORN": "90207"
+    },
+    {
+      "IDPRODUTO": 90208,
+      "IDSUBPRODUTO": 90208,
+      "CODIGOINTERNOFORN": "90208"
+    },
+    {
+      "IDPRODUTO": 90217,
+      "IDSUBPRODUTO": 90217,
+      "CODIGOINTERNOFORN": "90217"
+    },
+    {
+      "IDPRODUTO": 90282,
+      "IDSUBPRODUTO": 90282,
+      "CODIGOINTERNOFORN": "90282"
+    },
+    {
+      "IDPRODUTO": 90365,
+      "IDSUBPRODUTO": 90365,
+      "CODIGOINTERNOFORN": "90365"
+    },
+    {
+      "IDPRODUTO": 90367,
+      "IDSUBPRODUTO": 90367,
+      "CODIGOINTERNOFORN": "90367"
+    },
+    {
+      "IDPRODUTO": 90368,
+      "IDSUBPRODUTO": 90368,
+      "CODIGOINTERNOFORN": "90368"
+    },
+    {
+      "IDPRODUTO": 90398,
+      "IDSUBPRODUTO": 90398,
+      "CODIGOINTERNOFORN": "90398"
+    },
+    {
+      "IDPRODUTO": 90453,
+      "IDSUBPRODUTO": 90453,
+      "CODIGOINTERNOFORN": "90453"
+    },
+    {
+      "IDPRODUTO": 90455,
+      "IDSUBPRODUTO": 90455,
+      "CODIGOINTERNOFORN": "90455"
+    },
+    {
+      "IDPRODUTO": 90515,
+      "IDSUBPRODUTO": 90515,
+      "CODIGOINTERNOFORN": "90515"
+    },
+    {
+      "IDPRODUTO": 90813,
+      "IDSUBPRODUTO": 90813,
+      "CODIGOINTERNOFORN": "90813"
+    },
+    {
+      "IDPRODUTO": 90892,
+      "IDSUBPRODUTO": 90892,
+      "CODIGOINTERNOFORN": "90892"
+    },
+    {
+      "IDPRODUTO": 90908,
+      "IDSUBPRODUTO": 90908,
+      "CODIGOINTERNOFORN": "90908"
+    },
+    {
+      "IDPRODUTO": 90988,
+      "IDSUBPRODUTO": 90988,
+      "CODIGOINTERNOFORN": "90988"
+    },
+    {
+      "IDPRODUTO": 91096,
+      "IDSUBPRODUTO": 91096,
+      "CODIGOINTERNOFORN": "91096"
+    },
+    {
+      "IDPRODUTO": 91130,
+      "IDSUBPRODUTO": 91130,
+      "CODIGOINTERNOFORN": "91130"
+    },
+    {
+      "IDPRODUTO": 91142,
+      "IDSUBPRODUTO": 91142,
+      "CODIGOINTERNOFORN": "91142"
+    },
+    {
+      "IDPRODUTO": 91146,
+      "IDSUBPRODUTO": 91146,
+      "CODIGOINTERNOFORN": "91146"
+    },
+    {
+      "IDPRODUTO": 91162,
+      "IDSUBPRODUTO": 91162,
+      "CODIGOINTERNOFORN": "91162"
+    },
+    {
+      "IDPRODUTO": 91230,
+      "IDSUBPRODUTO": 91230,
+      "CODIGOINTERNOFORN": "91230"
+    },
+    {
+      "IDPRODUTO": 91242,
+      "IDSUBPRODUTO": 91242,
+      "CODIGOINTERNOFORN": "91242"
+    },
+    {
+      "IDPRODUTO": 91249,
+      "IDSUBPRODUTO": 91249,
+      "CODIGOINTERNOFORN": "91249"
+    },
+    {
+      "IDPRODUTO": 91250,
+      "IDSUBPRODUTO": 91250,
+      "CODIGOINTERNOFORN": "91250"
+    },
+    {
+      "IDPRODUTO": 91256,
+      "IDSUBPRODUTO": 91256,
+      "CODIGOINTERNOFORN": "91256"
+    },
+    {
+      "IDPRODUTO": 91260,
+      "IDSUBPRODUTO": 91260,
+      "CODIGOINTERNOFORN": "91260"
+    },
+    {
+      "IDPRODUTO": 91272,
+      "IDSUBPRODUTO": 91272,
+      "CODIGOINTERNOFORN": "91272"
+    },
+    {
+      "IDPRODUTO": 91295,
+      "IDSUBPRODUTO": 91295,
+      "CODIGOINTERNOFORN": "91295"
+    },
+    {
+      "IDPRODUTO": 91348,
+      "IDSUBPRODUTO": 91348,
+      "CODIGOINTERNOFORN": "91348"
+    },
+    {
+      "IDPRODUTO": 91426,
+      "IDSUBPRODUTO": 91426,
+      "CODIGOINTERNOFORN": "91426"
+    },
+    {
+      "IDPRODUTO": 91430,
+      "IDSUBPRODUTO": 91430,
+      "CODIGOINTERNOFORN": "91430"
+    },
+    {
+      "IDPRODUTO": 91432,
+      "IDSUBPRODUTO": 91432,
+      "CODIGOINTERNOFORN": "91432"
+    },
+    {
+      "IDPRODUTO": 91443,
+      "IDSUBPRODUTO": 91443,
+      "CODIGOINTERNOFORN": "91443"
+    },
+    {
+      "IDPRODUTO": 91976,
+      "IDSUBPRODUTO": 91976,
+      "CODIGOINTERNOFORN": "91976"
+    },
+    {
+      "IDPRODUTO": 91977,
+      "IDSUBPRODUTO": 91977,
+      "CODIGOINTERNOFORN": "91977"
+    },
+    {
+      "IDPRODUTO": 92017,
+      "IDSUBPRODUTO": 92017,
+      "CODIGOINTERNOFORN": "92017"
+    },
+    {
+      "IDPRODUTO": 92020,
+      "IDSUBPRODUTO": 92020,
+      "CODIGOINTERNOFORN": "92020"
+    },
+    {
+      "IDPRODUTO": 92021,
+      "IDSUBPRODUTO": 92021,
+      "CODIGOINTERNOFORN": "92021"
+    },
+    {
+      "IDPRODUTO": 92062,
+      "IDSUBPRODUTO": 92062,
+      "CODIGOINTERNOFORN": "92062"
+    },
+    {
+      "IDPRODUTO": 92079,
+      "IDSUBPRODUTO": 92079,
+      "CODIGOINTERNOFORN": "92079"
+    },
+    {
+      "IDPRODUTO": 92158,
+      "IDSUBPRODUTO": 92158,
+      "CODIGOINTERNOFORN": "92158"
+    },
+    {
+      "IDPRODUTO": 92189,
+      "IDSUBPRODUTO": 92189,
+      "CODIGOINTERNOFORN": "92189"
+    },
+    {
+      "IDPRODUTO": 92225,
+      "IDSUBPRODUTO": 92225,
+      "CODIGOINTERNOFORN": "92225"
+    },
+    {
+      "IDPRODUTO": 92257,
+      "IDSUBPRODUTO": 92257,
+      "CODIGOINTERNOFORN": "92257"
+    },
+    {
+      "IDPRODUTO": 92259,
+      "IDSUBPRODUTO": 92259,
+      "CODIGOINTERNOFORN": "92259"
+    },
+    {
+      "IDPRODUTO": 92260,
+      "IDSUBPRODUTO": 92260,
+      "CODIGOINTERNOFORN": "92260"
+    },
+    {
+      "IDPRODUTO": 92380,
+      "IDSUBPRODUTO": 92380,
+      "CODIGOINTERNOFORN": "92380"
+    },
+    {
+      "IDPRODUTO": 92392,
+      "IDSUBPRODUTO": 92392,
+      "CODIGOINTERNOFORN": "92392"
+    },
+    {
+      "IDPRODUTO": 92396,
+      "IDSUBPRODUTO": 92396,
+      "CODIGOINTERNOFORN": "92396"
+    },
+    {
+      "IDPRODUTO": 92435,
+      "IDSUBPRODUTO": 92435,
+      "CODIGOINTERNOFORN": "92435"
+    },
+    {
+      "IDPRODUTO": 92440,
+      "IDSUBPRODUTO": 92440,
+      "CODIGOINTERNOFORN": "92440"
+    },
+    {
+      "IDPRODUTO": 92468,
+      "IDSUBPRODUTO": 92468,
+      "CODIGOINTERNOFORN": "92468"
+    },
+    {
+      "IDPRODUTO": 92575,
+      "IDSUBPRODUTO": 92575,
+      "CODIGOINTERNOFORN": "92575"
+    },
+    {
+      "IDPRODUTO": 92585,
+      "IDSUBPRODUTO": 92585,
+      "CODIGOINTERNOFORN": "92585"
+    },
+    {
+      "IDPRODUTO": 93251,
+      "IDSUBPRODUTO": 93251,
+      "CODIGOINTERNOFORN": "93251"
+    },
+    {
+      "IDPRODUTO": 93262,
+      "IDSUBPRODUTO": 93262,
+      "CODIGOINTERNOFORN": "93262"
+    },
+    {
+      "IDPRODUTO": 93294,
+      "IDSUBPRODUTO": 93294,
+      "CODIGOINTERNOFORN": "93294"
+    },
+    {
+      "IDPRODUTO": 93300,
+      "IDSUBPRODUTO": 93300,
+      "CODIGOINTERNOFORN": "93300"
+    },
+    {
+      "IDPRODUTO": 93335,
+      "IDSUBPRODUTO": 93335,
+      "CODIGOINTERNOFORN": "93335"
+    },
+    {
+      "IDPRODUTO": 93336,
+      "IDSUBPRODUTO": 93336,
+      "CODIGOINTERNOFORN": "93336"
+    },
+    {
+      "IDPRODUTO": 93346,
+      "IDSUBPRODUTO": 93346,
+      "CODIGOINTERNOFORN": "93346"
+    },
+    {
+      "IDPRODUTO": 93372,
+      "IDSUBPRODUTO": 93372,
+      "CODIGOINTERNOFORN": "93372"
+    },
+    {
+      "IDPRODUTO": 93382,
+      "IDSUBPRODUTO": 93382,
+      "CODIGOINTERNOFORN": "93382"
+    },
+    {
+      "IDPRODUTO": 93412,
+      "IDSUBPRODUTO": 93412,
+      "CODIGOINTERNOFORN": "93412"
+    },
+    {
+      "IDPRODUTO": 93414,
+      "IDSUBPRODUTO": 93414,
+      "CODIGOINTERNOFORN": "93414"
+    },
+    {
+      "IDPRODUTO": 93809,
+      "IDSUBPRODUTO": 93809,
+      "CODIGOINTERNOFORN": "93809"
+    },
+    {
+      "IDPRODUTO": 94008,
+      "IDSUBPRODUTO": 94008,
+      "CODIGOINTERNOFORN": "94008"
+    },
+    {
+      "IDPRODUTO": 94063,
+      "IDSUBPRODUTO": 94063,
+      "CODIGOINTERNOFORN": "94063"
+    },
+    {
+      "IDPRODUTO": 94071,
+      "IDSUBPRODUTO": 94071,
+      "CODIGOINTERNOFORN": "94071"
+    },
+    {
+      "IDPRODUTO": 94982,
+      "IDSUBPRODUTO": 94982,
+      "CODIGOINTERNOFORN": "94982"
+    },
+    {
+      "IDPRODUTO": 94983,
+      "IDSUBPRODUTO": 94983,
+      "CODIGOINTERNOFORN": "94983"
+    },
+    {
+      "IDPRODUTO": 95043,
+      "IDSUBPRODUTO": 95043,
+      "CODIGOINTERNOFORN": "95043"
+    },
+    {
+      "IDPRODUTO": 95057,
+      "IDSUBPRODUTO": 95057,
+      "CODIGOINTERNOFORN": "95057"
+    },
+    {
+      "IDPRODUTO": 95058,
+      "IDSUBPRODUTO": 95058,
+      "CODIGOINTERNOFORN": "95058"
+    },
+    {
+      "IDPRODUTO": 95117,
+      "IDSUBPRODUTO": 95117,
+      "CODIGOINTERNOFORN": "95117"
+    },
+    {
+      "IDPRODUTO": 95137,
+      "IDSUBPRODUTO": 95137,
+      "CODIGOINTERNOFORN": "95137"
+    },
+    {
+      "IDPRODUTO": 95157,
+      "IDSUBPRODUTO": 95157,
+      "CODIGOINTERNOFORN": "95157"
+    },
+    {
+      "IDPRODUTO": 95159,
+      "IDSUBPRODUTO": 95159,
+      "CODIGOINTERNOFORN": "95159"
+    },
+    {
+      "IDPRODUTO": 95194,
+      "IDSUBPRODUTO": 95194,
+      "CODIGOINTERNOFORN": "95194"
+    },
+    {
+      "IDPRODUTO": 95359,
+      "IDSUBPRODUTO": 95359,
+      "CODIGOINTERNOFORN": "95359"
+    },
+    {
+      "IDPRODUTO": 95380,
+      "IDSUBPRODUTO": 95380,
+      "CODIGOINTERNOFORN": "95380"
+    },
+    {
+      "IDPRODUTO": 95468,
+      "IDSUBPRODUTO": 95468,
+      "CODIGOINTERNOFORN": "95468"
+    },
+    {
+      "IDPRODUTO": 95484,
+      "IDSUBPRODUTO": 95484,
+      "CODIGOINTERNOFORN": "95484"
+    },
+    {
+      "IDPRODUTO": 95490,
+      "IDSUBPRODUTO": 95490,
+      "CODIGOINTERNOFORN": "95490"
+    },
+    {
+      "IDPRODUTO": 95491,
+      "IDSUBPRODUTO": 95491,
+      "CODIGOINTERNOFORN": "95491"
+    },
+    {
+      "IDPRODUTO": 95493,
+      "IDSUBPRODUTO": 95493,
+      "CODIGOINTERNOFORN": "95493"
+    },
+    {
+      "IDPRODUTO": 95593,
+      "IDSUBPRODUTO": 95593,
+      "CODIGOINTERNOFORN": "95593"
+    },
+    {
+      "IDPRODUTO": 95606,
+      "IDSUBPRODUTO": 95606,
+      "CODIGOINTERNOFORN": "95606"
+    },
+    {
+      "IDPRODUTO": 95633,
+      "IDSUBPRODUTO": 95633,
+      "CODIGOINTERNOFORN": "95633"
+    },
+    {
+      "IDPRODUTO": 95640,
+      "IDSUBPRODUTO": 95640,
+      "CODIGOINTERNOFORN": "95640"
+    },
+    {
+      "IDPRODUTO": 95642,
+      "IDSUBPRODUTO": 95642,
+      "CODIGOINTERNOFORN": "95642"
+    },
+    {
+      "IDPRODUTO": 96289,
+      "IDSUBPRODUTO": 96289,
+      "CODIGOINTERNOFORN": "96289"
+    },
+    {
+      "IDPRODUTO": 96309,
+      "IDSUBPRODUTO": 96309,
+      "CODIGOINTERNOFORN": "96309"
+    },
+    {
+      "IDPRODUTO": 96310,
+      "IDSUBPRODUTO": 96310,
+      "CODIGOINTERNOFORN": "96310"
+    },
+    {
+      "IDPRODUTO": 96313,
+      "IDSUBPRODUTO": 96313,
+      "CODIGOINTERNOFORN": "96313"
+    },
+    {
+      "IDPRODUTO": 96318,
+      "IDSUBPRODUTO": 96318,
+      "CODIGOINTERNOFORN": "96318"
+    },
+    {
+      "IDPRODUTO": 96320,
+      "IDSUBPRODUTO": 96320,
+      "CODIGOINTERNOFORN": "96320"
+    },
+    {
+      "IDPRODUTO": 96322,
+      "IDSUBPRODUTO": 96322,
+      "CODIGOINTERNOFORN": "96322"
+    },
+    {
+      "IDPRODUTO": 96323,
+      "IDSUBPRODUTO": 96323,
+      "CODIGOINTERNOFORN": "96323"
+    },
+    {
+      "IDPRODUTO": 96349,
+      "IDSUBPRODUTO": 96349,
+      "CODIGOINTERNOFORN": "96349"
+    },
+    {
+      "IDPRODUTO": 96352,
+      "IDSUBPRODUTO": 96352,
+      "CODIGOINTERNOFORN": "96352"
+    },
+    {
+      "IDPRODUTO": 96353,
+      "IDSUBPRODUTO": 96353,
+      "CODIGOINTERNOFORN": "96353"
+    },
+    {
+      "IDPRODUTO": 96358,
+      "IDSUBPRODUTO": 96358,
+      "CODIGOINTERNOFORN": "96358"
+    },
+    {
+      "IDPRODUTO": 96362,
+      "IDSUBPRODUTO": 96362,
+      "CODIGOINTERNOFORN": "96362"
+    },
+    {
+      "IDPRODUTO": 96364,
+      "IDSUBPRODUTO": 96364,
+      "CODIGOINTERNOFORN": "96364"
+    },
+    {
+      "IDPRODUTO": 96366,
+      "IDSUBPRODUTO": 96366,
+      "CODIGOINTERNOFORN": "96366"
+    },
+    {
+      "IDPRODUTO": 96367,
+      "IDSUBPRODUTO": 96367,
+      "CODIGOINTERNOFORN": "96367"
+    },
+    {
+      "IDPRODUTO": 96389,
+      "IDSUBPRODUTO": 96389,
+      "CODIGOINTERNOFORN": "96389"
+    },
+    {
+      "IDPRODUTO": 96402,
+      "IDSUBPRODUTO": 96402,
+      "CODIGOINTERNOFORN": "96402"
+    },
+    {
+      "IDPRODUTO": 96422,
+      "IDSUBPRODUTO": 96422,
+      "CODIGOINTERNOFORN": "96422"
+    },
+    {
+      "IDPRODUTO": 96437,
+      "IDSUBPRODUTO": 96437,
+      "CODIGOINTERNOFORN": "96437"
+    },
+    {
+      "IDPRODUTO": 96438,
+      "IDSUBPRODUTO": 96438,
+      "CODIGOINTERNOFORN": "96438"
+    },
+    {
+      "IDPRODUTO": 96439,
+      "IDSUBPRODUTO": 96439,
+      "CODIGOINTERNOFORN": "96439"
+    },
+    {
+      "IDPRODUTO": 96440,
+      "IDSUBPRODUTO": 96440,
+      "CODIGOINTERNOFORN": "96440"
+    },
+    {
+      "IDPRODUTO": 97074,
+      "IDSUBPRODUTO": 97074,
+      "CODIGOINTERNOFORN": "97074"
+    },
+    {
+      "IDPRODUTO": 97832,
+      "IDSUBPRODUTO": 97832,
+      "CODIGOINTERNOFORN": "97832"
+    },
+    {
+      "IDPRODUTO": 97971,
+      "IDSUBPRODUTO": 97971,
+      "CODIGOINTERNOFORN": "97971"
+    },
+    {
+      "IDPRODUTO": 97990,
+      "IDSUBPRODUTO": 97990,
+      "CODIGOINTERNOFORN": "97990"
+    },
+    {
+      "IDPRODUTO": 98047,
+      "IDSUBPRODUTO": 98047,
+      "CODIGOINTERNOFORN": "98047"
+    },
+    {
+      "IDPRODUTO": 98048,
+      "IDSUBPRODUTO": 98048,
+      "CODIGOINTERNOFORN": "98048"
+    },
+    {
+      "IDPRODUTO": 98049,
+      "IDSUBPRODUTO": 98049,
+      "CODIGOINTERNOFORN": "98049"
+    },
+    {
+      "IDPRODUTO": 98105,
+      "IDSUBPRODUTO": 98105,
+      "CODIGOINTERNOFORN": "98105"
+    },
+    {
+      "IDPRODUTO": 98150,
+      "IDSUBPRODUTO": 98150,
+      "CODIGOINTERNOFORN": "98150"
+    },
+    {
+      "IDPRODUTO": 98152,
+      "IDSUBPRODUTO": 98152,
+      "CODIGOINTERNOFORN": "98152"
+    },
+    {
+      "IDPRODUTO": 98443,
+      "IDSUBPRODUTO": 98443,
+      "CODIGOINTERNOFORN": "98443"
+    },
+    {
+      "IDPRODUTO": 98493,
+      "IDSUBPRODUTO": 98493,
+      "CODIGOINTERNOFORN": "98493"
+    },
+    {
+      "IDPRODUTO": 98552,
+      "IDSUBPRODUTO": 98552,
+      "CODIGOINTERNOFORN": "98552"
+    },
+    {
+      "IDPRODUTO": 98584,
+      "IDSUBPRODUTO": 98584,
+      "CODIGOINTERNOFORN": "98584"
+    },
+    {
+      "IDPRODUTO": 98623,
+      "IDSUBPRODUTO": 98623,
+      "CODIGOINTERNOFORN": "98623"
+    },
+    {
+      "IDPRODUTO": 98672,
+      "IDSUBPRODUTO": 98672,
+      "CODIGOINTERNOFORN": "98672"
+    },
+    {
+      "IDPRODUTO": 98719,
+      "IDSUBPRODUTO": 98719,
+      "CODIGOINTERNOFORN": "98719"
+    },
+    {
+      "IDPRODUTO": 98741,
+      "IDSUBPRODUTO": 98741,
+      "CODIGOINTERNOFORN": "98741"
+    },
+    {
+      "IDPRODUTO": 98768,
+      "IDSUBPRODUTO": 98768,
+      "CODIGOINTERNOFORN": "98768"
+    },
+    {
+      "IDPRODUTO": 98771,
+      "IDSUBPRODUTO": 98771,
+      "CODIGOINTERNOFORN": "98771"
+    },
+    {
+      "IDPRODUTO": 98795,
+      "IDSUBPRODUTO": 98795,
+      "CODIGOINTERNOFORN": "98795"
+    },
+    {
+      "IDPRODUTO": 99076,
+      "IDSUBPRODUTO": 99076,
+      "CODIGOINTERNOFORN": "99076"
+    },
+    {
+      "IDPRODUTO": 99182,
+      "IDSUBPRODUTO": 99182,
+      "CODIGOINTERNOFORN": "99182"
+    },
+    {
+      "IDPRODUTO": 99210,
+      "IDSUBPRODUTO": 99210,
+      "CODIGOINTERNOFORN": "99210"
+    },
+    {
+      "IDPRODUTO": 99251,
+      "IDSUBPRODUTO": 99251,
+      "CODIGOINTERNOFORN": "99251"
+    },
+    {
+      "IDPRODUTO": 99384,
+      "IDSUBPRODUTO": 99384,
+      "CODIGOINTERNOFORN": "99384"
+    },
+    {
+      "IDPRODUTO": 99394,
+      "IDSUBPRODUTO": 99394,
+      "CODIGOINTERNOFORN": "99394"
+    },
+    {
+      "IDPRODUTO": 99410,
+      "IDSUBPRODUTO": 99410,
+      "CODIGOINTERNOFORN": "99410"
+    },
+    {
+      "IDPRODUTO": 99481,
+      "IDSUBPRODUTO": 99481,
+      "CODIGOINTERNOFORN": "99481"
+    },
+    {
+      "IDPRODUTO": 99533,
+      "IDSUBPRODUTO": 99533,
+      "CODIGOINTERNOFORN": "99533"
+    },
+    {
+      "IDPRODUTO": 99535,
+      "IDSUBPRODUTO": 99535,
+      "CODIGOINTERNOFORN": "99535"
+    },
+    {
+      "IDPRODUTO": 99548,
+      "IDSUBPRODUTO": 99548,
+      "CODIGOINTERNOFORN": "99548"
+    },
+    {
+      "IDPRODUTO": 99932,
+      "IDSUBPRODUTO": 99932,
+      "CODIGOINTERNOFORN": "99932"
+    },
+    {
+      "IDPRODUTO": 99941,
+      "IDSUBPRODUTO": 99941,
+      "CODIGOINTERNOFORN": "99941"
+    },
+    {
+      "IDPRODUTO": 99943,
+      "IDSUBPRODUTO": 99943,
+      "CODIGOINTERNOFORN": "99943"
+    },
+    {
+      "IDPRODUTO": 99946,
+      "IDSUBPRODUTO": 99946,
+      "CODIGOINTERNOFORN": "99946"
+    },
+    {
+      "IDPRODUTO": 99960,
+      "IDSUBPRODUTO": 99960,
+      "CODIGOINTERNOFORN": "99960"
+    },
+    {
+      "IDPRODUTO": 100005,
+      "IDSUBPRODUTO": 100005,
+      "CODIGOINTERNOFORN": "100005"
+    },
+    {
+      "IDPRODUTO": 100006,
+      "IDSUBPRODUTO": 100006,
+      "CODIGOINTERNOFORN": "100006"
+    },
+    {
+      "IDPRODUTO": 100015,
+      "IDSUBPRODUTO": 100015,
+      "CODIGOINTERNOFORN": "100015"
+    },
+    {
+      "IDPRODUTO": 100037,
+      "IDSUBPRODUTO": 100037,
+      "CODIGOINTERNOFORN": "100037"
+    },
+    {
+      "IDPRODUTO": 100038,
+      "IDSUBPRODUTO": 100038,
+      "CODIGOINTERNOFORN": "100038"
+    },
+    {
+      "IDPRODUTO": 100058,
+      "IDSUBPRODUTO": 100058,
+      "CODIGOINTERNOFORN": "100058"
+    },
+    {
+      "IDPRODUTO": 100114,
+      "IDSUBPRODUTO": 100114,
+      "CODIGOINTERNOFORN": "100114"
+    },
+    {
+      "IDPRODUTO": 100117,
+      "IDSUBPRODUTO": 100117,
+      "CODIGOINTERNOFORN": "100117"
+    },
+    {
+      "IDPRODUTO": 100148,
+      "IDSUBPRODUTO": 100148,
+      "CODIGOINTERNOFORN": "100148"
+    },
+    {
+      "IDPRODUTO": 100149,
+      "IDSUBPRODUTO": 100149,
+      "CODIGOINTERNOFORN": "100149"
+    },
+    {
+      "IDPRODUTO": 100185,
+      "IDSUBPRODUTO": 100185,
+      "CODIGOINTERNOFORN": "100185"
+    },
+    {
+      "IDPRODUTO": 100565,
+      "IDSUBPRODUTO": 100565,
+      "CODIGOINTERNOFORN": "100565"
+    },
+    {
+      "IDPRODUTO": 100566,
+      "IDSUBPRODUTO": 100566,
+      "CODIGOINTERNOFORN": "100566"
+    },
+    {
+      "IDPRODUTO": 100567,
+      "IDSUBPRODUTO": 100567,
+      "CODIGOINTERNOFORN": "100567"
+    },
+    {
+      "IDPRODUTO": 100568,
+      "IDSUBPRODUTO": 100568,
+      "CODIGOINTERNOFORN": "100568"
+    },
+    {
+      "IDPRODUTO": 100569,
+      "IDSUBPRODUTO": 100569,
+      "CODIGOINTERNOFORN": "100569"
+    },
+    {
+      "IDPRODUTO": 100579,
+      "IDSUBPRODUTO": 100579,
+      "CODIGOINTERNOFORN": "100579"
+    },
+    {
+      "IDPRODUTO": 100736,
+      "IDSUBPRODUTO": 100736,
+      "CODIGOINTERNOFORN": "100736"
+    },
+    {
+      "IDPRODUTO": 100756,
+      "IDSUBPRODUTO": 100756,
+      "CODIGOINTERNOFORN": "100756"
+    },
+    {
+      "IDPRODUTO": 101413,
+      "IDSUBPRODUTO": 101413,
+      "CODIGOINTERNOFORN": "101413"
+    },
+    {
+      "IDPRODUTO": 101415,
+      "IDSUBPRODUTO": 101415,
+      "CODIGOINTERNOFORN": "101415"
+    },
+    {
+      "IDPRODUTO": 101871,
+      "IDSUBPRODUTO": 101871,
+      "CODIGOINTERNOFORN": "101871"
+    },
+    {
+      "IDPRODUTO": 102241,
+      "IDSUBPRODUTO": 102241,
+      "CODIGOINTERNOFORN": "102241"
+    },
+    {
+      "IDPRODUTO": 102271,
+      "IDSUBPRODUTO": 102271,
+      "CODIGOINTERNOFORN": "102271"
+    },
+    {
+      "IDPRODUTO": 102342,
+      "IDSUBPRODUTO": 102342,
+      "CODIGOINTERNOFORN": "102342"
+    },
+    {
+      "IDPRODUTO": 102410,
+      "IDSUBPRODUTO": 102410,
+      "CODIGOINTERNOFORN": "102410"
+    },
+    {
+      "IDPRODUTO": 102420,
+      "IDSUBPRODUTO": 102420,
+      "CODIGOINTERNOFORN": "102420"
+    },
+    {
+      "IDPRODUTO": 102440,
+      "IDSUBPRODUTO": 102440,
+      "CODIGOINTERNOFORN": "102440"
+    },
+    {
+      "IDPRODUTO": 103184,
+      "IDSUBPRODUTO": 103184,
+      "CODIGOINTERNOFORN": "103184"
+    },
+    {
+      "IDPRODUTO": 103250,
+      "IDSUBPRODUTO": 103250,
+      "CODIGOINTERNOFORN": "103250"
+    },
+    {
+      "IDPRODUTO": 103281,
+      "IDSUBPRODUTO": 103281,
+      "CODIGOINTERNOFORN": "103281"
+    },
+    {
+      "IDPRODUTO": 103413,
+      "IDSUBPRODUTO": 103413,
+      "CODIGOINTERNOFORN": "103413"
+    },
+    {
+      "IDPRODUTO": 103423,
+      "IDSUBPRODUTO": 103423,
+      "CODIGOINTERNOFORN": "103423"
+    },
+    {
+      "IDPRODUTO": 103494,
+      "IDSUBPRODUTO": 103494,
+      "CODIGOINTERNOFORN": "103494"
+    },
+    {
+      "IDPRODUTO": 103509,
+      "IDSUBPRODUTO": 103509,
+      "CODIGOINTERNOFORN": "103509"
+    },
+    {
+      "IDPRODUTO": 103646,
+      "IDSUBPRODUTO": 103646,
+      "CODIGOINTERNOFORN": "103646"
+    },
+    {
+      "IDPRODUTO": 103647,
+      "IDSUBPRODUTO": 103647,
+      "CODIGOINTERNOFORN": "103647"
+    },
+    {
+      "IDPRODUTO": 103648,
+      "IDSUBPRODUTO": 103648,
+      "CODIGOINTERNOFORN": "103648"
+    },
+    {
+      "IDPRODUTO": 103657,
+      "IDSUBPRODUTO": 103657,
+      "CODIGOINTERNOFORN": "103657"
+    },
+    {
+      "IDPRODUTO": 103658,
+      "IDSUBPRODUTO": 103658,
+      "CODIGOINTERNOFORN": "103658"
+    },
+    {
+      "IDPRODUTO": 104322,
+      "IDSUBPRODUTO": 104322,
+      "CODIGOINTERNOFORN": "104322"
+    },
+    {
+      "IDPRODUTO": 104323,
+      "IDSUBPRODUTO": 104323,
+      "CODIGOINTERNOFORN": "104323"
+    },
+    {
+      "IDPRODUTO": 104356,
+      "IDSUBPRODUTO": 104356,
+      "CODIGOINTERNOFORN": "104356"
+    },
+    {
+      "IDPRODUTO": 104384,
+      "IDSUBPRODUTO": 104384,
+      "CODIGOINTERNOFORN": "104384"
+    },
+    {
+      "IDPRODUTO": 104389,
+      "IDSUBPRODUTO": 104389,
+      "CODIGOINTERNOFORN": "104389"
+    },
+    {
+      "IDPRODUTO": 104393,
+      "IDSUBPRODUTO": 104393,
+      "CODIGOINTERNOFORN": "104393"
+    },
+    {
+      "IDPRODUTO": 104396,
+      "IDSUBPRODUTO": 104396,
+      "CODIGOINTERNOFORN": "104396"
+    },
+    {
+      "IDPRODUTO": 104403,
+      "IDSUBPRODUTO": 104403,
+      "CODIGOINTERNOFORN": "104403"
+    },
+    {
+      "IDPRODUTO": 104412,
+      "IDSUBPRODUTO": 104412,
+      "CODIGOINTERNOFORN": "104412"
+    },
+    {
+      "IDPRODUTO": 104429,
+      "IDSUBPRODUTO": 104429,
+      "CODIGOINTERNOFORN": "104429"
+    },
+    {
+      "IDPRODUTO": 104461,
+      "IDSUBPRODUTO": 104461,
+      "CODIGOINTERNOFORN": "104461"
+    },
+    {
+      "IDPRODUTO": 104479,
+      "IDSUBPRODUTO": 104479,
+      "CODIGOINTERNOFORN": "104479"
+    },
+    {
+      "IDPRODUTO": 104481,
+      "IDSUBPRODUTO": 104481,
+      "CODIGOINTERNOFORN": "104481"
+    },
+    {
+      "IDPRODUTO": 104482,
+      "IDSUBPRODUTO": 104482,
+      "CODIGOINTERNOFORN": "104482"
+    },
+    {
+      "IDPRODUTO": 104488,
+      "IDSUBPRODUTO": 104488,
+      "CODIGOINTERNOFORN": "104488"
+    },
+    {
+      "IDPRODUTO": 104514,
+      "IDSUBPRODUTO": 104514,
+      "CODIGOINTERNOFORN": "104514"
+    },
+    {
+      "IDPRODUTO": 104522,
+      "IDSUBPRODUTO": 104522,
+      "CODIGOINTERNOFORN": "104522"
+    },
+    {
+      "IDPRODUTO": 104659,
+      "IDSUBPRODUTO": 104659,
+      "CODIGOINTERNOFORN": "104659"
+    },
+    {
+      "IDPRODUTO": 104679,
+      "IDSUBPRODUTO": 104679,
+      "CODIGOINTERNOFORN": "104679"
+    },
+    {
+      "IDPRODUTO": 104680,
+      "IDSUBPRODUTO": 104680,
+      "CODIGOINTERNOFORN": "104680"
+    },
+    {
+      "IDPRODUTO": 104687,
+      "IDSUBPRODUTO": 104687,
+      "CODIGOINTERNOFORN": "104687"
+    },
+    {
+      "IDPRODUTO": 104691,
+      "IDSUBPRODUTO": 104691,
+      "CODIGOINTERNOFORN": "104691"
+    },
+    {
+      "IDPRODUTO": 104723,
+      "IDSUBPRODUTO": 104723,
+      "CODIGOINTERNOFORN": "104723"
+    },
+    {
+      "IDPRODUTO": 104724,
+      "IDSUBPRODUTO": 104724,
+      "CODIGOINTERNOFORN": "104724"
+    },
+    {
+      "IDPRODUTO": 104725,
+      "IDSUBPRODUTO": 104725,
+      "CODIGOINTERNOFORN": "104725"
+    },
+    {
+      "IDPRODUTO": 104726,
+      "IDSUBPRODUTO": 104726,
+      "CODIGOINTERNOFORN": "104726"
+    },
+    {
+      "IDPRODUTO": 104728,
+      "IDSUBPRODUTO": 104728,
+      "CODIGOINTERNOFORN": "104728"
+    },
+    {
+      "IDPRODUTO": 104729,
+      "IDSUBPRODUTO": 104729,
+      "CODIGOINTERNOFORN": "104729"
+    },
+    {
+      "IDPRODUTO": 104731,
+      "IDSUBPRODUTO": 104731,
+      "CODIGOINTERNOFORN": "104731"
+    },
+    {
+      "IDPRODUTO": 104772,
+      "IDSUBPRODUTO": 104772,
+      "CODIGOINTERNOFORN": "104772"
+    },
+    {
+      "IDPRODUTO": 104935,
+      "IDSUBPRODUTO": 104935,
+      "CODIGOINTERNOFORN": "104935"
+    },
+    {
+      "IDPRODUTO": 104936,
+      "IDSUBPRODUTO": 104936,
+      "CODIGOINTERNOFORN": "104936"
+    },
+    {
+      "IDPRODUTO": 104939,
+      "IDSUBPRODUTO": 104939,
+      "CODIGOINTERNOFORN": "104939"
+    },
+    {
+      "IDPRODUTO": 104940,
+      "IDSUBPRODUTO": 104940,
+      "CODIGOINTERNOFORN": "104940"
+    },
+    {
+      "IDPRODUTO": 104941,
+      "IDSUBPRODUTO": 104941,
+      "CODIGOINTERNOFORN": "104941"
+    },
+    {
+      "IDPRODUTO": 104945,
+      "IDSUBPRODUTO": 104945,
+      "CODIGOINTERNOFORN": "104945"
+    },
+    {
+      "IDPRODUTO": 104947,
+      "IDSUBPRODUTO": 104947,
+      "CODIGOINTERNOFORN": "104947"
+    },
+    {
+      "IDPRODUTO": 104948,
+      "IDSUBPRODUTO": 104948,
+      "CODIGOINTERNOFORN": "104948"
+    },
+    {
+      "IDPRODUTO": 104960,
+      "IDSUBPRODUTO": 104960,
+      "CODIGOINTERNOFORN": "104960"
+    },
+    {
+      "IDPRODUTO": 104970,
+      "IDSUBPRODUTO": 104970,
+      "CODIGOINTERNOFORN": "104970"
+    },
+    {
+      "IDPRODUTO": 104972,
+      "IDSUBPRODUTO": 104972,
+      "CODIGOINTERNOFORN": "104972"
+    },
+    {
+      "IDPRODUTO": 105031,
+      "IDSUBPRODUTO": 105031,
+      "CODIGOINTERNOFORN": "105031"
+    },
+    {
+      "IDPRODUTO": 105069,
+      "IDSUBPRODUTO": 105069,
+      "CODIGOINTERNOFORN": "105069"
+    },
+    {
+      "IDPRODUTO": 105082,
+      "IDSUBPRODUTO": 105082,
+      "CODIGOINTERNOFORN": "105082"
+    },
+    {
+      "IDPRODUTO": 105092,
+      "IDSUBPRODUTO": 105092,
+      "CODIGOINTERNOFORN": "105092"
+    },
+    {
+      "IDPRODUTO": 105119,
+      "IDSUBPRODUTO": 105119,
+      "CODIGOINTERNOFORN": "105119"
+    },
+    {
+      "IDPRODUTO": 105120,
+      "IDSUBPRODUTO": 105120,
+      "CODIGOINTERNOFORN": "105120"
+    },
+    {
+      "IDPRODUTO": 105121,
+      "IDSUBPRODUTO": 105121,
+      "CODIGOINTERNOFORN": "105121"
+    },
+    {
+      "IDPRODUTO": 105133,
+      "IDSUBPRODUTO": 105133,
+      "CODIGOINTERNOFORN": "105133"
+    },
+    {
+      "IDPRODUTO": 110810,
+      "IDSUBPRODUTO": 110810,
+      "CODIGOINTERNOFORN": "110810"
+    },
+    {
+      "IDPRODUTO": 110813,
+      "IDSUBPRODUTO": 110813,
+      "CODIGOINTERNOFORN": "110813"
+    },
+    {
+      "IDPRODUTO": 110965,
+      "IDSUBPRODUTO": 110965,
+      "CODIGOINTERNOFORN": "110965"
+    },
+    {
+      "IDPRODUTO": 111029,
+      "IDSUBPRODUTO": 111029,
+      "CODIGOINTERNOFORN": "111029"
+    },
+    {
+      "IDPRODUTO": 111111,
+      "IDSUBPRODUTO": 111111,
+      "CODIGOINTERNOFORN": "111111"
+    },
+    {
+      "IDPRODUTO": 111152,
+      "IDSUBPRODUTO": 111152,
+      "CODIGOINTERNOFORN": "111152"
+    },
+    {
+      "IDPRODUTO": 111155,
+      "IDSUBPRODUTO": 111155,
+      "CODIGOINTERNOFORN": "111155"
+    },
+    {
+      "IDPRODUTO": 111160,
+      "IDSUBPRODUTO": 111160,
+      "CODIGOINTERNOFORN": "111160"
+    },
+    {
+      "IDPRODUTO": 111176,
+      "IDSUBPRODUTO": 111176,
+      "CODIGOINTERNOFORN": "111176"
+    },
+    {
+      "IDPRODUTO": 111182,
+      "IDSUBPRODUTO": 111182,
+      "CODIGOINTERNOFORN": "111182"
+    },
+    {
+      "IDPRODUTO": 111218,
+      "IDSUBPRODUTO": 111218,
+      "CODIGOINTERNOFORN": "111218"
+    },
+    {
+      "IDPRODUTO": 111242,
+      "IDSUBPRODUTO": 111242,
+      "CODIGOINTERNOFORN": "111242"
+    },
+    {
+      "IDPRODUTO": 111243,
+      "IDSUBPRODUTO": 111243,
+      "CODIGOINTERNOFORN": "111243"
+    },
+    {
+      "IDPRODUTO": 111244,
+      "IDSUBPRODUTO": 111244,
+      "CODIGOINTERNOFORN": "111244"
+    },
+    {
+      "IDPRODUTO": 111245,
+      "IDSUBPRODUTO": 111245,
+      "CODIGOINTERNOFORN": "111245"
+    },
+    {
+      "IDPRODUTO": 111456,
+      "IDSUBPRODUTO": 111456,
+      "CODIGOINTERNOFORN": "111456"
+    },
+    {
+      "IDPRODUTO": 111457,
+      "IDSUBPRODUTO": 111457,
+      "CODIGOINTERNOFORN": "111457"
+    },
+    {
+      "IDPRODUTO": 111458,
+      "IDSUBPRODUTO": 111458,
+      "CODIGOINTERNOFORN": "111458"
+    }
+  ]
+}

@@ -1,0 +1,2248 @@
+{
+  "cabecalhos": [
+    {
+      "IDCONFERENCIAVOLUME": 900960,
+      "CODBARVOLUME": "0080987003500380350550",
+      "IDEMPRESA": 2001,
+      "IDUSUARIO": 1264,
+      "DTHORAALTERACAO": "2026-02-16 12:27:11.873789",
+      "ITENS": 0
+    },
+    {
+      "IDCONFERENCIAVOLUME": 900959,
+      "CODBARVOLUME": "0080987003500380349170",
+      "IDEMPRESA": 2001,
+      "IDUSUARIO": 1264,
+      "DTHORAALTERACAO": "2026-02-16 12:26:50.733893",
+      "ITENS": 1
+    }
+  ],
+  "status": [
+    {
+      "version": "old",
+      "seconds": 1.0874072999999997,
+      "rows": [
+        {
+          "IDRECEPCAOVOLUME": 933156,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933157,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933158,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933159,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933160,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933161,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933162,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933163,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933164,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933165,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933166,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933167,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933168,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933169,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933170,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933171,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933172,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933173,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933174,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933175,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933176,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933177,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933178,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933179,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933180,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933181,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933182,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933183,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933184,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933185,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933186,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933187,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933188,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933189,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933190,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933191,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933192,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933193,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933194,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933195,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933196,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933197,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933198,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933199,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933200,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933201,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933202,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933203,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933204,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933205,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933206,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933207,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933208,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933209,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933210,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933211,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933212,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933213,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933214,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933215,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933216,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933217,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933218,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933219,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933220,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933221,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933222,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933223,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933224,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933225,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933226,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933227,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933228,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933229,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933230,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933231,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933232,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933233,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933234,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933235,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933236,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933237,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933238,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933239,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933240,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933241,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933242,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933243,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933244,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933245,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933246,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933247,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933248,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933249,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933250,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933251,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933252,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933253,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933254,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933255,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933256,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933257,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933258,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933259,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933260,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933261,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933262,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933263,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933264,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933265,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933266,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933267,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933268,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933269,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933270,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933271,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933272,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933273,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933274,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933275,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933276,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933277,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933278,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933279,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933280,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933281,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933282,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933283,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933284,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933285,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933286,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933287,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933288,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933289,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933290,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933291,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933292,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933293,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933294,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933295,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933296,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933297,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933298,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933299,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933300,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933301,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933302,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933303,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933304,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933305,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933306,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933307,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933308,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933309,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933310,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933311,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933312,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933313,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933314,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933315,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933316,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933317,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933318,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933319,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933320,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933321,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933322,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933323,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933324,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933325,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933326,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933327,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933328,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933329,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933330,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933331,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933332,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933333,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933334,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933335,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933336,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933337,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933338,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        }
+      ]
+    },
+    {
+      "version": "new",
+      "seconds": 1.2004820999999994,
+      "rows": [
+        {
+          "IDRECEPCAOVOLUME": 933156,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933157,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933158,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933159,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933160,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933161,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933162,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933163,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933164,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933165,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933166,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933167,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933168,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933169,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933170,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933171,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933172,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933173,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933174,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933175,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933176,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933177,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933178,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933179,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933180,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933181,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933182,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933183,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933184,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933185,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933186,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933187,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933188,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933189,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933190,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933191,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933192,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933193,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933194,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933195,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933196,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933197,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933198,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933199,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933200,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933201,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933202,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933203,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933204,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933205,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933206,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933207,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933208,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933209,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933210,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933211,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933212,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933213,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933214,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933215,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933216,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933217,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933218,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933219,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933220,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933221,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933222,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933223,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933224,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933225,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933226,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933227,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933228,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933229,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933230,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933231,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933232,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933233,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933234,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933235,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933236,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933237,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933238,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933239,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933240,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933241,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933242,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933243,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933244,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933245,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933246,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933247,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933248,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933249,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933250,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933251,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933252,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933253,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933254,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933255,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933256,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933257,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933258,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933259,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933260,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933261,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933262,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933263,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933264,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933265,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933266,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933267,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933268,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933269,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933270,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933271,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933272,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933273,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933274,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933275,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933276,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933277,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933278,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933279,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933280,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933281,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933282,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933283,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933284,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933285,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933286,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933287,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933288,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933289,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933290,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933291,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933292,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933293,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933294,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933295,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933296,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933297,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933298,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933299,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933300,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933301,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933302,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933303,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933304,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933305,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933306,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933307,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933308,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933309,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933310,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933311,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933312,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933313,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933314,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933315,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933316,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933317,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933318,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933319,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933320,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933321,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933322,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933323,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933324,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933325,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933326,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933327,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933328,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933329,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933330,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933331,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933332,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933333,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933334,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 2,
+          "NOVOIDSTATUS": 2
+        },
+        {
+          "IDRECEPCAOVOLUME": 933335,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933336,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933337,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        },
+        {
+          "IDRECEPCAOVOLUME": 933338,
+          "IDRECEPCAONOTA": 54598,
+          "IDSTATUS": 0,
+          "NOVOIDSTATUS": 0
+        }
+      ]
+    }
+  ],
+  "candidatos": [
+    {
+      "IDRECEPCAOVOLUME": 933241,
+      "IDCONFERENCIAVOLUME": 900959,
+      "IDEMPRESA": 2001,
+      "CODBARVOLUME": "0080987003500380349170",
+      "EXATA": 1,
+      "ITENS": 1
+    },
+    {
+      "IDRECEPCAOVOLUME": 933379,
+      "IDCONFERENCIAVOLUME": 900960,
+      "IDEMPRESA": 2001,
+      "CODBARVOLUME": "0080987003500380350550",
+      "EXATA": 1,
+      "ITENS": 0
+    }
+  ]
+}

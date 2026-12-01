@@ -1,6 +1,48 @@
 # Processamento de cartões — DB2 11.5
 
-## Implantação vigente - release 1.3.2
+## Atualização de banco 1.3.4 / SP V9 - 29/10/2026
+
+Nova SP em `sql/17_procedure_v9_autorizacao_sem_zeros.sql`, derivada da V8, que permanece preservada. O conjunto completo versionado está em `sql/releases/objetos_v1.3.4.sql`; todas as releases anteriores permanecem no projeto.
+
+As comparações com `CLW_RETORNO_CONTAS_RECEBER.IDAUTORIZACAO` removem zeros à esquerda nos dois lados. A normalização usa `TRIM(LEADING '0' FROM NULLIF(TRIM(campo), ''))`, como texto, sem converter a coluna VARCHAR em número. Assim, `000123` corresponde a `123`, `000AB01` a `AB01` e zeros internos continuam significativos. Maiúsculas/minúsculas não são alteradas. Espaços externos são desconsiderados; campos vazios ou nulos não correspondem a zero.
+
+- Normal: IDAUTORIZACAO normalizada = AUTORIZACAO da temporária normalizada.
+- Invertida: IDAUTORIZACAO normalizada = NSU da temporária normalizado **e** IDNSUHOST = AUTORIZACAO da temporária convertida com segurança para DECIMAL(18,0).
+
+A autorização da alternativa invertida é convertida depois de remover os zeros: até 18 dígitos significativos são aceitos mesmo se o texto original tiver muitos zeros à esquerda. Um código composto somente por zeros corresponde a zero; autorização alfanumérica continua disponível na comparação normal, sem erro de conversão. CNPJ e valor bruto permanecem obrigatórios nos dois ramos. O mesmo predicado é aplicado no SELECT e no UPDATE.
+
+Os campos originais da planilha, da temporária, do histórico e do retorno não são regravados pela normalização. Apenas CODTERMINAL é atualizado, seguindo os mesmos critérios anteriores. Status, cadastro de terminais, checkpoint, FOR WITH HOLD, commit de 100 e comparações de estabelecimento/NSU normal comentadas continuam vigentes.
+
+**Implantação manual, com a rotina parada:** em banco já preparado para V8, executar somente `17_procedure_v9_autorizacao_sem_zeros.sql`. Para implantação completa, usar `releases/objetos_v1.3.4.sql` com terminador @. Não é necessário substituir o aplicativo. Para tentar novamente os status 3, utilizar separadamente `16_reabrir_status3_pendentes.sql` e depois chamar a SP atualizada.
+
+**Plano de acesso:** a normalização aplica uma expressão em IDAUTORIZACAO; o índice convencional criado para a comparação literal pode deixar de ser aproveitado da mesma forma. Conferir o plano da SP no ambiente de destino e avaliar um índice baseado na expressão caso necessário. Nenhum índice é criado automaticamente por essa atualização.
+
+
+## Reabrir status 3 para comparar novamente com a V8
+
+Executar manualmente `16_reabrir_status3_pendentes.sql`, com terminador `@`, em conexão dedicada e com os agendamentos de importação/SP parados. O arquivo devolve **todos** os status 3 para `TMP.CARTOES_MOVIMENTO` e remove essas linhas de `TMP.CARTOES_MOVIMENTO_PROCESSADOS` na mesma transação. Preserva dados, valor bruto, data de importação e origem; gera novos IDs pelo identity, sem alterar a estrutura da tabela. Os demais status e os movimentos já pendentes não são modificados.
+
+O script bloqueia apenas a reserva da rotina até concluir. Se a SP estiver ativa, houver conflito de origem ou uma falha de gravação, a operação é desfeita. Inclui consultas de conferência antes e depois, não chama a SP e não apaga o controle de importações. Após confirmar a reabertura e implantar a V8, executar a SP separadamente. Um movimento ainda não encontrado e antigo pode receber novamente status 3; sua data de venda não é reiniciada.
+
+## Atualização de banco 1.3.3 / SP V8 - 23/10/2026
+
+Nova SP em `sql/15_procedure_v8_autorizacao_nsu_invertidos.sql`; a V7 permanece intacta em `sql/12_procedure_v7_checkpoint.sql`. A nova release completa e versionada dos objetos está em `sql/releases/objetos_v1.3.3.sql`, preservando também a release 1.3.2.
+
+A correspondência exige sempre **CNPJ e VALBRUTOESPERADO**, junto de uma das alternativas:
+
+1. Normal: `CLW.IDAUTORIZACAO = MOVIMENTO.AUTORIZACAO`, como na V7; não exige NSU nessa alternativa.
+2. Invertida: `CLW.IDAUTORIZACAO = MOVIMENTO.NSU` **e** `CLW.IDNSUHOST = AUTORIZACAO da temporária convertida para DECIMAL(18,0)`.
+
+As condições são ligadas por OR no mesmo predicado e repetidas igualmente no SELECT e no UPDATE. Um retorno que satisfaça ambos os ramos é contado e atualizado uma única vez. Retornos distintos que satisfaçam ramos diferentes são tratados pelas regras já existentes de múltiplas correspondências.
+
+Para evitar erro de conversão ou conversão da coluna indexada, a autorização numérica é preparada em variável antes dos predicados. Apenas autorizações com 1 a 18 dígitos, após TRIM, habilitam a alternativa invertida. Autorização alfanumérica, vazia ou maior que 18 dígitos não provoca erro de conversão: a busca normal continua disponível. O NSU é comparado como texto com IDAUTORIZACAO, preservando zeros à esquerda.
+
+CODESTABELECIMENTO continua comentado; a comparação normal `IDNSUHOST = MOVIMENTO.NSU` continua comentada. Cadastro de terminais, literal case sensitive 'Nao identificado', nulos/vazios, status 0 a 4, checkpoint, FOR WITH HOLD e commit a cada 100 avaliados permanecem.
+
+**Implantação manual no ambiente de destino, com a rotina parada:** para atualizar apenas a SP em banco já preparado para V7, executar `15_procedure_v8_autorizacao_nsu_invertidos.sql`. Para provisionar o conjunto completo, usar `releases/objetos_v1.3.3.sql`, com terminador @. Não executar os dois arquivos em sequência sem necessidade. A alteração é somente no banco; não exige trocar o executável. O aplicativo continua sem DDL e sem chamar a SP. Nenhuma implantação automática em produção é feita por estes arquivos.
+
+
+## Histórico - release 1.3.2
 
 A versão 1.3.2 removeu a criação/alteração de objetos do executável, inclusive a linha de comando `--install`. A implantação é manual e concentrada em **`objetos_v1.3.2.sql`** no ZIP distribuído; no projeto, o arquivo fica em `sql/releases/objetos_v1.3.2.sql`.
 

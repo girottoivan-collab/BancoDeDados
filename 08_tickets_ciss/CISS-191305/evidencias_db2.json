@@ -1,0 +1,5145 @@
+{
+  "version": [
+    {
+      "SERVICE_LEVEL": "DB2 v11.5.8.0"
+    }
+  ],
+  "tables": [
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME",
+      "CARD": 900147,
+      "STATS_TIME": "2026-02-16 02:11:28.387096"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM",
+      "CARD": 1415947,
+      "STATS_TIME": "2026-02-16 02:11:30.291325"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+      "CARD": 440460,
+      "STATS_TIME": "2026-02-16 02:11:30.776643"
+    },
+    {
+      "TABSCHEMA": "AUDLOG  ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA",
+      "CARD": 3899,
+      "STATS_TIME": "2026-02-16 02:11:36.172550"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA",
+      "CARD": 43338,
+      "STATS_TIME": "2026-02-16 02:11:25.250749"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+      "CARD": 889750,
+      "STATS_TIME": "2026-02-16 02:11:25.946267"
+    },
+    {
+      "TABSCHEMA": "TMP     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+      "CARD": 50,
+      "STATS_TIME": "2026-02-16 02:34:05.419784"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+      "CARD": 1426332,
+      "STATS_TIME": "2026-02-16 02:11:26.551565"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTA_PEDIDO_RECEBIMENTO",
+      "CARD": 43352,
+      "STATS_TIME": "2026-02-16 02:11:18.633891"
+    },
+    {
+      "TABSCHEMA": "TMP     ",
+      "TABNAME": "NOTA_PEDIDO_RECEBIMENTO",
+      "CARD": 1,
+      "STATS_TIME": "2026-02-16 02:33:10.734668"
+    }
+  ],
+  "indexes": [
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME",
+      "INDNAME": "IX_CONF_VOLUME",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDUSUARIO",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME",
+      "INDNAME": "IX_CONF_VOLUME",
+      "UNIQUERULE": "D",
+      "COLNAME": "CODBARVOLUME",
+      "COLSEQ": 2
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME",
+      "INDNAME": "IX_DC_CONFVOL_CODBARVOL",
+      "UNIQUERULE": "D",
+      "COLNAME": "CODBARVOLUME",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME",
+      "INDNAME": "IX_DC_CONFVOL_DTALT",
+      "UNIQUERULE": "D",
+      "COLNAME": "DTHORAALTERACAO",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME",
+      "INDNAME": "PK_IDCONFERENCIA_VOL",
+      "UNIQUERULE": "P",
+      "COLNAME": "IDCONFERENCIAVOLUME",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME",
+      "INDNAME": "RMEMP_CONFERENCIA_VOLUMEIDEMPRESA",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM",
+      "INDNAME": "IX_CONF_VOL_ITEM",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM",
+      "INDNAME": "IX_CONF_VOL_ITEM",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDUSUARIO",
+      "COLSEQ": 2
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM",
+      "INDNAME": "IX_CONF_VOL_ITEM",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDCONFERENCIAVOLUME",
+      "COLSEQ": 3
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM",
+      "INDNAME": "IX_CONF_VOL_ITEM",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 4
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM",
+      "INDNAME": "IX_CONF_VOL_ITEM",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 5
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM",
+      "INDNAME": "PK_IDCONFERENCIA_VOL_ITEM",
+      "UNIQUERULE": "P",
+      "COLNAME": "IDCONFERENCIAVOLUMEITEM",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+      "INDNAME": "IX_CONF_VOL_ITEM_DET",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDCONFERENCIAVOLUMEITEM",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+      "INDNAME": "IX_CONF_VOL_ITEM_DET",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDLOTE",
+      "COLSEQ": 2
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+      "INDNAME": "IX_CONF_VOL_ITEM_DET",
+      "UNIQUERULE": "D",
+      "COLNAME": "DTVALIDADE",
+      "COLSEQ": 3
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+      "INDNAME": "IX_CONF_VOL_ITEM_DET",
+      "UNIQUERULE": "D",
+      "COLNAME": "FLAGAVARIADO",
+      "COLSEQ": 4
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+      "INDNAME": "IX_CONF_VOL_ITEM_DET",
+      "UNIQUERULE": "D",
+      "COLNAME": "QUANTIDADE",
+      "COLSEQ": 5
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+      "INDNAME": "PK_IDCONFERENCIA_VOL_DET",
+      "UNIQUERULE": "P",
+      "COLNAME": "IDCONFERENCIADETALHES",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTA_PEDIDO_RECEBIMENTO",
+      "INDNAME": "IXU_NOTPEDREC_PROSUBDESCDT",
+      "UNIQUERULE": "U",
+      "COLNAME": "CHAVENOTA",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTA_PEDIDO_RECEBIMENTO",
+      "INDNAME": "PK_IDNOTA_PEDIDO",
+      "UNIQUERULE": "P",
+      "COLNAME": "IDNOTAPEDIDO",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTA_PEDIDO_RECEBIMENTO",
+      "INDNAME": "RMEMP_NOTA_PEDIDO_RECEBIMENTOIDEMPRESANOTA",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDEMPRESANOTA",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTA_PEDIDO_RECEBIMENTO",
+      "INDNAME": "RMEMP_NOTA_PEDIDO_RECEBIMENTOIDEMPRESAPEDIDO",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDEMPRESAPEDIDO",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTA_PEDIDO_RECEBIMENTO",
+      "INDNAME": "SQL230616173310770",
+      "UNIQUERULE": "D",
+      "COLNAME": "DADOSXML",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "NOTA_PEDIDO_RECEBIMENTO",
+      "INDNAME": "SQL230616173310860",
+      "UNIQUERULE": "U",
+      "COLNAME": "DADOSXML",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA",
+      "INDNAME": "IXU_RECMOVNOT_CHAVE",
+      "UNIQUERULE": "U",
+      "COLNAME": "CHAVE",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA",
+      "INDNAME": "PK_IDRECEPCAO_MOV_NOTA",
+      "UNIQUERULE": "P",
+      "COLNAME": "IDRECEPCAONOTA",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA",
+      "INDNAME": "RMEMP_RECEPCAO_MOVIMENTO_NOTAIDEMPRESA",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+      "INDNAME": "IX_DC_RECMOVNTVOL_CODBAR",
+      "UNIQUERULE": "D",
+      "COLNAME": "CODIGOBARRAS",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+      "INDNAME": "IX_RECMOVNOTVOL_IDRECNOT",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDRECEPCAONOTA",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+      "INDNAME": "PK_IDRECEPMOV_NOTA_VOLUME",
+      "UNIQUERULE": "P",
+      "COLNAME": "IDRECEPCAOVOLUME",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+      "INDNAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+      "UNIQUERULE": "D",
+      "COLNAME": "IDRECEPCAOVOLUME",
+      "COLSEQ": 1
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+      "INDNAME": "PK_IDRECEPMOV_NOTA_VOLUME_ITEM",
+      "UNIQUERULE": "P",
+      "COLNAME": "IDRECEPCAOVOLUMEITEM",
+      "COLSEQ": 1
+    }
+  ],
+  "samples": [
+    {
+      "IDRECEPCAOVOLUME": 933588,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540805599800019475210",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933597,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540905599800019477060",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933596,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540905599800019477050",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933595,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540905599800019477040",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933594,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540905599800019477030",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933593,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540805599800019475270",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933592,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540805599800019475250",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933591,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540805599800019475240",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933590,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540805599800019475230",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933589,
+      "IDRECEPCAONOTA": 54606,
+      "CODIGOBARRAS": "0540805599800019475220",
+      "NUMNOTA": 34221,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 20:30:01.499320"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933553,
+      "IDRECEPCAONOTA": 54605,
+      "CODIGOBARRAS": "0540905599800019476380",
+      "NUMNOTA": 34121,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 17:30:02.124680"
+    },
+    {
+      "IDRECEPCAOVOLUME": 933554,
+      "IDRECEPCAONOTA": 54605,
+      "CODIGOBARRAS": "0540905599800019476390",
+      "NUMNOTA": 34121,
+      "IDEMPRESA": 2015,
+      "DTHORAINCLUSAO": "2026-02-16 17:30:02.124680"
+    }
+  ],
+  "explain_tables": [
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "EXPLAIN_INSTANCE"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "EXPLAIN_OPERATOR"
+    },
+    {
+      "TABSCHEMA": "DBA     ",
+      "TABNAME": "EXPLAIN_STATEMENT"
+    },
+    {
+      "TABSCHEMA": "SYSTOOLS",
+      "TABNAME": "EXPLAIN_INSTANCE"
+    },
+    {
+      "TABSCHEMA": "SYSTOOLS",
+      "TABNAME": "EXPLAIN_OPERATOR"
+    },
+    {
+      "TABSCHEMA": "SYSTOOLS",
+      "TABNAME": "EXPLAIN_STATEMENT"
+    }
+  ],
+  "benchmarks": [
+    {
+      "case": "volume_recente",
+      "file": "d_itens_confvolume_sql.txt",
+      "version": "old",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540805599800019475210'",
+        ":RA_NUMNOTA": "34221",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54606",
+        ":RA_IDRECEPCAOVOLUME": "933588"
+      },
+      "times_s": [
+        0.874687,
+        0.809543,
+        0.71472
+      ],
+      "rows": 1,
+      "median_s": 0.809543,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 39432.546875,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "UNION ",
+          "TOTAL_COST": 39432.546875,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20201.564453125,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20187.625,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20173.337890625,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20159.05078125,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20150.171875,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20118.671875,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7022.10986328125,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 34.00944900512695,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 13.604393005371094,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.775705814361572,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306264877319336,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 15.644441604614258,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539422988891602,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.70573616027832,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538464546203613,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19230.982421875,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19198.2421875,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19166.1328125,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19143.54296875,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19120.953125,
+          "OPERATOR_ID": 31
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19096.216796875,
+          "OPERATOR_ID": 32
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7036.81982421875,
+          "OPERATOR_ID": 33
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 34
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 47.55016326904297,
+          "OPERATOR_ID": 35
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 34.00944900512695,
+          "OPERATOR_ID": 36
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 37
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 38
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 13.604393005371094,
+          "OPERATOR_ID": 39
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.775705814361572,
+          "OPERATOR_ID": 40
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 41
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 42
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14123.994140625,
+          "OPERATOR_ID": 43
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14123.994140625,
+          "OPERATOR_ID": 44
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 15.644441604614258,
+          "OPERATOR_ID": 45
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539422988891602,
+          "OPERATOR_ID": 46
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 47
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 48
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 49
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 50
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306264877319336,
+          "OPERATOR_ID": 51
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 52
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.70573616027832,
+          "OPERATOR_ID": 53
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538464546203613,
+          "OPERATOR_ID": 54
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM_DET",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DC      ",
+          "OBJECT_NAME": "IX_DC_RECMOVNTVOL_CODBAR",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDRECEPCAO_MOV_NOTA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PRODUTO_GRADE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144020440",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144028270",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_recente",
+      "file": "d_itens_confvolume_sql.txt",
+      "version": "new",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540805599800019475210'",
+        ":RA_NUMNOTA": "34221",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54606",
+        ":RA_IDRECEPCAOVOLUME": "933588"
+      },
+      "times_s": [
+        1.486973,
+        1.05428,
+        1.209523
+      ],
+      "rows": 1,
+      "median_s": 1.209523,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 474336512.0,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "UNION ",
+          "TOTAL_COST": 474336512.0,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 20.394939422607422,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 20.394786834716797,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 474312928.0,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "TEMP  ",
+          "TOTAL_COST": 474312928.0,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312928.0,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 474304896.0,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 474304896.0,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 474304832.0,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 474304832.0,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 20120.193359375,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 20119.12890625,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20106.462890625,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7008.80517578125,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13162.1787109375,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 31
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 32
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13141.873046875,
+          "OPERATOR_ID": 33
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14134.2353515625,
+          "OPERATOR_ID": 34
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14123.59375,
+          "OPERATOR_ID": 35
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.305635452270508,
+          "OPERATOR_ID": 36
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538853645324707,
+          "OPERATOR_ID": 37
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 13.604393005371094,
+          "OPERATOR_ID": 38
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.775705814361572,
+          "OPERATOR_ID": 39
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306264877319336,
+          "OPERATOR_ID": 40
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 41
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 15.644441604614258,
+          "OPERATOR_ID": 42
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539422988891602,
+          "OPERATOR_ID": 43
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 44
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 45
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 46
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 47
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.70573616027832,
+          "OPERATOR_ID": 48
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538464546203613,
+          "OPERATOR_ID": 49
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23561.513671875,
+          "OPERATOR_ID": 50
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23547.57421875,
+          "OPERATOR_ID": 51
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23534.033203125,
+          "OPERATOR_ID": 52
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23519.74609375,
+          "OPERATOR_ID": 53
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23505.458984375,
+          "OPERATOR_ID": 54
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 23496.580078125,
+          "OPERATOR_ID": 55
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 56
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 10370.2568359375,
+          "OPERATOR_ID": 57
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 10356.716796875,
+          "OPERATOR_ID": 58
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 10356.716796875,
+          "OPERATOR_ID": 59
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 10356.716796875,
+          "OPERATOR_ID": 60
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 10356.7158203125,
+          "OPERATOR_ID": 61
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 47.55016326904297,
+          "OPERATOR_ID": 62
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 34.00944900512695,
+          "OPERATOR_ID": 63
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 64
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 65
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 13.604393005371094,
+          "OPERATOR_ID": 66
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.775705814361572,
+          "OPERATOR_ID": 67
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 68
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 69
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 10309.166015625,
+          "OPERATOR_ID": 70
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 9775.697265625,
+          "OPERATOR_ID": 71
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 7028.89013671875,
+          "OPERATOR_ID": 72
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 7028.89013671875,
+          "OPERATOR_ID": 73
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7028.8896484375,
+          "OPERATOR_ID": 74
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 75
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 40.78899383544922,
+          "OPERATOR_ID": 76
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 77
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 78
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 79
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 80
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14123.59375,
+          "OPERATOR_ID": 81
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13162.1787109375,
+          "OPERATOR_ID": 82
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 83
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 84
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13141.873046875,
+          "OPERATOR_ID": 85
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.30558204650879,
+          "OPERATOR_ID": 86
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538801193237305,
+          "OPERATOR_ID": 87
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 15.644441604614258,
+          "OPERATOR_ID": 88
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539422988891602,
+          "OPERATOR_ID": 89
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 90
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 91
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 92
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 93
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306264877319336,
+          "OPERATOR_ID": 94
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 95
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.70573616027832,
+          "OPERATOR_ID": 96
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538464546203613,
+          "OPERATOR_ID": 97
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM_DET",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DC      ",
+          "OBJECT_NAME": "IX_DC_RECMOVNTVOL_CODBAR",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDCONFERENCIA_VOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDRECEPCAO_MOV_NOTA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PRODUTO_GRADE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144020440",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144028270",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_recente",
+      "file": "d_recepcao_volume_sql.txt",
+      "version": "old",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540805599800019475210'",
+        ":RA_NUMNOTA": "34221",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54606",
+        ":RA_IDRECEPCAOVOLUME": "933588"
+      },
+      "times_s": [
+        0.15616,
+        0.025201,
+        0.026566
+      ],
+      "rows": 0,
+      "median_s": 0.026566,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 7538.40478515625,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 7538.40478515625,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7524.11865234375,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 534.8493041992188,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 521.3019409179688,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 7.3529276847839355,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 0.005550989415496588,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 513.9490356445312,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 499.844482421875,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 241.19288635253906,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 241.12486267089844,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 15.20203971862793,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 15.201888084411621,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14.860894203186035,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 258.4845886230469,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 13.695021629333496,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 13.694869995117188,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.345446586608887,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.104560852050781,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 7.057066917419434,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 22.12504005432129,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.543211936950684,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 26
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CLIENTE_FORNECEDOR",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "EMPRESA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_EMPLOJA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOL_IDRECNOT",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "NOTA_PEDIDO_RECEBIMENTO",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_NOTA_PEDIDO_RECEBIMENTOIDEMPRESAPEDIDO",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_RECEPCAO_MOVIMENTO_NOTAIDEMPRESA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144020440",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144027900",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_recente",
+      "file": "d_recepcao_volume_sql.txt",
+      "version": "new",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540805599800019475210'",
+        ":RA_NUMNOTA": "34221",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54606",
+        ":RA_IDRECEPCAOVOLUME": "933588"
+      },
+      "times_s": [
+        0.101759,
+        0.033544,
+        0.025194
+      ],
+      "rows": 0,
+      "median_s": 0.033544,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 288918.0,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 288918.0,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 288903.71875,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 288890.1875,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 288355.34375,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 288355.34375,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 23272.328125,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 23272.328125,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 23272.326171875,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 10175.7646484375,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 3187.663818359375,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 3174.116455078125,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 22.12504005432129,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.543211936950684,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13162.1787109375,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13141.873046875,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 534.8493041992188,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 521.3019409179688,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 7.3529276847839355,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 0.005550989415496588,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 513.9490356445312,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 499.844482421875,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 241.19288635253906,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 241.12486267089844,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 15.20203971862793,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 15.201888084411621,
+          "OPERATOR_ID": 31
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14.860894203186035,
+          "OPERATOR_ID": 32
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 258.4845886230469,
+          "OPERATOR_ID": 33
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 13.695021629333496,
+          "OPERATOR_ID": 34
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 13.694869995117188,
+          "OPERATOR_ID": 35
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.345446586608887,
+          "OPERATOR_ID": 36
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.104560852050781,
+          "OPERATOR_ID": 37
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 7.057066917419434,
+          "OPERATOR_ID": 38
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 22.12504005432129,
+          "OPERATOR_ID": 39
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.543211936950684,
+          "OPERATOR_ID": 40
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.30558204650879,
+          "OPERATOR_ID": 41
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538801193237305,
+          "OPERATOR_ID": 42
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 43
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 44
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CLIENTE_FORNECEDOR",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "EMPRESA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_EMPLOJA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOL_IDRECNOT",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "NOTA_PEDIDO_RECEBIMENTO",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDCONFERENCIA_VOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_NOTA_PEDIDO_RECEBIMENTOIDEMPRESAPEDIDO",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_RECEPCAO_MOVIMENTO_NOTAIDEMPRESA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144020440",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144027900",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_recente",
+      "file": "d_status_recepcao_volume_sql.txt",
+      "version": "old",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540805599800019475210'",
+        ":RA_NUMNOTA": "34221",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54606",
+        ":RA_IDRECEPCAOVOLUME": "933588"
+      },
+      "times_s": [
+        1.200144,
+        0.825305,
+        0.821504
+      ],
+      "rows": 0,
+      "median_s": 0.825305,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "UNION ",
+          "TOTAL_COST": 45030.765625,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 22514.388671875,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 2318.048583984375,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20185.1015625,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20162.0703125,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 7064.72412109375,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 7044.330078125,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 22513.34765625,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 22490.263671875,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 2318.048583984375,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20160.08984375,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7030.48095703125,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 40.70001983642578,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 31
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDRECEPMOV_NOTA_VOLUME",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_recente",
+      "file": "d_status_recepcao_volume_sql.txt",
+      "version": "new",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540805599800019475210'",
+        ":RA_NUMNOTA": "34221",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54606",
+        ":RA_IDRECEPCAOVOLUME": "933588"
+      },
+      "times_s": [
+        1.060504,
+        1.344311,
+        0.815261
+      ],
+      "rows": 0,
+      "median_s": 1.060504,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "UNION ",
+          "TOTAL_COST": 92046.390625,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 46490.09765625,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 46469.79296875,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 33307.52734375,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 33307.51953125,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 33306.99609375,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 20175.15625,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20162.25390625,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 7064.72412109375,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 7044.330078125,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13131.748046875,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 13162.2666015625,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 13087.861328125,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 45556.296875,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 33349.12109375,
+          "OPERATOR_ID": 31
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 40.70001983642578,
+          "OPERATOR_ID": 32
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 33
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 34
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 35
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 36
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 33307.53125,
+          "OPERATOR_ID": 37
+        },
+        {
+          "OPERATOR_TYPE": "TEMP  ",
+          "TOTAL_COST": 33307.52734375,
+          "OPERATOR_ID": 38
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 33307.52734375,
+          "OPERATOR_ID": 39
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 33307.51953125,
+          "OPERATOR_ID": 40
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 33306.99609375,
+          "OPERATOR_ID": 41
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 20175.15625,
+          "OPERATOR_ID": 42
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20162.25390625,
+          "OPERATOR_ID": 43
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 44
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 7064.72412109375,
+          "OPERATOR_ID": 45
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 46
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 47
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 7044.330078125,
+          "OPERATOR_ID": 48
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13131.748046875,
+          "OPERATOR_ID": 49
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 50
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 51
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 52
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14123.994140625,
+          "OPERATOR_ID": 53
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14123.994140625,
+          "OPERATOR_ID": 54
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDRECEPMOV_NOTA_VOLUME",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_outra_nota",
+      "file": "d_itens_confvolume_sql.txt",
+      "version": "old",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540905599800019476390'",
+        ":RA_NUMNOTA": "34121",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54605",
+        ":RA_IDRECEPCAOVOLUME": "933554"
+      },
+      "times_s": [
+        0.388966,
+        0.435492,
+        0.386315
+      ],
+      "rows": 1,
+      "median_s": 0.388966,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 39432.546875,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "UNION ",
+          "TOTAL_COST": 39432.546875,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20201.564453125,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20187.625,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20173.337890625,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20159.05078125,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 20150.171875,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20118.671875,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7022.10986328125,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 34.00944900512695,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 13.604393005371094,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.775705814361572,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306264877319336,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 15.644441604614258,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539422988891602,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.70573616027832,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538464546203613,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19230.982421875,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19198.2421875,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19166.1328125,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19143.54296875,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19120.953125,
+          "OPERATOR_ID": 31
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 19096.216796875,
+          "OPERATOR_ID": 32
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7036.81982421875,
+          "OPERATOR_ID": 33
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 34
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 47.55016326904297,
+          "OPERATOR_ID": 35
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 34.00944900512695,
+          "OPERATOR_ID": 36
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 37
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 38
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 13.604393005371094,
+          "OPERATOR_ID": 39
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.775705814361572,
+          "OPERATOR_ID": 40
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 41
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 42
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14123.994140625,
+          "OPERATOR_ID": 43
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14123.994140625,
+          "OPERATOR_ID": 44
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 15.644441604614258,
+          "OPERATOR_ID": 45
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539422988891602,
+          "OPERATOR_ID": 46
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 47
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 48
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 49
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 50
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306264877319336,
+          "OPERATOR_ID": 51
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 52
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.70573616027832,
+          "OPERATOR_ID": 53
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538464546203613,
+          "OPERATOR_ID": 54
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM_DET",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DC      ",
+          "OBJECT_NAME": "IX_DC_RECMOVNTVOL_CODBAR",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDRECEPCAO_MOV_NOTA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PRODUTO_GRADE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144020440",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144028270",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_outra_nota",
+      "file": "d_itens_confvolume_sql.txt",
+      "version": "new",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540905599800019476390'",
+        ":RA_NUMNOTA": "34121",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54605",
+        ":RA_IDRECEPCAOVOLUME": "933554"
+      },
+      "times_s": [
+        0.685768,
+        0.654191,
+        0.664814
+      ],
+      "rows": 1,
+      "median_s": 0.664814,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 474336512.0,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "UNION ",
+          "TOTAL_COST": 474336512.0,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312960.0,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 20.394939422607422,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 20.394786834716797,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 474312928.0,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "TEMP  ",
+          "TOTAL_COST": 474312928.0,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 474312928.0,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 474304896.0,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 474304896.0,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 474304832.0,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 474304832.0,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 20120.193359375,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 20119.12890625,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20106.462890625,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7008.80517578125,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13162.1787109375,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 31
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 32
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13141.873046875,
+          "OPERATOR_ID": 33
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14134.2353515625,
+          "OPERATOR_ID": 34
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14123.59375,
+          "OPERATOR_ID": 35
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.305635452270508,
+          "OPERATOR_ID": 36
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538853645324707,
+          "OPERATOR_ID": 37
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 13.604393005371094,
+          "OPERATOR_ID": 38
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.775705814361572,
+          "OPERATOR_ID": 39
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306264877319336,
+          "OPERATOR_ID": 40
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 41
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 15.644441604614258,
+          "OPERATOR_ID": 42
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539422988891602,
+          "OPERATOR_ID": 43
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 44
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 45
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 46
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 47
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.70573616027832,
+          "OPERATOR_ID": 48
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538464546203613,
+          "OPERATOR_ID": 49
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23561.513671875,
+          "OPERATOR_ID": 50
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23547.57421875,
+          "OPERATOR_ID": 51
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23534.033203125,
+          "OPERATOR_ID": 52
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23519.74609375,
+          "OPERATOR_ID": 53
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 23505.458984375,
+          "OPERATOR_ID": 54
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 23496.580078125,
+          "OPERATOR_ID": 55
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 56
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 10370.2568359375,
+          "OPERATOR_ID": 57
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 10356.716796875,
+          "OPERATOR_ID": 58
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 10356.716796875,
+          "OPERATOR_ID": 59
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 10356.716796875,
+          "OPERATOR_ID": 60
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 10356.7158203125,
+          "OPERATOR_ID": 61
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 47.55016326904297,
+          "OPERATOR_ID": 62
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 34.00944900512695,
+          "OPERATOR_ID": 63
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 64
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 65
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 13.604393005371094,
+          "OPERATOR_ID": 66
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.775705814361572,
+          "OPERATOR_ID": 67
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 68
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 69
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 10309.166015625,
+          "OPERATOR_ID": 70
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 9775.697265625,
+          "OPERATOR_ID": 71
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 7028.89013671875,
+          "OPERATOR_ID": 72
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 7028.89013671875,
+          "OPERATOR_ID": 73
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7028.8896484375,
+          "OPERATOR_ID": 74
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 75
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 40.78899383544922,
+          "OPERATOR_ID": 76
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 77
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 78
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.394468307495117,
+          "OPERATOR_ID": 79
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539342880249023,
+          "OPERATOR_ID": 80
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14123.59375,
+          "OPERATOR_ID": 81
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13162.1787109375,
+          "OPERATOR_ID": 82
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 83
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 84
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13141.873046875,
+          "OPERATOR_ID": 85
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.30558204650879,
+          "OPERATOR_ID": 86
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538801193237305,
+          "OPERATOR_ID": 87
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 15.644441604614258,
+          "OPERATOR_ID": 88
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539422988891602,
+          "OPERATOR_ID": 89
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 90
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 91
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 92
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 93
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306264877319336,
+          "OPERATOR_ID": 94
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 95
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.70573616027832,
+          "OPERATOR_ID": 96
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538464546203613,
+          "OPERATOR_ID": 97
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM_DET",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DC      ",
+          "OBJECT_NAME": "IX_DC_RECMOVNTVOL_CODBAR",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDCONFERENCIA_VOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDRECEPCAO_MOV_NOTA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PRODUTO_GRADE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144020440",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144028270",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_outra_nota",
+      "file": "d_recepcao_volume_sql.txt",
+      "version": "old",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540905599800019476390'",
+        ":RA_NUMNOTA": "34121",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54605",
+        ":RA_IDRECEPCAOVOLUME": "933554"
+      },
+      "times_s": [
+        0.043411,
+        0.020676,
+        0.020661
+      ],
+      "rows": 0,
+      "median_s": 0.020676,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 7538.40478515625,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 7538.40478515625,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7524.11865234375,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 534.8493041992188,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 521.3019409179688,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 7.3529276847839355,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 0.005550989415496588,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 513.9490356445312,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 499.844482421875,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 241.19288635253906,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 241.12486267089844,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 15.20203971862793,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 15.201888084411621,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14.860894203186035,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 258.4845886230469,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 13.695021629333496,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 13.694869995117188,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.345446586608887,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.104560852050781,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 7.057066917419434,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 22.12504005432129,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.543211936950684,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 26
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CLIENTE_FORNECEDOR",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "EMPRESA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_EMPLOJA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOL_IDRECNOT",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "NOTA_PEDIDO_RECEBIMENTO",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_NOTA_PEDIDO_RECEBIMENTOIDEMPRESAPEDIDO",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_RECEPCAO_MOVIMENTO_NOTAIDEMPRESA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144020440",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144027900",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_outra_nota",
+      "file": "d_recepcao_volume_sql.txt",
+      "version": "new",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540905599800019476390'",
+        ":RA_NUMNOTA": "34121",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54605",
+        ":RA_IDRECEPCAOVOLUME": "933554"
+      },
+      "times_s": [
+        0.058153,
+        0.021287,
+        0.021831
+      ],
+      "rows": 0,
+      "median_s": 0.021831,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 288918.0,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 288918.0,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 288903.71875,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 288890.1875,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 288355.34375,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 288355.34375,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 23272.328125,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 23272.328125,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 23272.326171875,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 10175.7646484375,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 3187.663818359375,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 3174.116455078125,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 22.12504005432129,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.543211936950684,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13162.1787109375,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13141.873046875,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 534.8493041992188,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 521.3019409179688,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 7.3529276847839355,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 0.005550989415496588,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 513.9490356445312,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 499.844482421875,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 241.19288635253906,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 241.12486267089844,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 15.20203971862793,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 15.201888084411621,
+          "OPERATOR_ID": 31
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14.860894203186035,
+          "OPERATOR_ID": 32
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 258.4845886230469,
+          "OPERATOR_ID": 33
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 13.695021629333496,
+          "OPERATOR_ID": 34
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 13.694869995117188,
+          "OPERATOR_ID": 35
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.345446586608887,
+          "OPERATOR_ID": 36
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.104560852050781,
+          "OPERATOR_ID": 37
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 7.057066917419434,
+          "OPERATOR_ID": 38
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 22.12504005432129,
+          "OPERATOR_ID": 39
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.543211936950684,
+          "OPERATOR_ID": 40
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.30558204650879,
+          "OPERATOR_ID": 41
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538801193237305,
+          "OPERATOR_ID": 42
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 43
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 44
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CLIENTE_FORNECEDOR",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "EMPRESA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_EMPLOJA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOL_IDRECNOT",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "NOTA_PEDIDO_RECEBIMENTO",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDCONFERENCIA_VOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_NOTA_PEDIDO_RECEBIMENTOIDEMPRESAPEDIDO",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_RECEPCAO_MOVIMENTO_NOTAIDEMPRESA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144020440",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144027900",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_outra_nota",
+      "file": "d_status_recepcao_volume_sql.txt",
+      "version": "old",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540905599800019476390'",
+        ":RA_NUMNOTA": "34121",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54605",
+        ":RA_IDRECEPCAOVOLUME": "933554"
+      },
+      "times_s": [
+        0.575406,
+        0.515958,
+        0.56773
+      ],
+      "rows": 0,
+      "median_s": 0.56773,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 45045.83203125,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "UNION ",
+          "TOTAL_COST": 45030.765625,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 22514.388671875,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 2318.048583984375,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20185.1015625,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20162.0703125,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 7064.72412109375,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 7044.330078125,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 22513.34765625,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 22490.263671875,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 2318.048583984375,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20160.08984375,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 7030.48095703125,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 40.70001983642578,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 31
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM_DETALHE",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDRECEPMOV_NOTA_VOLUME",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "volume_outra_nota",
+      "file": "d_status_recepcao_volume_sql.txt",
+      "version": "new",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540905599800019476390'",
+        ":RA_NUMNOTA": "34121",
+        ":RA_IDEMPRESA": "2015",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54605",
+        ":RA_IDRECEPCAOVOLUME": "933554"
+      },
+      "times_s": [
+        0.630991,
+        0.615583,
+        0.615509
+      ],
+      "rows": 0,
+      "median_s": 0.615583,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 92046.3984375,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "UNION ",
+          "TOTAL_COST": 92046.390625,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 46490.09765625,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 46469.79296875,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 33307.52734375,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 33307.51953125,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 33306.99609375,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 20175.15625,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20162.25390625,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 7064.72412109375,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 7044.330078125,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13131.748046875,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 13162.2666015625,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 13087.861328125,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 45556.296875,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 33349.12109375,
+          "OPERATOR_ID": 31
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 40.70001983642578,
+          "OPERATOR_ID": 32
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 33
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 34
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 35
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 36
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 33307.53125,
+          "OPERATOR_ID": 37
+        },
+        {
+          "OPERATOR_TYPE": "TEMP  ",
+          "TOTAL_COST": 33307.52734375,
+          "OPERATOR_ID": 38
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 33307.52734375,
+          "OPERATOR_ID": 39
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 33307.51953125,
+          "OPERATOR_ID": 40
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 33306.99609375,
+          "OPERATOR_ID": 41
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 20175.15625,
+          "OPERATOR_ID": 42
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 20162.25390625,
+          "OPERATOR_ID": 43
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 44
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 7064.72412109375,
+          "OPERATOR_ID": 45
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.393905639648438,
+          "OPERATOR_ID": 46
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538797378540039,
+          "OPERATOR_ID": 47
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 7044.330078125,
+          "OPERATOR_ID": 48
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13131.748046875,
+          "OPERATOR_ID": 49
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 50
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 51
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 52
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14123.994140625,
+          "OPERATOR_ID": 53
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 14123.994140625,
+          "OPERATOR_ID": 54
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_CONF_VOL_ITEM",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDRECEPMOV_NOTA_VOLUME",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "dia_todas_empresas",
+      "file": "d_recepcao_volume_sql.txt",
+      "version": "old",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540805599800019475210'",
+        ":RA_NUMNOTA": "0",
+        ":RA_IDEMPRESA": "0",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54606",
+        ":RA_IDRECEPCAOVOLUME": "933588"
+      },
+      "times_s": [
+        0.318921,
+        0.292151,
+        0.255491
+      ],
+      "rows": 217,
+      "median_s": 0.292151,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 12900.373046875,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 12861.7158203125,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 9589.482421875,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 8040.0859375,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 1044.2994384765625,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 1030.7520751953125,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 1016.6475219726562,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 67.4884262084961,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 0.011831396259367466,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 161.79916381835938,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 7.194056510925293,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 7.193904399871826,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 7.028726100921631,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.104560852050781,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 7.057066917419434,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 22.12504005432129,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.543211936950684,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 1519.8970947265625,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 3187.65673828125,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 3187.65673828125,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 3174.116455078125,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.305631637573242,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538741111755371,
+          "OPERATOR_ID": 24
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CLIENTE_FORNECEDOR",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "EMPRESA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_EMPLOJA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOL_IDRECNOT",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IXU_NOTPEDREC_PROSUBDESCDT",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "NOTA_PEDIDO_RECEBIMENTO",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_RECEPCAO_MOVIMENTO_NOTAIDEMPRESA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144027900",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    },
+    {
+      "case": "dia_todas_empresas",
+      "file": "d_recepcao_volume_sql.txt",
+      "version": "new",
+      "params": {
+        ":RA_CODIGOBARRAS": "'0540805599800019475210'",
+        ":RA_NUMNOTA": "0",
+        ":RA_IDEMPRESA": "0",
+        ":RA_DTINICIO": "TIMESTAMP('2026-02-16 00:00:00')",
+        ":RA_DTFIM": "TIMESTAMP('2026-02-16 23:59:59.999999')",
+        ":RA_IDSTATUSNOTA": "999",
+        ":RA_IDSTATUS": "999",
+        ":RA_IDRECEPCAONOTA": "54606",
+        ":RA_IDRECEPCAOVOLUME": "933588"
+      },
+      "times_s": [
+        0.517474,
+        0.488228,
+        0.464033
+      ],
+      "rows": 217,
+      "median_s": 0.488228,
+      "plan": [
+        {
+          "OPERATOR_TYPE": "RETURN",
+          "TOTAL_COST": 9682828288.0,
+          "OPERATOR_ID": 1
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 9682828288.0,
+          "OPERATOR_ID": 2
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 9682825216.0,
+          "OPERATOR_ID": 3
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 9682825216.0,
+          "OPERATOR_ID": 4
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 9682825216.0,
+          "OPERATOR_ID": 5
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 1044.2994384765625,
+          "OPERATOR_ID": 6
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 1030.7520751953125,
+          "OPERATOR_ID": 7
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 1016.6475219726562,
+          "OPERATOR_ID": 8
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 67.4884262084961,
+          "OPERATOR_ID": 9
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 0.011831396259367466,
+          "OPERATOR_ID": 10
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 161.79916381835938,
+          "OPERATOR_ID": 11
+        },
+        {
+          "OPERATOR_TYPE": "RIDSCN",
+          "TOTAL_COST": 7.194056510925293,
+          "OPERATOR_ID": 12
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 7.193904399871826,
+          "OPERATOR_ID": 13
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 7.028726100921631,
+          "OPERATOR_ID": 14
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.104560852050781,
+          "OPERATOR_ID": 15
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 7.057066917419434,
+          "OPERATOR_ID": 16
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 22.12504005432129,
+          "OPERATOR_ID": 17
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.543211936950684,
+          "OPERATOR_ID": 18
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 9682824192.0,
+          "OPERATOR_ID": 19
+        },
+        {
+          "OPERATOR_TYPE": "FILTER",
+          "TOTAL_COST": 9682824192.0,
+          "OPERATOR_ID": 20
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 23636.015625,
+          "OPERATOR_ID": 21
+        },
+        {
+          "OPERATOR_TYPE": "SORT  ",
+          "TOTAL_COST": 23614.296875,
+          "OPERATOR_ID": 22
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 23302.830078125,
+          "OPERATOR_ID": 23
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 10182.1015625,
+          "OPERATOR_ID": 24
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 6902.4267578125,
+          "OPERATOR_ID": 25
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 3187.663818359375,
+          "OPERATOR_ID": 26
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 3174.116455078125,
+          "OPERATOR_ID": 27
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 22.12504005432129,
+          "OPERATOR_ID": 28
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.543211936950684,
+          "OPERATOR_ID": 29
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13067.4677734375,
+          "OPERATOR_ID": 30
+        },
+        {
+          "OPERATOR_TYPE": "HSJOIN",
+          "TOTAL_COST": 13162.1787109375,
+          "OPERATOR_ID": 31
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.306114196777344,
+          "OPERATOR_ID": 32
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.539257049560547,
+          "OPERATOR_ID": 33
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 13141.873046875,
+          "OPERATOR_ID": 34
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.30558204650879,
+          "OPERATOR_ID": 35
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538801193237305,
+          "OPERATOR_ID": 36
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 14.286261558532715,
+          "OPERATOR_ID": 37
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 6.771783351898193,
+          "OPERATOR_ID": 38
+        },
+        {
+          "OPERATOR_TYPE": "GRPBY ",
+          "TOTAL_COST": 3187.65673828125,
+          "OPERATOR_ID": 39
+        },
+        {
+          "OPERATOR_TYPE": "NLJOIN",
+          "TOTAL_COST": 3187.65673828125,
+          "OPERATOR_ID": 40
+        },
+        {
+          "OPERATOR_TYPE": "TBSCAN",
+          "TOTAL_COST": 3174.116455078125,
+          "OPERATOR_ID": 41
+        },
+        {
+          "OPERATOR_TYPE": "FETCH ",
+          "TOTAL_COST": 20.305631637573242,
+          "OPERATOR_ID": 42
+        },
+        {
+          "OPERATOR_TYPE": "IXSCAN",
+          "TOTAL_COST": 13.538741111755371,
+          "OPERATOR_ID": 43
+        }
+      ],
+      "objects": [
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CLIENTE_FORNECEDOR",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "CONFERENCIA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "EMPRESA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_EMPLOJA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOL_IDRECNOT",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IX_RECMOVNOTVOLIT_IDRECVOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "IXU_NOTPEDREC_PROSUBDESCDT",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "NOTA_PEDIDO_RECEBIMENTO",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "PK_IDCONFERENCIA_VOL",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "RECEPCAO_MOVIMENTO_NOTA_VOLUME_ITEM",
+          "OBJECT_TYPE": "TA"
+        },
+        {
+          "OBJECT_SCHEMA": "TMP     ",
+          "OBJECT_NAME": "RMEMP_RECEPCAO_MOVIMENTO_NOTAIDEMPRESA",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144020440",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "SYSIBM  ",
+          "OBJECT_NAME": "SQL220530144027900",
+          "OBJECT_TYPE": "IX"
+        },
+        {
+          "OBJECT_SCHEMA": "DBA     ",
+          "OBJECT_NAME": "USUARIO",
+          "OBJECT_TYPE": "TA"
+        }
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "case": "volume_recente",
+      "file": "d_itens_confvolume_sql.txt",
+      "only_old": 0,
+      "only_new": 0
+    },
+    {
+      "case": "volume_recente",
+      "file": "d_recepcao_volume_sql.txt",
+      "only_old": 0,
+      "only_new": 0
+    },
+    {
+      "case": "volume_recente",
+      "file": "d_status_recepcao_volume_sql.txt",
+      "only_old": 0,
+      "only_new": 0
+    },
+    {
+      "case": "volume_outra_nota",
+      "file": "d_itens_confvolume_sql.txt",
+      "only_old": 0,
+      "only_new": 0
+    },
+    {
+      "case": "volume_outra_nota",
+      "file": "d_recepcao_volume_sql.txt",
+      "only_old": 0,
+      "only_new": 0
+    },
+    {
+      "case": "volume_outra_nota",
+      "file": "d_status_recepcao_volume_sql.txt",
+      "only_old": 0,
+      "only_new": 0
+    },
+    {
+      "case": "dia_todas_empresas",
+      "file": "d_recepcao_volume_sql.txt",
+      "only_old": 92,
+      "only_new": 92
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "config_fiscal": [
+    {
+      "IDEMPRESA": 1,
+      "IDTIPOCUSTO": 1
+    }
+  ],
+  "config_fiscal_seconds": 0.017,
+  "replicado": [
+    {
+      "REPLICADO": "F"
+    }
+  ],
+  "replicado_seconds": 0.021,
+  "custo_empresa": [
+    {
+      "TABNAME": "CUSTO_MEDIO_EMPRESA",
+      "CARD": 0,
+      "STATS_TIME": "2026-06-17 03:03:30.729165"
+    }
+  ],
+  "custo_empresa_seconds": 0.018,
+  "rotina_replicado": [
+    {
+      "TEXT": "CREATE OR REPLACE FUNCTION  DBA.UF_GET_CUSTO_REPLICADO (\r\n    PI_IDEMPRESA            INTEGER,\r\n    PD_DTMOVIMENTO          DATE\r\n)\r\nRETURNS CHAR(1)\r\nLANGUAGE SQL\r\nRETURN\r\n    SELECT\r\n        COALESCE(\r\n            (\r\n            SELECT\r\n                V_VARCHAR\r\n            FROM\r\n                DBA.CONFIG_ATRIBUTO_VALORES\r\n            WHERE\r\n                IDATRIBUTO = 382\r\n            AND IDEMPRESA = PI_IDEMPRESA\r\n            AND FLAGINATIVO = 'F'\r\n            AND DATE(COALESCE(V_DATETIME,'2500-01-01')) <= PD_DTMOVIMENTO\r\n            ),\r\n            'F'\r\n        ) AS CONFG\r\n    FROM\r\n        SYSIBM.SYSDUMMY1"
+    }
+  ],
+  "rotina_replicado_seconds": 0.041,
+  "saldo_atual": [
+    {
+      "LOCAIS": 16206,
+      "SUBPRODUTOS": 15323
+    }
+  ],
+  "saldo_atual_seconds": 30.848,
+  "amostra_custos": [
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 2,
+      "IDSUBPRODUTO": 2,
+      "CUSTO": "0,000000"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 892,
+      "IDSUBPRODUTO": 892,
+      "CUSTO": "0,682853"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 1384,
+      "IDSUBPRODUTO": 1384,
+      "CUSTO": "12,302375"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 1406,
+      "IDSUBPRODUTO": 1406,
+      "CUSTO": "13,356756"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 1414,
+      "IDSUBPRODUTO": 1414,
+      "CUSTO": "12,790000"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4430,
+      "IDSUBPRODUTO": 4430,
+      "CUSTO": "44,779652"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4448,
+      "IDSUBPRODUTO": 4448,
+      "CUSTO": "64,412045"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4456,
+      "IDSUBPRODUTO": 4456,
+      "CUSTO": "145,707500"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4464,
+      "IDSUBPRODUTO": 4464,
+      "CUSTO": "159,937500"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4472,
+      "IDSUBPRODUTO": 4472,
+      "CUSTO": "194,654000"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4480,
+      "IDSUBPRODUTO": 4480,
+      "CUSTO": "222,248461"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4499,
+      "IDSUBPRODUTO": 4499,
+      "CUSTO": "146,940000"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4553,
+      "IDSUBPRODUTO": 4553,
+      "CUSTO": "12,700462"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4561,
+      "IDSUBPRODUTO": 4561,
+      "CUSTO": "10,956705"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4570,
+      "IDSUBPRODUTO": 4570,
+      "CUSTO": "24,117621"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4588,
+      "IDSUBPRODUTO": 4588,
+      "CUSTO": "48,260872"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4596,
+      "IDSUBPRODUTO": 4596,
+      "CUSTO": "42,598898"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4600,
+      "IDSUBPRODUTO": 4600,
+      "CUSTO": "115,819993"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4618,
+      "IDSUBPRODUTO": 4618,
+      "CUSTO": "166,510580"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4626,
+      "IDSUBPRODUTO": 4626,
+      "CUSTO": "229,371220"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4634,
+      "IDSUBPRODUTO": 4634,
+      "CUSTO": "450,178666"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4650,
+      "IDSUBPRODUTO": 4650,
+      "CUSTO": "83,873361"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4669,
+      "IDSUBPRODUTO": 4669,
+      "CUSTO": "137,310822"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4677,
+      "IDSUBPRODUTO": 4677,
+      "CUSTO": "82,561022"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4685,
+      "IDSUBPRODUTO": 4685,
+      "CUSTO": "60,308102"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4693,
+      "IDSUBPRODUTO": 4693,
+      "CUSTO": "208,980316"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4898,
+      "IDSUBPRODUTO": 4898,
+      "CUSTO": "198,283060"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4928,
+      "IDSUBPRODUTO": 4928,
+      "CUSTO": "320,231000"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4952,
+      "IDSUBPRODUTO": 4952,
+      "CUSTO": "124,709224"
+    },
+    {
+      "IDEMPRESAPROPRIETARIA": 1,
+      "IDPRODUTO": 4960,
+      "IDSUBPRODUTO": 4960,
+      "CUSTO": "227,374834"
+    }
+  ],
+  "amostra_custos_seconds": 25.568,
+  "config_duplicada": [],
+  "config_duplicada_seconds": 0.022,
+  "indices_cme": [
+    {
+      "INDNAME": "IE__DBA__CUSTO_MEDIO_EMPRESA__DTMIDE",
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "IE__DBA__CUSTO_MEDIO_EMPRESA__DTMIDE",
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "IE__DBA__CUSTO_MEDIO_EMPRESA__IDPDTM",
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "IE__DBA__CUSTO_MEDIO_EMPRESA__IDPDTM",
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "IE__DBA__CUSTO_MEDIO_EMPRESA__IDPDTM",
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "IE__DBA__CUSTO_MEDIO_EMPRESA__IDSDTM",
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "IE__DBA__CUSTO_MEDIO_EMPRESA__IDSDTM",
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "PK_DBA_CUSTO_MEDIO_EMPRESA",
+      "COLNAME": "IDEMPRESA",
+      "COLSEQ": 1,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "PK_DBA_CUSTO_MEDIO_EMPRESA",
+      "COLNAME": "IDPRODUTO",
+      "COLSEQ": 2,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "PK_DBA_CUSTO_MEDIO_EMPRESA",
+      "COLNAME": "IDSUBPRODUTO",
+      "COLSEQ": 3,
+      "COLORDER": "A"
+    },
+    {
+      "INDNAME": "PK_DBA_CUSTO_MEDIO_EMPRESA",
+      "COLNAME": "DTMOVIMENTO",
+      "COLSEQ": 4,
+      "COLORDER": "A"
+    }
+  ],
+  "indices_cme_seconds": 0.03
+}

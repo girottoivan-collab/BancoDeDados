@@ -1,0 +1,3689 @@
+PLANO ESTIMADO — AGROM — CISS-191565
+Captura: {'CAPTURA': '2026-11-09 10:30:58.532176', 'ESQUEMA': 'DBA     ', 'OPT': 5}
+Custos cumulativos em timerons; cardinalidades estimadas.
+Os ramos internos da funcao podem ser condicionais. Nao somar custos cumulativos.
+
+[1] RETURN custo=618356.5625 linhas_saida=-
+  [2] NLJOIN custo=618356.5625 linhas_saida=0.10000000149011612
+    [3] NLJOIN custo=618346.1875 linhas_saida=0.10000000149011612
+      [4] NLJOIN custo=618335.8125 linhas_saida=0.10000000149011612
+        [5] NLJOIN custo=618329.0625 linhas_saida=0.10000000149011612
+          [6] FILTER custo=618329.0625 linhas_saida=0.10000000149011612
+            [7] GRPBY custo=618329.0625 linhas_saida=1.0
+              [8] TBSCAN custo=618329.0625 linhas_saida=1.0
+                [9] SORT custo=618329.0625 linhas_saida=1.0
+                  [10] NLJOIN custo=618328.75 linhas_saida=1701.699951171875
+                    [11] HSJOIN custo=618271.0625 linhas_saida=1701.699951171875
+                      [12] NLJOIN custo=608706.6875 linhas_saida=1701.699951171875
+                        [13] NLJOIN custo=601941.0625 linhas_saida=1701.699951171875
+                          [14] TBSCAN custo=599316.5 linhas_saida=1701.699951171875
+                            [15] SORT custo=599316.4375 linhas_saida=1701.699951171875
+                              [16] NLJOIN custo=599316.1875 linhas_saida=1701.699951171875
+                                [17] FILTER custo=597091.3125 linhas_saida=5105.10009765625
+                                  [18] GRPBY custo=597085.6875 linhas_saida=51051.0
+                                    [19] TBSCAN custo=597084.625 linhas_saida=51051.0
+                                      [20] SORT custo=597083.625 linhas_saida=51051.0
+                                        [21] GRPBY custo=597061.875 linhas_saida=58288.41796875
+                                          [22] FILTER custo=597041.8125 linhas_saida=138268.203125
+                                            [23] TBSCAN custo=595835.3125 linhas_saida=4621325.0
+                                              [24] SORT custo=590210.8125 linhas_saida=4621325.0
+                                                [25] FILTER custo=558470.75 linhas_saida=4621325.0
+                                                  [26] HSJOIN custo=557887.875 linhas_saida=4630375.0
+                                                    [27] HSJOIN custo=557756.3125 linhas_saida=4630375.0
+                                                      [28] HSJOIN custo=547753.8125 linhas_saida=4630375.0
+                                                        [29] TBSCAN custo=546914.6875 linhas_saida=8628392.0
+                                                          OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                        [30] TBSCAN custo=6.772700786590576 linhas_saida=21.0
+                                                          OBJETO DBA.ESTOQUE_CADASTRO_LOCAL cardinalidade_catalogo=21.0
+                                                      [31] TBSCAN custo=9882.92578125 linhas_saida=55992.0
+                                                        OBJETO DBA.PRODUTO_GRADE cardinalidade_catalogo=55992.0
+                                                    [32] FETCH custo=13.536109924316406 linhas_saida=2.116607666015625
+                                                      [33] IXSCAN custo=6.769864082336426 linhas_saida=2.116607666015625
+                                                        OBJETO DBA.IU_CONFATRIVAL_ATRIEMPSEQ cardinalidade_catalogo=2238.0
+                                                      OBJETO DBA.CONFIG_ATRIBUTO_VALORES cardinalidade_catalogo=2238.0
+                                [34] FILTER custo=1103.4971923828125 linhas_saida=0.3333333134651184
+                                  [35] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                    OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                  [36] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                    OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                  [37] NLJOIN custo=175.91368103027344 linhas_saida=0.03999999910593033
+                                    [38] NLJOIN custo=175.91339111328125 linhas_saida=1.0
+                                      [39] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                        OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                      [40] NLJOIN custo=94.73003387451172 linhas_saida=1.0
+                                        [42] TBSCAN custo=0.00011454348714323714 linhas_saida=0.03839999809861183
+                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                        [43] FILTER custo=54.13823699951172 linhas_saida=1.0
+                                          [44] NLJOIN custo=54.13823699951172 linhas_saida=9.31322033381754e-12
+                                            [45] NLJOIN custo=54.1379508972168 linhas_saida=2.3283050487599155e-10
+                                              [47] TBSCAN custo=9.446885997022036e-06 linhas_saida=2.3283050487599155e-10
+                                                OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                              [48] NLJOIN custo=33.842002868652344 linhas_saida=1.0
+                                                [49] NLJOIN custo=13.539536476135254 linhas_saida=7.761016135310328e-11
+                                                  [50] FILTER custo=13.5358304977417 linhas_saida=0.3333333134651184
+                                                    [51] GRPBY custo=13.535725593566895 linhas_saida=1.0
+                                                      [52] FETCH custo=13.53570556640625 linhas_saida=5.158889280210133e-07
+                                                        [53] IXSCAN custo=13.53550910949707 linhas_saida=1.842197343648877e-05
+                                                          OBJETO SYSIBM.SQL140117153808010 cardinalidade_catalogo=55992.0
+                                                        OBJETO DBA.PRODUTO_GRADE cardinalidade_catalogo=55992.0
+                                                  [54] TBSCAN custo=0.0034380366560071707 linhas_saida=2.3283050487599155e-10
+                                                    [55] TEMP custo=0.000945475825574249 linhas_saida=2.3283050487599155e-10
+                                                      [57] TBSCAN custo=9.446885997022036e-06 linhas_saida=2.3283050487599155e-10
+                                                        OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                [58] FILTER custo=20.30239486694336 linhas_saida=1.0
+                                                  [60] FETCH custo=20.302291870117188 linhas_saida=2.3283050487599155e-10
+                                                    [61] IXSCAN custo=20.302082061767578 linhas_saida=2.0491215764195658e-05
+                                                      OBJETO DBA.PROCUS_EPSD cardinalidade_catalogo=1551601.0
+                                                    OBJETO DBA.PRODUTO_CUSTO cardinalidade_catalogo=1551601.0
+                                            [62] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                              [63] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                [64] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                  OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                    [65] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                      [66] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                        [67] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                  [68] NLJOIN custo=433.06353759765625 linhas_saida=0.03999999910593033
+                                    [69] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                      OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                    [70] NLJOIN custo=324.8190002441406 linhas_saida=0.03999999910593033
+                                      [71] NLJOIN custo=324.81866455078125 linhas_saida=1.0
+                                        [73] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03839999809861183
+                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                        [74] FILTER custo=216.57408142089844 linhas_saida=1.0
+                                          [75] NLJOIN custo=216.57408142089844 linhas_saida=9.31322033381754e-12
+                                            [76] NLJOIN custo=54.144287109375 linhas_saida=2.3283050487599155e-10
+                                              [78] TBSCAN custo=9.446885997022036e-06 linhas_saida=2.3283050487599155e-10
+                                                OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                              [79] NLJOIN custo=54.14413833618164 linhas_saida=1.0
+                                                [81] TBSCAN custo=4.447908577276394e-05 linhas_saida=5.4210044000789866e-20
+                                                  OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                [82] FILTER custo=54.14402389526367 linhas_saida=1.0
+                                                  [83] FILTER custo=54.144012451171875 linhas_saida=0.3333333134651184
+                                                    [84] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                      OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                    [85] NLJOIN custo=20.30384063720703 linhas_saida=9.31322033381754e-12
+                                                      [86] NLJOIN custo=20.30355453491211 linhas_saida=2.3283050487599155e-10
+                                                        [88] TBSCAN custo=9.446885997022036e-06 linhas_saida=2.3283050487599155e-10
+                                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                        [89] NLJOIN custo=20.303407669067383 linhas_saida=1.0
+                                                          [91] TBSCAN custo=0.00011454348714323714 linhas_saida=7.761016135310328e-11
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [92] FILTER custo=20.303211212158203 linhas_saida=1.0
+                                                            [94] GRPBY custo=20.303071975708008 linhas_saida=2.3283050487599155e-10
+                                                              [95] FILTER custo=20.30305290222168 linhas_saida=1.40447797836174e-09
+                                                                [96] FETCH custo=20.302654266357422 linhas_saida=1.4629979450120345e-09
+                                                                  [97] IXSCAN custo=20.302581787109375 linhas_saida=1.3166983059420545e-08
+                                                                    OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                  OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                      [98] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                        [99] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                          [100] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                    [101] NLJOIN custo=20.303787231445312 linhas_saida=0.03839999809861183
+                                                      [103] TBSCAN custo=9.446885997022036e-06 linhas_saida=0.9599999785423279
+                                                        OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                      [104] NLJOIN custo=20.303674697875977 linhas_saida=0.03999999910593033
+                                                        [105] NLJOIN custo=20.303319931030273 linhas_saida=1.0
+                                                          [107] TBSCAN custo=0.00011454348714323714 linhas_saida=7.761016135310328e-11
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [108] FILTER custo=20.303123474121094 linhas_saida=1.0
+                                                            [110] FILTER custo=20.303020477294922 linhas_saida=2.3283050487599155e-10
+                                                              [111] FETCH custo=20.302654266357422 linhas_saida=1.3166983059420545e-08
+                                                                [112] IXSCAN custo=20.302581787109375 linhas_saida=1.3166983059420545e-08
+                                                                  OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                        [113] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                          [114] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                            [115] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                    [117] FETCH custo=13.535953521728516 linhas_saida=0.9599999785423279
+                                                      [118] IXSCAN custo=13.535881996154785 linhas_saida=5.178267148409077e-09
+                                                        OBJETO SYSIBM.SQL140117154347950 cardinalidade_catalogo=156859.0
+                                                      OBJETO DBA.ESTOQUE_SALDO_ATUAL cardinalidade_catalogo=156859.0
+                                            [119] FILTER custo=108.30747985839844 linhas_saida=0.03999999910593033
+                                              [120] NLJOIN custo=108.30723571777344 linhas_saida=1.0
+                                                [121] FILTER custo=0.00010566342098172754 linhas_saida=0.03839999809861183
+                                                  [122] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                    OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                [123] FILTER custo=54.184730529785156 linhas_saida=1.0
+                                                  [124] FILTER custo=54.18471908569336 linhas_saida=0.3333333134651184
+                                                    [125] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                      OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                    [126] NLJOIN custo=13.546062469482422 linhas_saida=9.31322033381754e-12
+                                                      [128] TBSCAN custo=9.446885997022036e-06 linhas_saida=2.3283050487599155e-10
+                                                        OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                      [129] NLJOIN custo=13.54598331451416 linhas_saida=0.03999999910593033
+                                                        [130] NLJOIN custo=13.545626640319824 linhas_saida=1.0
+                                                          [132] TBSCAN custo=4.447908577276394e-05 linhas_saida=9.31322033381754e-12
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [133] FILTER custo=13.545510292053223 linhas_saida=1.0
+                                                            [134] GRPBY custo=13.54533576965332 linhas_saida=1.0
+                                                              [135] FILTER custo=13.545315742492676 linhas_saida=1.1291571756116055e-15
+                                                                [136] TBSCAN custo=13.54494571685791 linhas_saida=1.2490677124270158e-15
+                                                                  [137] SORT custo=13.544824600219727 linhas_saida=1.2490677124270158e-15
+                                                                    [139] NLJOIN custo=13.544576644897461 linhas_saida=1.2490677124270158e-15
+                                                                      [140] NLJOIN custo=6.772745132446289 linhas_saida=0.8399999737739563
+                                                                        [141] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03999999910593033
+                                                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                                        [142] TBSCAN custo=6.772700786590576 linhas_saida=21.0
+                                                                          OBJETO DBA.ESTOQUE_CADASTRO_LOCAL cardinalidade_catalogo=21.0
+                                                                      [143] FETCH custo=20.302366256713867 linhas_saida=6.38655774309882e-06
+                                                                        [144] IXSCAN custo=20.3022518157959 linhas_saida=6.38655774309882e-06
+                                                                          OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                        OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                        [145] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                          [146] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                            [147] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                    [148] NLJOIN custo=13.546097755432129 linhas_saida=0.03839999809861183
+                                                      [149] NLJOIN custo=13.545811653137207 linhas_saida=0.9599999785423279
+                                                        [151] TBSCAN custo=9.446885997022036e-06 linhas_saida=0.9599999785423279
+                                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                        [152] NLJOIN custo=13.54562759399414 linhas_saida=1.0
+                                                          [154] TBSCAN custo=4.447908577276394e-05 linhas_saida=9.31322033381754e-12
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [155] FILTER custo=13.545510292053223 linhas_saida=1.0
+                                                            [156] GRPBY custo=13.54533576965332 linhas_saida=1.0
+                                                              [157] FILTER custo=13.545315742492676 linhas_saida=1.1291571756116055e-15
+                                                                [158] TBSCAN custo=13.54494571685791 linhas_saida=1.2490677124270158e-15
+                                                                  [159] SORT custo=13.544824600219727 linhas_saida=1.2490677124270158e-15
+                                                                    [161] NLJOIN custo=13.544576644897461 linhas_saida=1.2490677124270158e-15
+                                                                      [162] NLJOIN custo=6.772745132446289 linhas_saida=0.8399999737739563
+                                                                        [163] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03999999910593033
+                                                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                                        [164] TBSCAN custo=6.772700786590576 linhas_saida=21.0
+                                                                          OBJETO DBA.ESTOQUE_CADASTRO_LOCAL cardinalidade_catalogo=21.0
+                                                                      [165] FETCH custo=20.302366256713867 linhas_saida=6.38655774309882e-06
+                                                                        [166] IXSCAN custo=20.3022518157959 linhas_saida=6.38655774309882e-06
+                                                                          OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                        OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                      [167] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                        [168] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                          [169] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                    [170] NLJOIN custo=13.546097755432129 linhas_saida=0.03839999809861183
+                                                      [171] NLJOIN custo=13.545811653137207 linhas_saida=0.9599999785423279
+                                                        [173] TBSCAN custo=9.446885997022036e-06 linhas_saida=0.9599999785423279
+                                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                        [174] NLJOIN custo=13.54562759399414 linhas_saida=1.0
+                                                          [176] TBSCAN custo=4.447908577276394e-05 linhas_saida=9.31322033381754e-12
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [177] FILTER custo=13.545510292053223 linhas_saida=1.0
+                                                            [178] GRPBY custo=13.54533576965332 linhas_saida=1.0
+                                                              [179] FILTER custo=13.545315742492676 linhas_saida=1.2546189810748633e-16
+                                                                [180] TBSCAN custo=13.54494571685791 linhas_saida=1.3878528961643304e-16
+                                                                  [181] SORT custo=13.544824600219727 linhas_saida=1.3878528961643304e-16
+                                                                    [183] NLJOIN custo=13.544576644897461 linhas_saida=1.3878528961643304e-16
+                                                                      [184] NLJOIN custo=6.772745132446289 linhas_saida=0.8399999737739563
+                                                                        [185] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03999999910593033
+                                                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                                        [186] TBSCAN custo=6.772700786590576 linhas_saida=21.0
+                                                                          OBJETO DBA.ESTOQUE_CADASTRO_LOCAL cardinalidade_catalogo=21.0
+                                                                      [187] FETCH custo=20.302366256713867 linhas_saida=7.09617438587884e-07
+                                                                        [188] IXSCAN custo=20.3022518157959 linhas_saida=6.38655774309882e-06
+                                                                          OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                        OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                      [189] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                        [190] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                          [191] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                    [192] NLJOIN custo=13.546095848083496 linhas_saida=0.03839999809861183
+                                                      [193] NLJOIN custo=13.545809745788574 linhas_saida=0.9599999785423279
+                                                        [195] TBSCAN custo=9.446885997022036e-06 linhas_saida=0.9599999785423279
+                                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                        [196] NLJOIN custo=13.545625686645508 linhas_saida=1.0
+                                                          [198] TBSCAN custo=4.447908577276394e-05 linhas_saida=9.31322033381754e-12
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [199] FILTER custo=13.545509338378906 linhas_saida=1.0
+                                                            [200] GRPBY custo=13.545334815979004 linhas_saida=1.0
+                                                              [201] FILTER custo=13.54531478881836 linhas_saida=1.3878528961643304e-16
+                                                                [202] TBSCAN custo=13.54494571685791 linhas_saida=1.3878528961643304e-16
+                                                                  [203] SORT custo=13.544824600219727 linhas_saida=1.3878528961643304e-16
+                                                                    [205] NLJOIN custo=13.544576644897461 linhas_saida=1.3878528961643304e-16
+                                                                      [206] NLJOIN custo=6.772745132446289 linhas_saida=0.8399999737739563
+                                                                        [207] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03999999910593033
+                                                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                                        [208] TBSCAN custo=6.772700786590576 linhas_saida=21.0
+                                                                          OBJETO DBA.ESTOQUE_CADASTRO_LOCAL cardinalidade_catalogo=21.0
+                                                                      [209] FETCH custo=20.302366256713867 linhas_saida=7.09617438587884e-07
+                                                                        [210] IXSCAN custo=20.3022518157959 linhas_saida=6.38655774309882e-06
+                                                                          OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                        OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                      [211] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                        [212] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                          [213] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                      [214] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                        [215] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                          [216] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                  [217] NLJOIN custo=487.1728820800781 linhas_saida=0.03999999910593033
+                                    [218] NLJOIN custo=487.172607421875 linhas_saida=1.0
+                                      [219] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                        OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                      [220] NLJOIN custo=324.8055114746094 linhas_saida=1.0
+                                        [222] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03839999809861183
+                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                        [223] FILTER custo=162.4384307861328 linhas_saida=1.0
+                                          [224] FILTER custo=162.43841552734375 linhas_saida=0.3333333134651184
+                                            [225] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                            [226] NLJOIN custo=162.43145751953125 linhas_saida=9.31322033381754e-12
+                                              [228] TBSCAN custo=9.446885997022036e-06 linhas_saida=2.3283050487599155e-10
+                                                OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                              [229] NLJOIN custo=108.3090591430664 linhas_saida=0.03999999910593033
+                                                [230] NLJOIN custo=108.30870056152344 linhas_saida=1.0
+                                                  [232] TBSCAN custo=4.447908577276394e-05 linhas_saida=7.761016135310328e-11
+                                                    OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                  [233] FILTER custo=54.186248779296875 linhas_saida=1.0
+                                                    [234] FILTER custo=54.18623733520508 linhas_saida=0.3333333134651184
+                                                      [235] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                        OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                      [236] NLJOIN custo=13.546442031860352 linhas_saida=9.31322033381754e-12
+                                                        [237] NLJOIN custo=13.54615592956543 linhas_saida=2.3283050487599155e-10
+                                                          [239] TBSCAN custo=9.446885997022036e-06 linhas_saida=2.3283050487599155e-10
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [240] NLJOIN custo=13.546006202697754 linhas_saida=1.0
+                                                            [242] TBSCAN custo=4.447908577276394e-05 linhas_saida=9.31322033381754e-12
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                            [243] FILTER custo=13.545889854431152 linhas_saida=1.0
+                                                              [244] GRPBY custo=13.54571533203125 linhas_saida=1.0
+                                                                [245] FILTER custo=13.545695304870605 linhas_saida=4.1635586884929913e-16
+                                                                  [246] TBSCAN custo=13.545334815979004 linhas_saida=1.2490677124270158e-15
+                                                                    [247] SORT custo=13.54521369934082 linhas_saida=1.2490677124270158e-15
+                                                                      [248] GRPBY custo=13.544930458068848 linhas_saida=1.2490677124270158e-15
+                                                                        [249] TBSCAN custo=13.544910430908203 linhas_saida=1.2490677124270158e-15
+                                                                          [250] SORT custo=13.54478931427002 linhas_saida=1.2490677124270158e-15
+                                                                            [252] NLJOIN custo=13.544576644897461 linhas_saida=1.2490677124270158e-15
+                                                                              [253] NLJOIN custo=6.772745132446289 linhas_saida=0.8399999737739563
+                                                                                [254] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03999999910593033
+                                                                                  OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                                                [255] TBSCAN custo=6.772700786590576 linhas_saida=21.0
+                                                                                  OBJETO DBA.ESTOQUE_CADASTRO_LOCAL cardinalidade_catalogo=21.0
+                                                                              [256] FETCH custo=20.302366256713867 linhas_saida=6.38655774309882e-06
+                                                                                [257] IXSCAN custo=20.3022518157959 linhas_saida=6.38655774309882e-06
+                                                                                  OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                                OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                        [258] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                          [259] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                            [260] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                      [261] NLJOIN custo=13.546476364135742 linhas_saida=0.03839999809861183
+                                                        [262] NLJOIN custo=13.54619026184082 linhas_saida=0.9599999785423279
+                                                          [264] TBSCAN custo=9.446885997022036e-06 linhas_saida=0.9599999785423279
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [265] NLJOIN custo=13.546006202697754 linhas_saida=1.0
+                                                            [267] TBSCAN custo=4.447908577276394e-05 linhas_saida=9.31322033381754e-12
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                            [268] FILTER custo=13.545889854431152 linhas_saida=1.0
+                                                              [269] GRPBY custo=13.54571533203125 linhas_saida=1.0
+                                                                [270] FILTER custo=13.545695304870605 linhas_saida=4.1635586884929913e-16
+                                                                  [271] TBSCAN custo=13.545334815979004 linhas_saida=1.2490677124270158e-15
+                                                                    [272] SORT custo=13.54521369934082 linhas_saida=1.2490677124270158e-15
+                                                                      [273] GRPBY custo=13.544930458068848 linhas_saida=1.2490677124270158e-15
+                                                                        [274] TBSCAN custo=13.544910430908203 linhas_saida=1.2490677124270158e-15
+                                                                          [275] SORT custo=13.54478931427002 linhas_saida=1.2490677124270158e-15
+                                                                            [277] NLJOIN custo=13.544576644897461 linhas_saida=1.2490677124270158e-15
+                                                                              [278] NLJOIN custo=6.772745132446289 linhas_saida=0.8399999737739563
+                                                                                [279] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03999999910593033
+                                                                                  OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                                                [280] TBSCAN custo=6.772700786590576 linhas_saida=21.0
+                                                                                  OBJETO DBA.ESTOQUE_CADASTRO_LOCAL cardinalidade_catalogo=21.0
+                                                                              [281] FETCH custo=20.302366256713867 linhas_saida=6.38655774309882e-06
+                                                                                [282] IXSCAN custo=20.3022518157959 linhas_saida=6.38655774309882e-06
+                                                                                  OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                                OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                        [283] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                          [284] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                            [285] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                      [286] NLJOIN custo=13.546476364135742 linhas_saida=0.03839999809861183
+                                                        [287] NLJOIN custo=13.54619026184082 linhas_saida=0.9599999785423279
+                                                          [289] TBSCAN custo=9.446885997022036e-06 linhas_saida=0.9599999785423279
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [290] NLJOIN custo=13.546006202697754 linhas_saida=1.0
+                                                            [292] TBSCAN custo=4.447908577276394e-05 linhas_saida=9.31322033381754e-12
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                            [293] FILTER custo=13.545889854431152 linhas_saida=1.0
+                                                              [294] GRPBY custo=13.54571533203125 linhas_saida=1.0
+                                                                [295] FILTER custo=13.545695304870605 linhas_saida=4.626175989675523e-17
+                                                                  [296] TBSCAN custo=13.545334815979004 linhas_saida=1.3878528961643304e-16
+                                                                    [297] SORT custo=13.54521369934082 linhas_saida=1.3878528961643304e-16
+                                                                      [298] FILTER custo=13.544965744018555 linhas_saida=1.3878528961643304e-16
+                                                                        [299] GRPBY custo=13.544930458068848 linhas_saida=1.2490677124270158e-15
+                                                                          [300] TBSCAN custo=13.544910430908203 linhas_saida=1.2490677124270158e-15
+                                                                            [301] SORT custo=13.54478931427002 linhas_saida=1.2490677124270158e-15
+                                                                              [303] NLJOIN custo=13.544576644897461 linhas_saida=1.2490677124270158e-15
+                                                                                [304] NLJOIN custo=6.772745132446289 linhas_saida=0.8399999737739563
+                                                                                  [305] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03999999910593033
+                                                                                    OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                                                  [306] TBSCAN custo=6.772700786590576 linhas_saida=21.0
+                                                                                    OBJETO DBA.ESTOQUE_CADASTRO_LOCAL cardinalidade_catalogo=21.0
+                                                                                [307] FETCH custo=20.302366256713867 linhas_saida=6.38655774309882e-06
+                                                                                  [308] IXSCAN custo=20.3022518157959 linhas_saida=6.38655774309882e-06
+                                                                                    OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                                  OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                        [309] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                          [310] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                            [311] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                      [312] NLJOIN custo=13.546475410461426 linhas_saida=0.03839999809861183
+                                                        [313] NLJOIN custo=13.546189308166504 linhas_saida=0.9599999785423279
+                                                          [315] TBSCAN custo=9.446885997022036e-06 linhas_saida=0.9599999785423279
+                                                            OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                          [316] NLJOIN custo=13.546005249023438 linhas_saida=1.0
+                                                            [318] TBSCAN custo=4.447908577276394e-05 linhas_saida=9.31322033381754e-12
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                            [319] FILTER custo=13.545888900756836 linhas_saida=1.0
+                                                              [320] GRPBY custo=13.545714378356934 linhas_saida=1.0
+                                                                [321] FILTER custo=13.545694351196289 linhas_saida=1.3878528961643304e-16
+                                                                  [322] TBSCAN custo=13.545334815979004 linhas_saida=1.3878528961643304e-16
+                                                                    [323] SORT custo=13.54521369934082 linhas_saida=1.3878528961643304e-16
+                                                                      [324] FILTER custo=13.544965744018555 linhas_saida=1.3878528961643304e-16
+                                                                        [325] GRPBY custo=13.544930458068848 linhas_saida=1.2490677124270158e-15
+                                                                          [326] TBSCAN custo=13.544910430908203 linhas_saida=1.2490677124270158e-15
+                                                                            [327] SORT custo=13.54478931427002 linhas_saida=1.2490677124270158e-15
+                                                                              [329] NLJOIN custo=13.544576644897461 linhas_saida=1.2490677124270158e-15
+                                                                                [330] NLJOIN custo=6.772745132446289 linhas_saida=0.8399999737739563
+                                                                                  [331] TBSCAN custo=4.447908577276394e-05 linhas_saida=0.03999999910593033
+                                                                                    OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                                                  [332] TBSCAN custo=6.772700786590576 linhas_saida=21.0
+                                                                                    OBJETO DBA.ESTOQUE_CADASTRO_LOCAL cardinalidade_catalogo=21.0
+                                                                                [333] FETCH custo=20.302366256713867 linhas_saida=6.38655774309882e-06
+                                                                                  [334] IXSCAN custo=20.3022518157959 linhas_saida=6.38655774309882e-06
+                                                                                    OBJETO SYSIBM.SQL140117154350000 cardinalidade_catalogo=8628392.0
+                                                                                  OBJETO DBA.ESTOQUE_SINTETICO cardinalidade_catalogo=8628392.0
+                                                        [335] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                          [336] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                            [337] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                                [338] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                                  [339] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                                    [340] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                                      OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                            [342] TBSCAN custo=9.446885997022036e-06 linhas_saida=0.9599999785423279
+                                              OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                            [344] GRPBY custo=0.0063888500444591045 linhas_saida=0.9599999785423279
+                                              [345] NLJOIN custo=0.006369168870151043 linhas_saida=0.0
+                                                [346] GRPBY custo=0.003191315336152911 linhas_saida=1.0
+                                                  [347] IXSCAN custo=0.0031716343946754932 linhas_saida=0.0
+                                                    OBJETO DBA.PK_DBA_CUSTO_MEDIO_EMPRESA cardinalidade_catalogo=0.0
+                                                [348] FETCH custo=0.0031077894382178783 linhas_saida=0.0
+                                                  [349] IXSCAN custo=0.00303615047596395 linhas_saida=0.0
+                                                    OBJETO DBA.PK_DBA_CUSTO_MEDIO_EMPRESA cardinalidade_catalogo=0.0
+                                                  OBJETO DBA.CUSTO_MEDIO_EMPRESA cardinalidade_catalogo=0.0
+                                    [350] FILTER custo=0.0002858155348803848 linhas_saida=0.03999999910593033
+                                      [351] FILTER custo=4.4479089410742745e-05 linhas_saida=1.0
+                                        [352] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                          OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                  [353] IXSCAN custo=0.0032332376576960087 linhas_saida=1.0
+                                    OBJETO SYSIBM.SQL180616231216010 cardinalidade_catalogo=3.0
+                                  [354] NLJOIN custo=7.34270715713501 linhas_saida=1.0
+                                    [355] TBSCAN custo=9.446885997022036e-06 linhas_saida=1.0
+                                      OBJETO DBA.SQL260908112427262 cardinalidade_catalogo=1.0
+                                    [356] FETCH custo=7.3425211906433105 linhas_saida=1.0
+                                      [357] IXSCAN custo=6.769588947296143 linhas_saida=0.08466431498527527
+                                        OBJETO DBA.IU_CONFATRIVAL_ATRIEMPSEQ cardinalidade_catalogo=2238.0
+                                      OBJETO DBA.CONFIG_ATRIBUTO_VALORES cardinalidade_catalogo=2238.0
+                          [358] FETCH custo=20.302932739257812 linhas_saida=1.0
+                            [359] IXSCAN custo=13.53564453125 linhas_saida=1.0
+                              OBJETO DBA.PRO_IDPTPBXME cardinalidade_catalogo=54283.0
+                            OBJETO DBA.PRODUTO cardinalidade_catalogo=54283.0
+                        [360] FETCH custo=20.30184555053711 linhas_saida=1.0
+                          [361] IXSCAN custo=13.535679817199707 linhas_saida=1.0
+                            OBJETO SYSIBM.SQL140117153808010 cardinalidade_catalogo=55992.0
+                          OBJETO DBA.PRODUTO_GRADE cardinalidade_catalogo=55992.0
+                      [362] GRPBY custo=9564.236328125 linhas_saida=12.455117225646973
+                        [363] TBSCAN custo=9564.236328125 linhas_saida=12.455117225646973
+                          [364] SORT custo=9564.236328125 linhas_saida=12.455117225646973
+                            [365] UNION custo=9564.234375 linhas_saida=12.455117225646973
+                              [366] NLJOIN custo=4601.5849609375 linhas_saida=0.020287299528717995
+                                [367] GRPBY custo=4588.048828125 linhas_saida=0.020287299528717995
+                                  [368] TBSCAN custo=4588.048828125 linhas_saida=0.020287299528717995
+                                    [369] SORT custo=4588.048828125 linhas_saida=0.020287299528717995
+                                      [370] HSJOIN custo=4588.04833984375 linhas_saida=0.020287299528717995
+                                        [371] IXSCAN custo=142.13145446777344 linhas_saida=2528.0
+                                          OBJETO SYSIBM.SQL140117152625040 cardinalidade_catalogo=9510.0
+                                        [372] FILTER custo=4445.8447265625 linhas_saida=49.29192352294922
+                                          [373] NLJOIN custo=4445.75830078125 linhas_saida=1232.298095703125
+                                            [374] NLJOIN custo=4429.2880859375 linhas_saida=1232.298095703125
+                                              [375] TBSCAN custo=86.21086120605469 linhas_saida=1973.0
+                                                [376] SORT custo=86.21076202392578 linhas_saida=1973.0
+                                                  [377] TBSCAN custo=85.99411010742188 linhas_saida=1973.0
+                                                    OBJETO DBA.NOTAS_VFUTURA cardinalidade_catalogo=8467.0
+                                              [378] FETCH custo=24.527891159057617 linhas_saida=0.6245809197425842
+                                                [379] IXSCAN custo=20.30182456970215 linhas_saida=0.6245809197425842
+                                                  OBJETO SYSIBM.SQL140117154411610 cardinalidade_catalogo=4577289.0
+                                                OBJETO DBA.NOTAS_ENTRADA_SAIDA cardinalidade_catalogo=4577289.0
+                                            [380] FETCH custo=13.536872863769531 linhas_saida=1.0
+                                              [381] IXSCAN custo=6.770705699920654 linhas_saida=1.0
+                                                OBJETO SYSIBM.SQL140117153104990 cardinalidade_catalogo=5415.0
+                                              OBJETO DBA.CONFIG_ENTIDADE cardinalidade_catalogo=5415.0
+                                [382] GRPBY custo=13.536051750183105 linhas_saida=1.0
+                                  [383] FETCH custo=13.536031723022461 linhas_saida=2.843754787207331e-09
+                                    [384] IXSCAN custo=13.53596019744873 linhas_saida=4.305438672247419e-09
+                                      OBJETO DBA.NOT_DEV_PLAPROSUB cardinalidade_catalogo=172243.0
+                                    OBJETO DBA.NOTAS_DEVOLUCAO cardinalidade_catalogo=172243.0
+                              [385] GRPBY custo=4962.6484375 linhas_saida=12.434829711914062
+                                [386] TBSCAN custo=4962.64794921875 linhas_saida=12.434829711914062
+                                  [387] SORT custo=4962.6474609375 linhas_saida=12.434829711914062
+                                    [388] NLJOIN custo=4962.64501953125 linhas_saida=12.434829711914062
+                                      [389] NLJOIN custo=4794.3662109375 linhas_saida=12.434829711914062
+                                        [390] GRPBY custo=4480.3046875 linhas_saida=12.434829711914062
+                                          [391] TBSCAN custo=4480.30419921875 linhas_saida=12.434829711914062
+                                            [392] SORT custo=4480.3037109375 linhas_saida=12.434829711914062
+                                              [393] FILTER custo=4480.30126953125 linhas_saida=12.434829711914062
+                                                [394] NLJOIN custo=4480.279296875 linhas_saida=310.8707580566406
+                                                  [395] NLJOIN custo=4465.68359375 linhas_saida=310.8707580566406
+                                                    [396] TBSCAN custo=235.9101104736328 linhas_saida=497.7269592285156
+                                                      [397] SORT custo=235.9001922607422 linhas_saida=497.7269592285156
+                                                        [398] HSJOIN custo=235.82289123535156 linhas_saida=497.7269592285156
+                                                          [399] TBSCAN custo=149.65245056152344 linhas_saida=2528.0
+                                                            OBJETO DBA.NOTAS_REMESSA_VFUTURA cardinalidade_catalogo=9510.0
+                                                          [400] TBSCAN custo=85.99411010742188 linhas_saida=1973.0
+                                                            OBJETO DBA.NOTAS_VFUTURA cardinalidade_catalogo=8467.0
+                                                    [401] FETCH custo=24.527969360351562 linhas_saida=0.6245809197425842
+                                                      [402] IXSCAN custo=20.301902770996094 linhas_saida=0.6245809197425842
+                                                        OBJETO SYSIBM.SQL140117154411610 cardinalidade_catalogo=4577289.0
+                                                      OBJETO DBA.NOTAS_ENTRADA_SAIDA cardinalidade_catalogo=4577289.0
+                                                  [403] FETCH custo=13.536872863769531 linhas_saida=1.0
+                                                    [404] IXSCAN custo=6.770705699920654 linhas_saida=1.0
+                                                      OBJETO SYSIBM.SQL140117153104990 cardinalidade_catalogo=5415.0
+                                                    OBJETO DBA.CONFIG_ENTIDADE cardinalidade_catalogo=5415.0
+                                        [405] GRPBY custo=24.175317764282227 linhas_saida=1.0
+                                          [406] NLJOIN custo=24.1752986907959 linhas_saida=2.493287694360635e-13
+                                            [407] TBSCAN custo=13.538503646850586 linhas_saida=0.0002390972076682374
+                                              [408] SORT custo=13.538402557373047 linhas_saida=0.0002390972076682374
+                                                [409] FETCH custo=13.538189888000488 linhas_saida=0.0002390972076682374
+                                                  [410] IXSCAN custo=13.535669326782227 linhas_saida=0.0003619926574174315
+                                                    OBJETO DBA.NOT_DEV_IDSIDPR cardinalidade_catalogo=172243.0
+                                                  OBJETO DBA.NOTAS_DEVOLUCAO cardinalidade_catalogo=172243.0
+                                            [411] FETCH custo=24.167329788208008 linhas_saida=1.042792519001523e-09
+                                              [412] IXSCAN custo=20.30181884765625 linhas_saida=0.5712897777557373
+                                                OBJETO SYSIBM.SQL140117154414920 cardinalidade_catalogo=5833780.0
+                                              OBJETO DBA.NOTAS cardinalidade_catalogo=5833780.0
+                                      [413] GRPBY custo=13.536051750183105 linhas_saida=1.0
+                                        [414] FETCH custo=13.536031723022461 linhas_saida=2.843754787207331e-09
+                                          [415] IXSCAN custo=13.53596019744873 linhas_saida=4.305438672247419e-09
+                                            OBJETO DBA.NOT_DEV_PLAPROSUB cardinalidade_catalogo=172243.0
+                                          OBJETO DBA.NOTAS_DEVOLUCAO cardinalidade_catalogo=172243.0
+                    [416] NLJOIN custo=14.923735618591309 linhas_saida=3.027292577113317e-16
+                      [417] NLJOIN custo=0.8189454674720764 linhas_saida=6.671033770544454e-05
+                        [418] TBSCAN custo=2.932470670202747e-05 linhas_saida=0.10000000149011612
+                          OBJETO SYSIBM.GENROW cardinalidade_catalogo=1.0
+                        [419] TBSCAN custo=0.41538137197494507 linhas_saida=0.0006671033916063607
+                          [420] TEMP custo=0.41288867592811584 linhas_saida=0.0006671033916063607
+                            [421] NLJOIN custo=0.4119876027107239 linhas_saida=0.0006671033916063607
+                              [422] FETCH custo=0.30680665373802185 linhas_saida=0.04473600164055824
+                                [423] IXSCAN custo=0.004046958405524492 linhas_saida=0.04473600164055824
+                                  OBJETO DBA.EMP_CNPJID cardinalidade_catalogo=3.0
+                                OBJETO DBA.EMPRESA cardinalidade_catalogo=3.0
+                              [424] FETCH custo=0.10518092662096024 linhas_saida=0.014912002719938755
+                                [425] IXSCAN custo=0.004213255830109119 linhas_saida=0.014912002719938755
+                                  OBJETO SYSIBM.SQL140117153411620 cardinalidade_catalogo=58.0
+                                OBJETO DBA.INSCRICAO_ESTADUAL cardinalidade_catalogo=58.0
+                      [426] FETCH custo=14.104789733886719 linhas_saida=4.53796635685455e-12
+                        [427] RIDSCN custo=7.0559892654418945 linhas_saida=1.0054166316986084
+                          [428] SORT custo=7.0558881759643555 linhas_saida=1.0054166316986084
+                            [429] IXSCAN custo=7.055675506591797 linhas_saida=1.0054166316986084
+                              OBJETO DBA.CLI_FOR_CPF cardinalidade_catalogo=404086.0
+                        OBJETO DBA.CLIENTE_FORNECEDOR cardinalidade_catalogo=404086.0
+          [430] IXSCAN custo=0.003352463711053133 linhas_saida=1.0
+            OBJETO SYSIBM.SQL180616231216010 cardinalidade_catalogo=3.0
+        [431] FETCH custo=6.778409481048584 linhas_saida=0.001148008625023067
+          [432] IXSCAN custo=6.770570278167725 linhas_saida=0.001148008625023067
+            OBJETO SYSIBM.SQL140117153104990 cardinalidade_catalogo=5415.0
+          OBJETO DBA.CONFIG_ENTIDADE cardinalidade_catalogo=5415.0
+      [433] FETCH custo=10.35001277923584 linhas_saida=0.5291519165039062
+        [434] IXSCAN custo=6.769649028778076 linhas_saida=0.5291519165039062
+          OBJETO DBA.IU_CONFATRIVAL_ATRIEMPSEQ cardinalidade_catalogo=2238.0
+        OBJETO DBA.CONFIG_ATRIBUTO_VALORES cardinalidade_catalogo=2238.0
+    [435] FETCH custo=10.35001277923584 linhas_saida=0.5291519165039062
+      [436] IXSCAN custo=6.769649028778076 linhas_saida=0.5291519165039062
+        OBJETO DBA.IU_CONFATRIVAL_ATRIEMPSEQ cardinalidade_catalogo=2238.0
+      OBJETO DBA.CONFIG_ATRIBUTO_VALORES cardinalidade_catalogo=2238.0
+
+PREDICADOS
+[2] (Q475.IDEMPRESA = Q476.IDEMPRESA)
+[3] (Q473.IDEMPRESA = Q474.IDEMPRESA)
+[4] (Q471.IDEMPRESA = Q472.CHAVE2)
+[5] (Q1.IDEMPRESA = Q470.IDEMPRESA)
+[6] (Q469.$C6 <= +999999999.999)
+[6] (+0.001 <= Q469.$C6)
+[11] (Q458.IDSUBPRODUTO = Q40.$C2)
+[11] (Q458.IDPRODUTO = Q40.$C1)
+[11] (Q458.IDEMPRESA = Q40.$C0)
+[12] (Q41.IDPRODUTO = Q52.IDPRODUTO)
+[12] (Q41.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[13] (Q457.IDPRODUTO = Q52.IDPRODUTO)
+[17] (+0.001 <= Q51.$C4)
+[17] (Q51.$C4 <= +999999999.999)
+[22] (Q49.QTDATUALESTOQUE <= +999999999.999)
+[22] (+0.001 <= Q49.QTDATUALESTOQUE)
+[22] (Q49.$C5 = 1)
+[25] ((COALESCE( Q47.V_VARCHAR, 'F') = 'T') OR NOT(Q47.TIPOITEM IN ('07', '08', '09')))
+[26] (Q46.IDEMPRESA = Q45.IDEMPRESA)
+[27] (Q44.IDSUBPRODUTO = Q43.IDSUBPRODUTO)
+[27] (Q44.IDPRODUTO = Q43.IDPRODUTO)
+[28] (Q43.IDLOCALESTOQUE = Q42.IDLOCALESTOQUE)
+[28] ((Q43.IDEMPRESA = 1) OR (Q42.IDEMPRESAPROPRIETARIA = 1))
+[29] (Q43.DTMOVIMENTO <= '2026-09-30')
+[30] (Q42.FLAGESTOQUETERCEIROS = 'F')
+[33] (Q46.IDATRIBUTO = 134)
+[33] (Q46.IDATRIBUTO = 134)
+[34] $INTERNAL_PRED$
+[37] $INTERNAL_PRED$
+[42] (COALESCE( DECIMAL(Q454.$C2, 17, 6), +00000000000.000000) = +00000000000.000000)
+[43] (1 = 0)
+[44] $INTERNAL_PRED$
+[50] (0 < Q64.$C0)
+[52] (Q62.FLAGTINTA = 'T')
+[53] (Q62.IDPRODUTO = Q52.IDPRODUTO)
+[53] (Q62.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[53] (Q62.IDPRODUTO = Q52.IDPRODUTO)
+[53] (Q62.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[58] (1 = 0)
+[61] (Q56.IDEMPRESA = Q52.$C3)
+[61] (Q56.IDPRODUTO = Q52.IDPRODUTO)
+[61] (Q56.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[61] (Q56.DTMOVIMENTO <= '2026-09-30-24.00.00.000000')
+[61] (Q56.IDEMPRESA = Q52.$C3)
+[61] (Q56.IDPRODUTO = Q52.IDPRODUTO)
+[61] (Q56.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[62] $INTERNAL_PRED$
+[63] $INTERNAL_PRED$
+[65] $INTERNAL_PRED$
+[66] $INTERNAL_PRED$
+[70] $INTERNAL_PRED$
+[73] (Q454.$C4 = 'F')
+[74] (1 = 0)
+[75] $INTERNAL_PRED$
+[81] (1 = 0)
+[82] (1 = 0)
+[83] $INTERNAL_PRED$
+[85] $INTERNAL_PRED$
+[91] (COALESCE( DECIMAL(Q454.$C2, 17, 6), +00000000000.000000) <= 0)
+[92] (1 = 0)
+[95] Q99.$C0 IS NOT NULL 
+[95] (Q99.$C1 = 1)
+[96] (0 < ((Q97.VALSALDOINICIAL + Q97.VALENTRAESTOQUE) + Q97.VALAJUSTEBALANCO))
+[96] (0 < ((Q97.QTDSALDOINICIAL + Q97.QTDENTRAESTOQUE) + Q97.QTDAJUSTEBALANCO))
+[97] (Q97.IDPRODUTO = Q52.IDPRODUTO)
+[97] (Q97.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[97] (Q97.IDLOCALESTOQUE = 0)
+[97] (Q97.IDEMPRESA = Q52.$C3)
+[97] (Q97.DTMOVIMENTO <= '2026-09-30')
+[97] (Q97.IDPRODUTO = Q52.IDPRODUTO)
+[97] (Q97.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[97] (Q97.IDLOCALESTOQUE = 0)
+[97] (Q97.IDEMPRESA = Q52.$C3)
+[98] $INTERNAL_PRED$
+[99] $INTERNAL_PRED$
+[104] $INTERNAL_PRED$
+[107] (COALESCE( DECIMAL(Q454.$C2, 17, 6), +00000000000.000000) <= 0)
+[108] (1 = 0)
+[110] (Q121.$C1 = 1)
+[112] (Q119.IDPRODUTO = Q52.IDPRODUTO)
+[112] (Q119.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[112] (Q119.IDLOCALESTOQUE = 0)
+[112] (Q119.IDEMPRESA = Q52.$C3)
+[112] (Q119.DTMOVIMENTO <= '2026-09-30')
+[112] (Q119.IDPRODUTO = Q52.IDPRODUTO)
+[112] (Q119.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[112] (Q119.IDLOCALESTOQUE = 0)
+[112] (Q119.IDEMPRESA = Q52.$C3)
+[113] $INTERNAL_PRED$
+[114] $INTERNAL_PRED$
+[117] (Q141.DTMOVIMENTO <= '2026-09-30')
+[118] (Q141.IDPRODUTO = Q52.IDPRODUTO)
+[118] (Q141.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[118] (Q141.IDLOCALESTOQUE = 0)
+[118] (Q141.IDEMPRESA = Q52.$C3)
+[118] (Q141.IDPRODUTO = Q52.IDPRODUTO)
+[118] (Q141.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[118] (Q141.IDLOCALESTOQUE = 0)
+[118] (Q141.IDEMPRESA = Q52.$C3)
+[119] $INTERNAL_PRED$
+[121] $INTERNAL_PRED$
+[123] (1 = 0)
+[124] $INTERNAL_PRED$
+[129] $INTERNAL_PRED$
+[132] (Q454.$C3 = 4)
+[133] (1 = 0)
+[135] (0 < Q161.QTDATUALESTOQUE)
+[135] (Q161.$C7 = 1)
+[139] (Q159.IDLOCALESTOQUE = Q158.IDLOCALESTOQUE)
+[139] (COALESCE( Q158.IDEMPRESAPROPRIETARIA, Q159.IDEMPRESA) = Q52.$C3)
+[141] (Q454.$C3 = 4)
+[142] (Q158.FLAGESTOQUETERCEIROS = 'F')
+[144] (Q159.IDPRODUTO = Q52.IDPRODUTO)
+[144] (Q159.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[144] (Q159.IDLOCALESTOQUE = Q158.IDLOCALESTOQUE)
+[144] (Q159.IDPRODUTO = Q52.IDPRODUTO)
+[144] (Q159.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[144] (Q159.IDLOCALESTOQUE = Q158.IDLOCALESTOQUE)
+[144] (Q159.DTMOVIMENTO <= '2026-09-30')
+[144] (COALESCE( Q158.IDEMPRESAPROPRIETARIA, Q159.IDEMPRESA) = Q52.$C3)
+[145] $INTERNAL_PRED$
+[146] $INTERNAL_PRED$
+[148] $INTERNAL_PRED$
+[154] (Q454.$C3 = 3)
+[155] (1 = 0)
+[157] (0 < Q186.QTDATUALESTOQUE)
+[157] (Q186.$C7 = 1)
+[161] (Q184.IDLOCALESTOQUE = Q183.IDLOCALESTOQUE)
+[161] (COALESCE( Q183.IDEMPRESAPROPRIETARIA, Q184.IDEMPRESA) = Q52.$C3)
+[163] (Q454.$C3 = 3)
+[164] (Q183.FLAGESTOQUETERCEIROS = 'F')
+[166] (Q184.IDPRODUTO = Q52.IDPRODUTO)
+[166] (Q184.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[166] (Q184.IDLOCALESTOQUE = Q183.IDLOCALESTOQUE)
+[166] (Q184.IDPRODUTO = Q52.IDPRODUTO)
+[166] (Q184.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[166] (Q184.IDLOCALESTOQUE = Q183.IDLOCALESTOQUE)
+[166] (Q184.DTMOVIMENTO <= '2026-09-30')
+[166] (COALESCE( Q183.IDEMPRESAPROPRIETARIA, Q184.IDEMPRESA) = Q52.$C3)
+[167] $INTERNAL_PRED$
+[168] $INTERNAL_PRED$
+[170] $INTERNAL_PRED$
+[176] (Q454.$C3 = 2)
+[177] (1 = 0)
+[179] (0 < Q211.QTDATUALESTOQUE)
+[179] (Q211.$C7 = 1)
+[183] (Q209.IDLOCALESTOQUE = Q208.IDLOCALESTOQUE)
+[183] (COALESCE( Q208.IDEMPRESAPROPRIETARIA, Q209.IDEMPRESA) = Q52.$C3)
+[185] (Q454.$C3 = 2)
+[186] (Q208.FLAGESTOQUETERCEIROS = 'F')
+[187] (0 < ((Q209.VALSALDOINICIAL + Q209.VALENTRAESTOQUE) + Q209.VALAJUSTEBALANCO))
+[187] (0 < ((Q209.QTDSALDOINICIAL + Q209.QTDENTRAESTOQUE) + Q209.QTDAJUSTEBALANCO))
+[188] (Q209.IDPRODUTO = Q52.IDPRODUTO)
+[188] (Q209.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[188] (Q209.IDLOCALESTOQUE = Q208.IDLOCALESTOQUE)
+[188] (Q209.IDPRODUTO = Q52.IDPRODUTO)
+[188] (Q209.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[188] (Q209.IDLOCALESTOQUE = Q208.IDLOCALESTOQUE)
+[188] (Q209.DTMOVIMENTO <= '2026-09-30')
+[188] (COALESCE( Q208.IDEMPRESAPROPRIETARIA, Q209.IDEMPRESA) = Q52.$C3)
+[189] $INTERNAL_PRED$
+[190] $INTERNAL_PRED$
+[192] $INTERNAL_PRED$
+[198] (Q454.$C3 = 1)
+[199] (1 = 0)
+[201] (Q236.$C6 = 1)
+[205] (Q234.IDLOCALESTOQUE = Q233.IDLOCALESTOQUE)
+[205] (COALESCE( Q233.IDEMPRESAPROPRIETARIA, Q234.IDEMPRESA) = Q52.$C3)
+[207] (Q454.$C3 = 1)
+[208] (Q233.FLAGESTOQUETERCEIROS = 'F')
+[209] (0 < ((Q234.VALSALDOINICIAL + Q234.VALENTRAESTOQUE) + Q234.VALAJUSTEBALANCO))
+[209] (0 < ((Q234.QTDSALDOINICIAL + Q234.QTDENTRAESTOQUE) + Q234.QTDAJUSTEBALANCO))
+[210] (Q234.IDPRODUTO = Q52.IDPRODUTO)
+[210] (Q234.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[210] (Q234.IDLOCALESTOQUE = Q233.IDLOCALESTOQUE)
+[210] (Q234.IDPRODUTO = Q52.IDPRODUTO)
+[210] (Q234.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[210] (Q234.IDLOCALESTOQUE = Q233.IDLOCALESTOQUE)
+[210] (Q234.DTMOVIMENTO <= '2026-09-30')
+[210] (COALESCE( Q233.IDEMPRESAPROPRIETARIA, Q234.IDEMPRESA) = Q52.$C3)
+[211] $INTERNAL_PRED$
+[212] $INTERNAL_PRED$
+[214] $INTERNAL_PRED$
+[215] $INTERNAL_PRED$
+[217] $INTERNAL_PRED$
+[222] (Q454.$C4 = 'T')
+[223] (1 = 0)
+[224] $INTERNAL_PRED$
+[229] $INTERNAL_PRED$
+[232] (Q454.$C2 <= 0)
+[233] (1 = 0)
+[234] $INTERNAL_PRED$
+[236] $INTERNAL_PRED$
+[242] (Q454.$C3 = 4)
+[243] (1 = 0)
+[245] (0 < Q295.$C0)
+[245] (Q295.$C7 = 1)
+[252] (Q291.IDLOCALESTOQUE = Q290.IDLOCALESTOQUE)
+[252] (COALESCE( Q290.IDEMPRESAPROPRIETARIA, Q291.IDEMPRESA) = Q52.$C3)
+[254] (Q454.$C3 = 4)
+[255] (Q290.FLAGESTOQUETERCEIROS = 'F')
+[257] (Q291.IDPRODUTO = Q52.IDPRODUTO)
+[257] (Q291.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[257] (Q291.IDLOCALESTOQUE = Q290.IDLOCALESTOQUE)
+[257] (Q291.IDPRODUTO = Q52.IDPRODUTO)
+[257] (Q291.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[257] (Q291.IDLOCALESTOQUE = Q290.IDLOCALESTOQUE)
+[257] (Q291.DTMOVIMENTO <= '2026-09-30')
+[257] (COALESCE( Q290.IDEMPRESAPROPRIETARIA, Q291.IDEMPRESA) = Q52.$C3)
+[258] $INTERNAL_PRED$
+[259] $INTERNAL_PRED$
+[261] $INTERNAL_PRED$
+[267] (Q454.$C3 = 3)
+[268] (1 = 0)
+[270] (0 < Q322.$C0)
+[270] (Q322.$C7 = 1)
+[277] (Q318.IDLOCALESTOQUE = Q317.IDLOCALESTOQUE)
+[277] (COALESCE( Q317.IDEMPRESAPROPRIETARIA, Q318.IDEMPRESA) = Q52.$C3)
+[279] (Q454.$C3 = 3)
+[280] (Q317.FLAGESTOQUETERCEIROS = 'F')
+[282] (Q318.IDPRODUTO = Q52.IDPRODUTO)
+[282] (Q318.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[282] (Q318.IDLOCALESTOQUE = Q317.IDLOCALESTOQUE)
+[282] (Q318.IDPRODUTO = Q52.IDPRODUTO)
+[282] (Q318.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[282] (Q318.IDLOCALESTOQUE = Q317.IDLOCALESTOQUE)
+[282] (Q318.DTMOVIMENTO <= '2026-09-30')
+[282] (COALESCE( Q317.IDEMPRESAPROPRIETARIA, Q318.IDEMPRESA) = Q52.$C3)
+[283] $INTERNAL_PRED$
+[284] $INTERNAL_PRED$
+[286] $INTERNAL_PRED$
+[292] (Q454.$C3 = 2)
+[293] (1 = 0)
+[295] (0 < Q349.$C0)
+[295] (Q349.$C7 = 1)
+[298] (0 < ((Q347.$C9 + Q347.$C10) + Q347.$C11))
+[298] (0 < ((Q347.$C6 + Q347.$C7) + Q347.$C8))
+[303] (Q345.IDLOCALESTOQUE = Q344.IDLOCALESTOQUE)
+[303] (COALESCE( Q344.IDEMPRESAPROPRIETARIA, Q345.IDEMPRESA) = Q52.$C3)
+[305] (Q454.$C3 = 2)
+[306] (Q344.FLAGESTOQUETERCEIROS = 'F')
+[308] (Q345.IDPRODUTO = Q52.IDPRODUTO)
+[308] (Q345.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[308] (Q345.IDLOCALESTOQUE = Q344.IDLOCALESTOQUE)
+[308] (Q345.IDPRODUTO = Q52.IDPRODUTO)
+[308] (Q345.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[308] (Q345.IDLOCALESTOQUE = Q344.IDLOCALESTOQUE)
+[308] (Q345.DTMOVIMENTO <= '2026-09-30')
+[308] (COALESCE( Q344.IDEMPRESAPROPRIETARIA, Q345.IDEMPRESA) = Q52.$C3)
+[309] $INTERNAL_PRED$
+[310] $INTERNAL_PRED$
+[312] $INTERNAL_PRED$
+[318] (Q454.$C3 = 1)
+[319] (1 = 0)
+[321] (Q376.$C6 = 1)
+[324] (0 < ((Q374.$C8 + Q374.$C9) + Q374.$C10))
+[324] (0 < ((Q374.$C5 + Q374.$C6) + Q374.$C7))
+[329] (Q372.IDLOCALESTOQUE = Q371.IDLOCALESTOQUE)
+[329] (COALESCE( Q371.IDEMPRESAPROPRIETARIA, Q372.IDEMPRESA) = Q52.$C3)
+[331] (Q454.$C3 = 1)
+[332] (Q371.FLAGESTOQUETERCEIROS = 'F')
+[334] (Q372.IDPRODUTO = Q52.IDPRODUTO)
+[334] (Q372.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[334] (Q372.IDLOCALESTOQUE = Q371.IDLOCALESTOQUE)
+[334] (Q372.IDPRODUTO = Q52.IDPRODUTO)
+[334] (Q372.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[334] (Q372.IDLOCALESTOQUE = Q371.IDLOCALESTOQUE)
+[334] (Q372.DTMOVIMENTO <= '2026-09-30')
+[334] (COALESCE( Q371.IDEMPRESAPROPRIETARIA, Q372.IDEMPRESA) = Q52.$C3)
+[335] $INTERNAL_PRED$
+[336] $INTERNAL_PRED$
+[338] $INTERNAL_PRED$
+[339] $INTERNAL_PRED$
+[345] (Q419.DTMOVIMENTO = Q418.$C0)
+[347] (Q416.IDEMPRESA = Q52.$C3)
+[347] (Q416.IDPRODUTO = Q52.IDPRODUTO)
+[347] (Q416.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[347] (Q416.IDEMPRESA = Q52.$C3)
+[347] (Q416.IDPRODUTO = Q52.IDPRODUTO)
+[347] (Q416.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[347] (Q416.DTMOVIMENTO <= '2026-09-30')
+[349] (Q419.IDEMPRESA = Q52.$C3)
+[349] (Q419.IDPRODUTO = Q52.IDPRODUTO)
+[349] (Q419.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[349] (Q419.DTMOVIMENTO = Q418.$C0)
+[349] (Q419.IDEMPRESA = Q52.$C3)
+[349] (Q419.IDPRODUTO = Q52.IDPRODUTO)
+[349] (Q419.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[349] (Q419.DTMOVIMENTO = Q418.$C0)
+[350] $INTERNAL_PRED$
+[351] $INTERNAL_PRED$
+[353] (Q440.IDEMPRESA = Q52.$C3)
+[353] (Q440.IDEMPRESA = Q52.$C3)
+[356] (Q447.FLAGINATIVO = 'F')
+[356] ( DATE(COALESCE( Q447.V_DATETIME, '2500-01-01-00.00.00.000000')) <= '2026-09-30')
+[357] (Q447.IDATRIBUTO = 382)
+[357] (Q447.IDEMPRESA = Q446.$C0)
+[357] (Q447.IDATRIBUTO = 382)
+[357] (Q447.IDEMPRESA = Q446.$C0)
+[359] (Q457.IDPRODUTO = Q52.IDPRODUTO)
+[359] (Q457.IDPRODUTO = Q52.IDPRODUTO)
+[361] (Q41.IDPRODUTO = Q52.IDPRODUTO)
+[361] (Q41.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[361] (Q41.IDPRODUTO = Q52.IDPRODUTO)
+[361] (Q41.IDSUBPRODUTO = Q52.IDSUBPRODUTO)
+[370] (Q12.IDPLANILHA = Q6.IDPLANILHA)
+[370] (Q6.IDSUBPRODUTO = Q12.IDSUBPRODUTO)
+[370] (Q6.IDPRODUTO = Q12.IDPRODUTO)
+[371] (Q6.IDEMPRESA = 1)
+[371] (Q6.IDEMPRESA = 1)
+[372] (COALESCE( Q11.DADOS, 'F') = 'T')
+[374] (Q8.IDPLANILHA = Q9.IDPLANILHA)
+[377] (Q8.IDEMPRESA = 1)
+[378] (Q9.DTMOVIMENTO <= '2026-09-30')
+[379] (Q9.IDEMPRESA = 1)
+[379] (Q8.IDPLANILHA = Q9.IDPLANILHA)
+[379] (Q9.IDEMPRESA = 1)
+[379] (Q8.IDPLANILHA = Q9.IDPLANILHA)
+[381] (Q7.ENTIDADE = 'SPE')
+[381] (Q7.CHAVE1 = 6)
+[381] (Q7.CHAVE2 = 1)
+[381] (Q7.ENTIDADE = 'SPE')
+[381] (Q7.CHAVE1 = 6)
+[381] (Q7.CHAVE2 = 1)
+[383] (1 = Q2.IDEMPRESA)
+[384] (Q15.IDPLANILHA = Q2.IDPLANILHADEVOLUCAO)
+[384] (Q15.IDPRODUTO = Q2.IDPRODUTO)
+[384] (Q15.IDSUBPRODUTO = Q2.IDSUBPRODUTO)
+[384] (Q15.IDPLANILHA = Q2.IDPLANILHADEVOLUCAO)
+[384] (Q15.IDPRODUTO = Q2.IDPRODUTO)
+[384] (Q15.IDSUBPRODUTO = Q2.IDSUBPRODUTO)
+[393] (COALESCE( Q22.DADOS, 'F') = 'T')
+[395] (Q20.IDPLANILHA = Q19.IDPLANILHA)
+[398] (Q19.IDEMPRESA = Q18.IDEMPRESA)
+[398] (Q19.IDPLANILHA = Q18.IDPLANILHA)
+[398] (Q19.IDPRODUTO = Q18.IDPRODUTO)
+[398] (Q19.IDSUBPRODUTO = Q18.IDSUBPRODUTO)
+[399] (1 = Q18.IDEMPRESA)
+[400] (Q19.IDEMPRESA = 1)
+[401] (Q20.DTMOVIMENTO <= '2026-09-30')
+[402] (Q20.IDEMPRESA = 1)
+[402] (Q20.IDPLANILHA = Q19.IDPLANILHA)
+[402] (Q20.IDEMPRESA = 1)
+[402] (Q20.IDPLANILHA = Q19.IDPLANILHA)
+[404] (Q17.ENTIDADE = 'SPE')
+[404] (Q17.CHAVE1 = 6)
+[404] (Q17.CHAVE2 = 1)
+[404] (Q17.ENTIDADE = 'SPE')
+[404] (Q17.CHAVE1 = 6)
+[404] (Q17.CHAVE2 = 1)
+[406] (Q29.IDPLANILHA = Q30.IDPLANILHADEVOLUCAO)
+[409] (1 = Q30.IDEMPRESA)
+[410] (Q24.IDSUBPRODUTO = Q30.IDSUBPRODUTO)
+[410] (Q24.IDPRODUTO = Q30.IDPRODUTO)
+[410] (Q24.IDSUBPRODUTO = Q30.IDSUBPRODUTO)
+[410] (Q24.IDPRODUTO = Q30.IDPRODUTO)
+[411] (Q29.SERIENOTA = Q24.SERIENOTAREMESSA)
+[411] (Q29.NUMNOTA = Q24.NUMNOTAREMESSA)
+[412] (Q29.IDPLANILHA = Q30.IDPLANILHADEVOLUCAO)
+[412] (Q29.IDEMPRESA = 1)
+[412] (Q29.IDPLANILHA = Q30.IDPLANILHADEVOLUCAO)
+[412] (Q29.IDEMPRESA = 1)
+[414] (1 = Q25.IDEMPRESA)
+[415] (Q24.IDPLANILHA = Q25.IDPLANILHADEVOLUCAO)
+[415] (Q24.IDPRODUTO = Q25.IDPRODUTO)
+[415] (Q24.IDSUBPRODUTO = Q25.IDSUBPRODUTO)
+[415] (Q24.IDPLANILHA = Q25.IDPLANILHADEVOLUCAO)
+[415] (Q24.IDPRODUTO = Q25.IDPRODUTO)
+[415] (Q24.IDSUBPRODUTO = Q25.IDSUBPRODUTO)
+[416] (Q462.CNPJ = Q463.CNPJCPF)
+[416] (Q462.IDCEP = Q463.IDCEP)
+[416] (Q462.IDCIDADE = Q463.IDCIDADE)
+[416] (Q464.INSCRESTADUAL = Q463.INSCRESTADUAL)
+[418] Q459.$C4 IN (1, 2)
+[421] (Q462.IDEMPRESA = Q464.IDEMPRESA)
+[421] (Q462.UF = Q464.UF)
+[423] (((Q462.IDEMPRESA = Q459.IDEMPRESA) AND (Q459.$C4 = 1)) OR ((Q462.IDEMPRESA = Q459.$C3) AND (Q459.$C4 = 2)))
+[425] (Q462.IDEMPRESA = Q464.IDEMPRESA)
+[425] (Q462.UF = Q464.UF)
+[425] (Q462.IDEMPRESA = Q464.IDEMPRESA)
+[425] (Q462.UF = Q464.UF)
+[425] (((Q464.IDEMPRESA = Q459.IDEMPRESA) AND (Q459.$C4 = 1)) OR ((Q464.IDEMPRESA = Q459.$C3) AND (Q459.$C4 = 2)))
+[426] (Q462.CNPJ = Q463.CNPJCPF)
+[426] (Q462.IDCEP = Q463.IDCEP)
+[426] (Q462.IDCIDADE = Q463.IDCIDADE)
+[426] (Q464.INSCRESTADUAL = Q463.INSCRESTADUAL)
+[426] (Q463.TIPOCADASTRO = 'A')
+[429] (Q462.CNPJ = Q463.CNPJCPF)
+[429] (Q462.CNPJ = Q463.CNPJCPF)
+[430] (Q1.IDEMPRESA = Q470.IDEMPRESA)
+[430] (Q1.IDEMPRESA = Q470.IDEMPRESA)
+[432] (Q472.ENTIDADE = 'SPE')
+[432] (Q472.CHAVE1 = 6)
+[432] (Q471.IDEMPRESA = Q472.CHAVE2)
+[432] (Q472.ENTIDADE = 'SPE')
+[432] (Q472.CHAVE1 = 6)
+[432] (Q471.IDEMPRESA = Q472.CHAVE2)
+[434] (Q474.IDATRIBUTO = 91)
+[434] (Q473.IDEMPRESA = Q474.IDEMPRESA)
+[434] (Q474.IDATRIBUTO = 91)
+[434] (Q473.IDEMPRESA = Q474.IDEMPRESA)
+[436] (Q476.IDATRIBUTO = 134)
+[436] (Q475.IDEMPRESA = Q476.IDEMPRESA)
+[436] (Q476.IDATRIBUTO = 134)
+[436] (Q475.IDEMPRESA = Q476.IDEMPRESA)
+
+ARGUMENTOS
+[1] BLDLEVEL = DB2 v11.5.9.0 : s2310270807
+[1] TENANTID = 0
+[1] TENANTNM = SYSTEM
+[1] STMTHEAP = 65536
+[1] HEAPUSE  = 4000 Pages
+[1] CPUCACHE = 4194304
+[1] PLANID   = ce62d624ba6f8da7
+[1] STMTID   = 0de572c2fde80e19
+[1] SEMEVID  = f601bad74cc2c498
+[1] PREPTIME =        626 milliseconds
+[2] EARLYOUT = NONE
+[2] ISCANMAX = IGNORE
+[2] FETCHMAX = IGNORE
+[2] OUTERJN  = LEFT
+[3] JN INPUT = OUTER
+[3] EARLYOUT = NONE
+[3] ISCANMAX = IGNORE
+[3] FETCHMAX = IGNORE
+[3] OUTERJN  = LEFT
+[4] JN INPUT = OUTER
+[4] EARLYOUT = NONE
+[4] ISCANMAX = IGNORE
+[4] FETCHMAX = IGNORE
+[4] OUTERJN  = LEFT
+[5] JN INPUT = OUTER
+[5] EARLYOUT = NONE
+[5] ISCANMAX = IGNORE
+[5] FETCHMAX = IGNORE
+[5] OUTERJN  = LEFT
+[6] JN INPUT = OUTER
+[7] ONEFETCH = FALSE
+[7] GROUPBYC = TRUE
+[7] GROUPBYN = 6
+[7] AGGMODE  = FINAL
+[7] GROUPBYR = 1: Q468.IDEMPRESA
+[7] GROUPBYR = 2: Q468.IDSUBPRODUTO
+[7] GROUPBYR = 3: Q468.CUSTO
+[7] GROUPBYR = 4: Q468.TIPOPROPRIEDADE
+[7] GROUPBYR = 5: Q468.IDCLIFOR
+[7] GROUPBYR = 6: Q468.$C9
+[8] PREFETCH = NONE                
+[8] SCANDIR  = FORWARD
+[8] MAXPAGES = ALL
+[8] VISIBLE  = FALSE
+[8] WRAPPING = FALSE
+[8] SPEED    = SLOW
+[8] THROTTLE = FALSE
+[9] UNIQUE   = FALSE
+[9] DUPLWARN = FALSE
+[9] NUMROWS  = 1
+[9] KEYS     = 1
+[9] ROWWIDTH = 250.000000
+[9] AGGMODE  = PARTIAL
+[9] TEMPSIZE = 32768
+[9] SORTKEY  = 1: Q468.IDEMPRESA(A)
+[9] SORTKEY  = 2: Q468.IDSUBPRODUTO(A)
+[9] SORTKEY  = 3: Q468.CUSTO(A)
+[9] SORTKEY  = 4: Q468.TIPOPROPRIEDADE(A)
+[9] SORTKEY  = 5: Q468.IDCLIFOR(A)
+[9] SORTKEY  = 6: Q468.$C9(A)
+[10] EARLYOUT = NONE
+[10] ISCANMAX = IGNORE
+[10] FETCHMAX = IGNORE
+[10] OUTERJN  = LEFT
+[11] JN INPUT = OUTER
+[11] EARLYOUT = NONE
+[11] OUTERJN  = LEFT
+[11] BITFLTR  = FALSE
+[11] TEMPSIZE = 32768
+[11] HASHCODE = 24 BIT
+[11] HASHTBSZ = 12
+[11] TUPBLKSZ = 4000
+[12] JN INPUT = OUTER
+[12] EARLYOUT = LEFT
+[12] ISCANMAX = 305
+[12] FETCHMAX = 1701
+[13] JN INPUT = OUTER
+[13] EARLYOUT = LEFT
+[13] ISCANMAX = 248
+[13] FETCHMAX = 1701
+[14] JN INPUT = OUTER
+[14] PREFETCH = NONE                
+[14] SCANDIR  = FORWARD
+[14] MAXPAGES = ALL
+[14] VISIBLE  = FALSE
+[14] WRAPPING = FALSE
+[14] SPEED    = SLOW
+[14] THROTTLE = FALSE
+[15] UNIQUE   = FALSE
+[15] DUPLWARN = FALSE
+[15] NUMROWS  = 1702
+[15] KEYS     = 1702
+[15] ROWWIDTH = 36.000000
+[15] TEMPSIZE = 32768
+[15] SORTKEY  = 1: Q52.IDPRODUTO(A)
+[16] EARLYOUT = NONE
+[16] ISCANMAX = IGNORE
+[16] FETCHMAX = IGNORE
+[17] JN INPUT = OUTER
+[18] ONEFETCH = FALSE
+[18] GROUPBYC = TRUE
+[18] GROUPBYN = 3
+[18] AGGMODE  = FINAL
+[18] GROUPBYR = 1: Q50.IDEMPRESA
+[18] GROUPBYR = 2: Q50.IDSUBPRODUTO
+[18] GROUPBYR = 3: Q50.IDEMPRESAPROPRIETARIA
+[19] PREFETCH = NONE                
+[19] SCANDIR  = FORWARD
+[19] MAXPAGES = ALL
+[19] VISIBLE  = FALSE
+[19] WRAPPING = FALSE
+[19] SPEED    = SLOW
+[19] THROTTLE = FALSE
+[20] UNIQUE   = FALSE
+[20] DUPLWARN = FALSE
+[20] NUMROWS  = 51051
+[20] KEYS     = 51051
+[20] ROWWIDTH = 37.000000
+[20] AGGMODE  = INTERMEDIATE
+[20] TEMPSIZE = 32768
+[20] SORTKEY  = 1: Q50.IDEMPRESA(A)
+[20] SORTKEY  = 2: Q50.IDSUBPRODUTO(A)
+[20] SORTKEY  = 3: Q50.IDEMPRESAPROPRIETARIA(A)
+[21] ONEFETCH = FALSE
+[21] GROUPBYC = TRUE
+[21] GROUPBYN = 3
+[21] AGGMODE  = HASHED PARTIAL
+[21] GROUPBYR = 1: Q50.IDEMPRESA
+[21] GROUPBYR = 2: Q50.IDSUBPRODUTO
+[21] GROUPBYR = 3: Q50.IDEMPRESAPROPRIETARIA
+[23] PREFETCH = SEQUENTIAL          
+[23] SCANDIR  = FORWARD
+[23] MAXPAGES = ALL
+[23] VISIBLE  = FALSE
+[23] WRAPPING = FALSE
+[23] SPEED    = SLOW
+[23] THROTTLE = FALSE
+[24] UNIQUE   = FALSE
+[24] DUPLWARN = FALSE
+[24] NUMROWS  = 4621325
+[24] KEYS     = 4621325
+[24] ROWWIDTH = 36.000000
+[24] TEMPSIZE = 32768
+[24] SORTKEY  = 1: Q47.IDEMPRESA(A)
+[24] SORTKEY  = 2: Q47.IDSUBPRODUTO(A)
+[24] SORTKEY  = 3: Q47.IDLOCALESTOQUE(A)
+[24] SORTKEY  = 4: Q47.DTMOVIMENTO(D)
+[24] SPILLED  = 4809
+[24] TMPCMPRS = YES
+[26] EARLYOUT = NONE
+[26] OUTERJN  = LEFT
+[26] BITFLTR  = FALSE
+[26] TEMPSIZE = 32768
+[26] HASHCODE = 24 BIT
+[26] HASHTBSZ = 2
+[26] TUPBLKSZ = 4000
+[27] JN INPUT = OUTER
+[27] EARLYOUT = LEFT
+[27] BITFLTR  = FALSE
+[27] TEMPSIZE = 32768
+[27] HASHCODE = 24 BIT
+[27] HASHTBSZ = 55992
+[27] TUPBLKSZ = 16000
+[28] JN INPUT = OUTER
+[28] EARLYOUT = LEFT
+[28] BITFLTR  = FALSE
+[28] TEMPSIZE = 32768
+[28] HASHCODE = 24 BIT
+[28] HASHTBSZ = 21
+[28] TUPBLKSZ = 4000
+[29] JN INPUT = OUTER
+[29] TABLOCK  = INTENT SHARE
+[29] ROWLOCK  = SHARE (CS/RS)
+[29] TBISOLVL = CURSOR STABILITY
+[29] PREFETCH = SEQUENTIAL          
+[29] SCANDIR  = FORWARD
+[29] MAXPAGES = ALL
+[29] VISIBLE  = TRUE
+[29] WRAPPING = TRUE
+[29] SPEED    = FAST
+[29] THROTTLE = TRUE
+[29] SKIP_INS = TRUE
+[29] CUR_COMM = TRUE
+[29] LCKAVOID = TRUE
+[30] JN INPUT = INNER
+[30] TABLOCK  = INTENT SHARE
+[30] ROWLOCK  = SHARE (CS/RS)
+[30] TBISOLVL = CURSOR STABILITY
+[30] PREFETCH = NONE                
+[30] SCANDIR  = FORWARD
+[30] MAXPAGES = ALL
+[30] VISIBLE  = TRUE
+[30] WRAPPING = TRUE
+[30] SPEED    = FAST
+[30] THROTTLE = TRUE
+[30] SKIP_INS = TRUE
+[30] CUR_COMM = TRUE
+[30] LCKAVOID = TRUE
+[31] JN INPUT = INNER
+[31] TABLOCK  = INTENT SHARE
+[31] ROWLOCK  = SHARE (CS/RS)
+[31] TBISOLVL = CURSOR STABILITY
+[31] PREFETCH = SEQUENTIAL          
+[31] SCANDIR  = FORWARD
+[31] MAXPAGES = ALL
+[31] VISIBLE  = TRUE
+[31] WRAPPING = TRUE
+[31] SPEED    = FAST
+[31] THROTTLE = TRUE
+[31] SKIP_INS = TRUE
+[31] CUR_COMM = TRUE
+[31] LCKAVOID = TRUE
+[32] JN INPUT = INNER
+[32] PREFETCH = SEQUENTIAL,READAHEAD
+[32] MAXPAGES = 1
+[32] TABLOCK  = INTENT SHARE
+[32] ROWLOCK  = SHARE (CS/RS)
+[32] TBISOLVL = CURSOR STABILITY
+[32] VISIBLE  = FALSE
+[32] WRAPPING = FALSE
+[32] SPEED    = SLOW
+[32] THROTTLE = FALSE
+[32] SKIP_INS = TRUE
+[32] CUR_COMM = TRUE
+[32] LCKAVOID = TRUE
+[33] PREFETCH = SEQUENTIAL,READAHEAD
+[33] TABLOCK  = INTENT SHARE
+[33] ROWLOCK  = SHARE (CS/RS)
+[33] TBISOLVL = CURSOR STABILITY
+[33] MAXPAGES = 1
+[33] SCANDIR  = FORWARD
+[33] SKIP_INS = TRUE
+[33] CUR_COMM = TRUE
+[33] LCKAVOID = TRUE
+[34] JN INPUT = INNER
+[34] MAX CARD = 1
+[35] TABLOCK  = INTENT SHARE
+[35] ROWLOCK  = SHARE (CS/RS)
+[35] TBISOLVL = CURSOR STABILITY
+[35] PREFETCH = NONE                
+[35] SCANDIR  = FORWARD
+[35] MAXPAGES = ALL
+[35] VISIBLE  = TRUE
+[35] WRAPPING = TRUE
+[35] SPEED    = FAST
+[35] THROTTLE = TRUE
+[35] MAX CARD = 1
+[36] CACHEINT = TRUE
+[36] TABLOCK  = INTENT SHARE
+[36] ROWLOCK  = SHARE (CS/RS)
+[36] TBISOLVL = CURSOR STABILITY
+[36] PREFETCH = NONE                
+[36] SCANDIR  = FORWARD
+[36] MAXPAGES = ALL
+[36] VISIBLE  = FALSE
+[36] WRAPPING = FALSE
+[36] SPEED    = SLOW
+[36] THROTTLE = FALSE
+[36] MAX CARD = 1
+[37] CACHEINT = TRUE
+[37] EARLYOUT = NONE
+[37] ISCANMAX = IGNORE
+[37] FETCHMAX = IGNORE
+[38] JN INPUT = OUTER
+[38] EARLYOUT = NONE
+[38] ISCANMAX = IGNORE
+[38] FETCHMAX = IGNORE
+[39] JN INPUT = OUTER
+[39] TABLOCK  = INTENT SHARE
+[39] ROWLOCK  = SHARE (CS/RS)
+[39] TBISOLVL = CURSOR STABILITY
+[39] PREFETCH = NONE                
+[39] SCANDIR  = FORWARD
+[39] MAXPAGES = ALL
+[39] VISIBLE  = FALSE
+[39] WRAPPING = FALSE
+[39] SPEED    = SLOW
+[39] THROTTLE = FALSE
+[39] MAX CARD = 1
+[40] JN INPUT = INNER
+[40] EARLYOUT = NONE
+[40] ISCANMAX = IGNORE
+[40] FETCHMAX = IGNORE
+[42] JN INPUT = OUTER
+[42] TABLOCK  = INTENT SHARE
+[42] ROWLOCK  = SHARE (CS/RS)
+[42] TBISOLVL = CURSOR STABILITY
+[42] PREFETCH = NONE                
+[42] SCANDIR  = FORWARD
+[42] MAXPAGES = ALL
+[42] VISIBLE  = FALSE
+[42] WRAPPING = FALSE
+[42] SPEED    = SLOW
+[42] THROTTLE = FALSE
+[42] MAX CARD = 1
+[43] JN INPUT = INNER
+[43] MAX CARD = 1
+[44] EARLYOUT = NONE
+[44] ISCANMAX = IGNORE
+[44] FETCHMAX = IGNORE
+[45] JN INPUT = OUTER
+[45] EARLYOUT = NONE
+[45] ISCANMAX = IGNORE
+[45] FETCHMAX = IGNORE
+[47] JN INPUT = OUTER
+[47] TABLOCK  = INTENT SHARE
+[47] ROWLOCK  = SHARE (CS/RS)
+[47] TBISOLVL = CURSOR STABILITY
+[47] PREFETCH = NONE                
+[47] SCANDIR  = FORWARD
+[47] MAXPAGES = ALL
+[47] VISIBLE  = FALSE
+[47] WRAPPING = FALSE
+[47] SPEED    = SLOW
+[47] THROTTLE = FALSE
+[47] MAX CARD = 1
+[48] JN INPUT = INNER
+[48] EARLYOUT = NONE
+[48] ISCANMAX = IGNORE
+[48] FETCHMAX = IGNORE
+[49] JN INPUT = OUTER
+[49] EARLYOUT = NONE
+[49] ISCANMAX = IGNORE
+[49] FETCHMAX = IGNORE
+[49] MAX CARD = 1
+[50] JN INPUT = OUTER
+[50] MAX CARD = 1
+[51] ONEFETCH = FALSE
+[51] GROUPBYC = FALSE
+[51] GROUPBYN = 0
+[51] AGGMODE  = COMPLETE
+[51] MAX CARD = 1
+[52] PREFETCH = NONE                
+[52] MAXPAGES = 1
+[52] TABLOCK  = INTENT SHARE
+[52] ROWLOCK  = SHARE (CS/RS)
+[52] TBISOLVL = CURSOR STABILITY
+[52] VISIBLE  = FALSE
+[52] WRAPPING = FALSE
+[52] SPEED    = SLOW
+[52] THROTTLE = FALSE
+[52] SKIP_INS = TRUE
+[52] CUR_COMM = TRUE
+[52] LCKAVOID = TRUE
+[52] MAX CARD = 1
+[53] PREFETCH = SEQUENTIAL,READAHEAD
+[53] TABLOCK  = INTENT SHARE
+[53] ROWLOCK  = SHARE (CS/RS)
+[53] TBISOLVL = CURSOR STABILITY
+[53] MAXPAGES = 1
+[53] SCANDIR  = FORWARD
+[53] SKIP_INS = TRUE
+[53] CUR_COMM = TRUE
+[53] LCKAVOID = TRUE
+[53] MAX CARD = 1
+[54] JN INPUT = INNER
+[54] PREFETCH = NONE                
+[54] SCANDIR  = FORWARD
+[54] MAXPAGES = 1
+[54] VISIBLE  = FALSE
+[54] WRAPPING = FALSE
+[54] SPEED    = SLOW
+[54] THROTTLE = FALSE
+[54] MAX CARD = 1
+[55] SLOWMAT  = FALSE
+[55] CSETEMP  = FALSE
+[55] TEMPSIZE = 32768
+[55] MAX CARD = 1
+[57] TABLOCK  = INTENT SHARE
+[57] ROWLOCK  = SHARE (CS/RS)
+[57] TBISOLVL = CURSOR STABILITY
+[57] PREFETCH = NONE                
+[57] SCANDIR  = FORWARD
+[57] MAXPAGES = ALL
+[57] VISIBLE  = TRUE
+[57] WRAPPING = TRUE
+[57] SPEED    = FAST
+[57] THROTTLE = TRUE
+[57] MAX CARD = 1
+[58] JN INPUT = INNER
+[58] MAX CARD = 1
+[60] PREFETCH = SEQUENTIAL,READAHEAD
+[60] MAXPAGES = ALL
+[60] TABLOCK  = INTENT SHARE
+[60] ROWLOCK  = SHARE (CS/RS)
+[60] TBISOLVL = CURSOR STABILITY
+[60] VISIBLE  = FALSE
+[60] WRAPPING = FALSE
+[60] SPEED    = SLOW
+[60] THROTTLE = FALSE
+[60] SKIP_INS = TRUE
+[60] CUR_COMM = TRUE
+[60] LCKAVOID = TRUE
+[61] PREFETCH = SEQUENTIAL,READAHEAD
+[61] TABLOCK  = INTENT SHARE
+[61] ROWLOCK  = SHARE (CS/RS)
+[61] TBISOLVL = CURSOR STABILITY
+[61] MAXPAGES = 1
+[61] SCANDIR  = FORWARD
+[61] SKIP_INS = TRUE
+[61] CUR_COMM = TRUE
+[61] LCKAVOID = TRUE
+[62] JN INPUT = INNER
+[63] MAX CARD = 1
+[64] TABLOCK  = INTENT SHARE
+[64] ROWLOCK  = SHARE (CS/RS)
+[64] TBISOLVL = CURSOR STABILITY
+[64] PREFETCH = NONE                
+[64] SCANDIR  = FORWARD
+[64] MAXPAGES = ALL
+[64] VISIBLE  = FALSE
+[64] WRAPPING = FALSE
+[64] SPEED    = SLOW
+[64] THROTTLE = FALSE
+[64] MAX CARD = 1
+[65] JN INPUT = INNER
+[66] MAX CARD = 1
+[67] TABLOCK  = INTENT SHARE
+[67] ROWLOCK  = SHARE (CS/RS)
+[67] TBISOLVL = CURSOR STABILITY
+[67] PREFETCH = NONE                
+[67] SCANDIR  = FORWARD
+[67] MAXPAGES = ALL
+[67] VISIBLE  = FALSE
+[67] WRAPPING = FALSE
+[67] SPEED    = SLOW
+[67] THROTTLE = FALSE
+[67] MAX CARD = 1
+[68] CACHEINT = TRUE
+[68] EARLYOUT = NONE
+[68] ISCANMAX = IGNORE
+[68] FETCHMAX = IGNORE
+[69] JN INPUT = OUTER
+[69] TABLOCK  = INTENT SHARE
+[69] ROWLOCK  = SHARE (CS/RS)
+[69] TBISOLVL = CURSOR STABILITY
+[69] PREFETCH = NONE                
+[69] SCANDIR  = FORWARD
+[69] MAXPAGES = ALL
+[69] VISIBLE  = FALSE
+[69] WRAPPING = FALSE
+[69] SPEED    = SLOW
+[69] THROTTLE = FALSE
+[69] MAX CARD = 1
+[70] JN INPUT = INNER
+[70] EARLYOUT = NONE
+[70] ISCANMAX = IGNORE
+[70] FETCHMAX = IGNORE
+[71] JN INPUT = OUTER
+[71] EARLYOUT = NONE
+[71] ISCANMAX = IGNORE
+[71] FETCHMAX = IGNORE
+[73] JN INPUT = OUTER
+[73] TABLOCK  = INTENT SHARE
+[73] ROWLOCK  = SHARE (CS/RS)
+[73] TBISOLVL = CURSOR STABILITY
+[73] PREFETCH = NONE                
+[73] SCANDIR  = FORWARD
+[73] MAXPAGES = ALL
+[73] VISIBLE  = FALSE
+[73] WRAPPING = FALSE
+[73] SPEED    = SLOW
+[73] THROTTLE = FALSE
+[73] MAX CARD = 1
+[74] JN INPUT = INNER
+[74] MAX CARD = 1
+[75] EARLYOUT = NONE
+[75] ISCANMAX = IGNORE
+[75] FETCHMAX = IGNORE
+[76] JN INPUT = OUTER
+[76] EARLYOUT = NONE
+[76] ISCANMAX = IGNORE
+[76] FETCHMAX = IGNORE
+[78] JN INPUT = OUTER
+[78] TABLOCK  = INTENT SHARE
+[78] ROWLOCK  = SHARE (CS/RS)
+[78] TBISOLVL = CURSOR STABILITY
+[78] PREFETCH = NONE                
+[78] SCANDIR  = FORWARD
+[78] MAXPAGES = ALL
+[78] VISIBLE  = FALSE
+[78] WRAPPING = FALSE
+[78] SPEED    = SLOW
+[78] THROTTLE = FALSE
+[78] MAX CARD = 1
+[79] JN INPUT = INNER
+[79] EARLYOUT = NONE
+[79] ISCANMAX = IGNORE
+[79] FETCHMAX = IGNORE
+[81] JN INPUT = OUTER
+[81] TABLOCK  = INTENT SHARE
+[81] ROWLOCK  = SHARE (CS/RS)
+[81] TBISOLVL = CURSOR STABILITY
+[81] PREFETCH = NONE                
+[81] SCANDIR  = FORWARD
+[81] MAXPAGES = ALL
+[81] VISIBLE  = FALSE
+[81] WRAPPING = FALSE
+[81] SPEED    = SLOW
+[81] THROTTLE = FALSE
+[81] MAX CARD = 1
+[82] JN INPUT = INNER
+[82] MAX CARD = 1
+[83] MAX CARD = 1
+[84] TABLOCK  = INTENT SHARE
+[84] ROWLOCK  = SHARE (CS/RS)
+[84] TBISOLVL = CURSOR STABILITY
+[84] PREFETCH = NONE                
+[84] SCANDIR  = FORWARD
+[84] MAXPAGES = ALL
+[84] VISIBLE  = FALSE
+[84] WRAPPING = FALSE
+[84] SPEED    = SLOW
+[84] THROTTLE = FALSE
+[84] MAX CARD = 1
+[85] CACHEINT = TRUE
+[85] EARLYOUT = NONE
+[85] ISCANMAX = IGNORE
+[85] FETCHMAX = IGNORE
+[86] JN INPUT = OUTER
+[86] EARLYOUT = NONE
+[86] ISCANMAX = IGNORE
+[86] FETCHMAX = IGNORE
+[88] JN INPUT = OUTER
+[88] TABLOCK  = INTENT SHARE
+[88] ROWLOCK  = SHARE (CS/RS)
+[88] TBISOLVL = CURSOR STABILITY
+[88] PREFETCH = NONE                
+[88] SCANDIR  = FORWARD
+[88] MAXPAGES = ALL
+[88] VISIBLE  = FALSE
+[88] WRAPPING = FALSE
+[88] SPEED    = SLOW
+[88] THROTTLE = FALSE
+[88] MAX CARD = 1
+[89] JN INPUT = INNER
+[89] EARLYOUT = NONE
+[89] ISCANMAX = IGNORE
+[89] FETCHMAX = IGNORE
+[91] JN INPUT = OUTER
+[91] TABLOCK  = INTENT SHARE
+[91] ROWLOCK  = SHARE (CS/RS)
+[91] TBISOLVL = CURSOR STABILITY
+[91] PREFETCH = NONE                
+[91] SCANDIR  = FORWARD
+[91] MAXPAGES = ALL
+[91] VISIBLE  = FALSE
+[91] WRAPPING = FALSE
+[91] SPEED    = SLOW
+[91] THROTTLE = FALSE
+[91] MAX CARD = 1
+[92] JN INPUT = INNER
+[92] MAX CARD = 1
+[94] ONEFETCH = FALSE
+[94] GROUPBYC = FALSE
+[94] GROUPBYN = 0
+[94] AGGMODE  = COMPLETE
+[94] MAX CARD = 1
+[96] PREFETCH = SEQUENTIAL,READAHEAD
+[96] MAXPAGES = ALL
+[96] TABLOCK  = INTENT SHARE
+[96] ROWLOCK  = SHARE (CS/RS)
+[96] TBISOLVL = CURSOR STABILITY
+[96] VISIBLE  = FALSE
+[96] WRAPPING = FALSE
+[96] SPEED    = SLOW
+[96] THROTTLE = FALSE
+[96] SKIP_INS = TRUE
+[96] CUR_COMM = TRUE
+[96] LCKAVOID = TRUE
+[97] PREFETCH = SEQUENTIAL,READAHEAD
+[97] TABLOCK  = INTENT SHARE
+[97] ROWLOCK  = SHARE (CS/RS)
+[97] TBISOLVL = CURSOR STABILITY
+[97] MAXPAGES = 1
+[97] SCANDIR  = REVERSE
+[97] SKIP_INS = TRUE
+[97] CUR_COMM = TRUE
+[97] LCKAVOID = TRUE
+[98] JN INPUT = INNER
+[99] MAX CARD = 1
+[100] TABLOCK  = INTENT SHARE
+[100] ROWLOCK  = SHARE (CS/RS)
+[100] TBISOLVL = CURSOR STABILITY
+[100] PREFETCH = NONE                
+[100] SCANDIR  = FORWARD
+[100] MAXPAGES = ALL
+[100] VISIBLE  = FALSE
+[100] WRAPPING = FALSE
+[100] SPEED    = SLOW
+[100] THROTTLE = FALSE
+[100] MAX CARD = 1
+[101] CACHEINT = TRUE
+[101] EARLYOUT = NONE
+[101] ISCANMAX = IGNORE
+[101] FETCHMAX = IGNORE
+[103] JN INPUT = OUTER
+[103] TABLOCK  = INTENT SHARE
+[103] ROWLOCK  = SHARE (CS/RS)
+[103] TBISOLVL = CURSOR STABILITY
+[103] PREFETCH = NONE                
+[103] SCANDIR  = FORWARD
+[103] MAXPAGES = ALL
+[103] VISIBLE  = FALSE
+[103] WRAPPING = FALSE
+[103] SPEED    = SLOW
+[103] THROTTLE = FALSE
+[103] MAX CARD = 1
+[104] JN INPUT = INNER
+[104] EARLYOUT = NONE
+[104] ISCANMAX = IGNORE
+[104] FETCHMAX = IGNORE
+[105] JN INPUT = OUTER
+[105] EARLYOUT = NONE
+[105] ISCANMAX = IGNORE
+[105] FETCHMAX = IGNORE
+[107] JN INPUT = OUTER
+[107] TABLOCK  = INTENT SHARE
+[107] ROWLOCK  = SHARE (CS/RS)
+[107] TBISOLVL = CURSOR STABILITY
+[107] PREFETCH = NONE                
+[107] SCANDIR  = FORWARD
+[107] MAXPAGES = ALL
+[107] VISIBLE  = FALSE
+[107] WRAPPING = FALSE
+[107] SPEED    = SLOW
+[107] THROTTLE = FALSE
+[107] MAX CARD = 1
+[108] JN INPUT = INNER
+[108] MAX CARD = 1
+[111] PREFETCH = SEQUENTIAL,READAHEAD
+[111] MAXPAGES = ALL
+[111] TABLOCK  = INTENT SHARE
+[111] ROWLOCK  = SHARE (CS/RS)
+[111] TBISOLVL = CURSOR STABILITY
+[111] VISIBLE  = FALSE
+[111] WRAPPING = FALSE
+[111] SPEED    = SLOW
+[111] THROTTLE = FALSE
+[111] SKIP_INS = TRUE
+[111] CUR_COMM = TRUE
+[111] LCKAVOID = TRUE
+[112] PREFETCH = SEQUENTIAL,READAHEAD
+[112] TABLOCK  = INTENT SHARE
+[112] ROWLOCK  = SHARE (CS/RS)
+[112] TBISOLVL = CURSOR STABILITY
+[112] MAXPAGES = 1
+[112] SCANDIR  = REVERSE
+[112] SKIP_INS = TRUE
+[112] CUR_COMM = TRUE
+[112] LCKAVOID = TRUE
+[113] JN INPUT = INNER
+[114] MAX CARD = 1
+[115] TABLOCK  = INTENT SHARE
+[115] ROWLOCK  = SHARE (CS/RS)
+[115] TBISOLVL = CURSOR STABILITY
+[115] PREFETCH = NONE                
+[115] SCANDIR  = FORWARD
+[115] MAXPAGES = ALL
+[115] VISIBLE  = FALSE
+[115] WRAPPING = FALSE
+[115] SPEED    = SLOW
+[115] THROTTLE = FALSE
+[115] MAX CARD = 1
+[117] CACHEINT = TRUE
+[117] PREFETCH = NONE                
+[117] MAXPAGES = 1
+[117] TABLOCK  = INTENT SHARE
+[117] ROWLOCK  = SHARE (CS/RS)
+[117] TBISOLVL = CURSOR STABILITY
+[117] VISIBLE  = FALSE
+[117] WRAPPING = FALSE
+[117] SPEED    = SLOW
+[117] THROTTLE = FALSE
+[117] SKIP_INS = TRUE
+[117] CUR_COMM = TRUE
+[117] LCKAVOID = TRUE
+[117] MAX CARD = 1
+[118] PREFETCH = SEQUENTIAL,READAHEAD
+[118] TABLOCK  = INTENT SHARE
+[118] ROWLOCK  = SHARE (CS/RS)
+[118] TBISOLVL = CURSOR STABILITY
+[118] MAXPAGES = 1
+[118] SCANDIR  = FORWARD
+[118] SKIP_INS = TRUE
+[118] CUR_COMM = TRUE
+[118] LCKAVOID = TRUE
+[118] MAX CARD = 1
+[119] JN INPUT = INNER
+[120] EARLYOUT = NONE
+[120] ISCANMAX = IGNORE
+[120] FETCHMAX = IGNORE
+[121] JN INPUT = OUTER
+[121] MAX CARD = 1
+[122] TABLOCK  = INTENT SHARE
+[122] ROWLOCK  = SHARE (CS/RS)
+[122] TBISOLVL = CURSOR STABILITY
+[122] PREFETCH = NONE                
+[122] SCANDIR  = FORWARD
+[122] MAXPAGES = ALL
+[122] VISIBLE  = FALSE
+[122] WRAPPING = FALSE
+[122] SPEED    = SLOW
+[122] THROTTLE = FALSE
+[122] MAX CARD = 1
+[123] JN INPUT = INNER
+[123] MAX CARD = 1
+[124] MAX CARD = 1
+[125] TABLOCK  = INTENT SHARE
+[125] ROWLOCK  = SHARE (CS/RS)
+[125] TBISOLVL = CURSOR STABILITY
+[125] PREFETCH = NONE                
+[125] SCANDIR  = FORWARD
+[125] MAXPAGES = ALL
+[125] VISIBLE  = FALSE
+[125] WRAPPING = FALSE
+[125] SPEED    = SLOW
+[125] THROTTLE = FALSE
+[125] MAX CARD = 1
+[126] CACHEINT = TRUE
+[126] EARLYOUT = NONE
+[126] ISCANMAX = IGNORE
+[126] FETCHMAX = IGNORE
+[128] JN INPUT = OUTER
+[128] TABLOCK  = INTENT SHARE
+[128] ROWLOCK  = SHARE (CS/RS)
+[128] TBISOLVL = CURSOR STABILITY
+[128] PREFETCH = NONE                
+[128] SCANDIR  = FORWARD
+[128] MAXPAGES = ALL
+[128] VISIBLE  = FALSE
+[128] WRAPPING = FALSE
+[128] SPEED    = SLOW
+[128] THROTTLE = FALSE
+[128] MAX CARD = 1
+[129] JN INPUT = INNER
+[129] EARLYOUT = NONE
+[129] ISCANMAX = IGNORE
+[129] FETCHMAX = IGNORE
+[130] JN INPUT = OUTER
+[130] EARLYOUT = NONE
+[130] ISCANMAX = IGNORE
+[130] FETCHMAX = IGNORE
+[132] JN INPUT = OUTER
+[132] TABLOCK  = INTENT SHARE
+[132] ROWLOCK  = SHARE (CS/RS)
+[132] TBISOLVL = CURSOR STABILITY
+[132] PREFETCH = NONE                
+[132] SCANDIR  = FORWARD
+[132] MAXPAGES = ALL
+[132] VISIBLE  = FALSE
+[132] WRAPPING = FALSE
+[132] SPEED    = SLOW
+[132] THROTTLE = FALSE
+[132] MAX CARD = 1
+[133] JN INPUT = INNER
+[133] MAX CARD = 1
+[134] ONEFETCH = FALSE
+[134] GROUPBYC = FALSE
+[134] GROUPBYN = 0
+[134] AGGMODE  = COMPLETE
+[134] MAX CARD = 1
+[136] PREFETCH = NONE                
+[136] SCANDIR  = FORWARD
+[136] MAXPAGES = ALL
+[136] VISIBLE  = FALSE
+[136] WRAPPING = FALSE
+[136] SPEED    = SLOW
+[136] THROTTLE = FALSE
+[137] UNIQUE   = FALSE
+[137] DUPLWARN = FALSE
+[137] NUMROWS  = 1
+[137] KEYS     = 1
+[137] ROWWIDTH = 72.000000
+[137] TEMPSIZE = 32768
+[137] SORTKEY  = 1: Q160.$C7(A)
+[137] SORTKEY  = 2: Q160.IDLOCALESTOQUE(A)
+[137] SORTKEY  = 3: Q160.DTMOVIMENTO(D)
+[139] EARLYOUT = NONE
+[139] ISCANMAX = IGNORE
+[139] FETCHMAX = IGNORE
+[140] JN INPUT = OUTER
+[140] EARLYOUT = NONE
+[140] ISCANMAX = IGNORE
+[140] FETCHMAX = IGNORE
+[141] JN INPUT = OUTER
+[141] TABLOCK  = INTENT SHARE
+[141] ROWLOCK  = SHARE (CS/RS)
+[141] TBISOLVL = CURSOR STABILITY
+[141] PREFETCH = NONE                
+[141] SCANDIR  = FORWARD
+[141] MAXPAGES = ALL
+[141] VISIBLE  = TRUE
+[141] WRAPPING = TRUE
+[141] SPEED    = SLOW
+[141] THROTTLE = TRUE
+[141] MAX CARD = 1
+[142] JN INPUT = INNER
+[142] TABLOCK  = INTENT SHARE
+[142] ROWLOCK  = SHARE (CS/RS)
+[142] TBISOLVL = CURSOR STABILITY
+[142] PREFETCH = NONE                
+[142] SCANDIR  = FORWARD
+[142] MAXPAGES = ALL
+[142] VISIBLE  = TRUE
+[142] WRAPPING = TRUE
+[142] SPEED    = FAST
+[142] THROTTLE = TRUE
+[142] SKIP_INS = TRUE
+[142] CUR_COMM = TRUE
+[142] LCKAVOID = TRUE
+[143] JN INPUT = INNER
+[143] PREFETCH = SEQUENTIAL          
+[143] MAXPAGES = 1
+[143] TABLOCK  = INTENT SHARE
+[143] ROWLOCK  = SHARE (CS/RS)
+[143] TBISOLVL = CURSOR STABILITY
+[143] VISIBLE  = FALSE
+[143] WRAPPING = FALSE
+[143] SPEED    = SLOW
+[143] THROTTLE = FALSE
+[143] SKIP_INS = TRUE
+[143] CUR_COMM = TRUE
+[143] LCKAVOID = TRUE
+[144] PREFETCH = SEQUENTIAL,READAHEAD
+[144] TABLOCK  = INTENT SHARE
+[144] ROWLOCK  = SHARE (CS/RS)
+[144] TBISOLVL = CURSOR STABILITY
+[144] MAXPAGES = 1
+[144] SCANDIR  = FORWARD
+[144] SKIP_INS = TRUE
+[144] CUR_COMM = TRUE
+[144] LCKAVOID = TRUE
+[145] JN INPUT = INNER
+[146] MAX CARD = 1
+[147] TABLOCK  = INTENT SHARE
+[147] ROWLOCK  = SHARE (CS/RS)
+[147] TBISOLVL = CURSOR STABILITY
+[147] PREFETCH = NONE                
+[147] SCANDIR  = FORWARD
+[147] MAXPAGES = ALL
+[147] VISIBLE  = FALSE
+[147] WRAPPING = FALSE
+[147] SPEED    = SLOW
+[147] THROTTLE = FALSE
+[147] MAX CARD = 1
+[148] CACHEINT = TRUE
+[148] EARLYOUT = NONE
+[148] ISCANMAX = IGNORE
+[148] FETCHMAX = IGNORE
+[149] JN INPUT = OUTER
+[149] EARLYOUT = NONE
+[149] ISCANMAX = IGNORE
+[149] FETCHMAX = IGNORE
+[151] JN INPUT = OUTER
+[151] TABLOCK  = INTENT SHARE
+[151] ROWLOCK  = SHARE (CS/RS)
+[151] TBISOLVL = CURSOR STABILITY
+[151] PREFETCH = NONE                
+[151] SCANDIR  = FORWARD
+[151] MAXPAGES = ALL
+[151] VISIBLE  = FALSE
+[151] WRAPPING = FALSE
+[151] SPEED    = SLOW
+[151] THROTTLE = FALSE
+[151] MAX CARD = 1
+[152] JN INPUT = INNER
+[152] EARLYOUT = NONE
+[152] ISCANMAX = IGNORE
+[152] FETCHMAX = IGNORE
+[154] JN INPUT = OUTER
+[154] TABLOCK  = INTENT SHARE
+[154] ROWLOCK  = SHARE (CS/RS)
+[154] TBISOLVL = CURSOR STABILITY
+[154] PREFETCH = NONE                
+[154] SCANDIR  = FORWARD
+[154] MAXPAGES = ALL
+[154] VISIBLE  = FALSE
+[154] WRAPPING = FALSE
+[154] SPEED    = SLOW
+[154] THROTTLE = FALSE
+[154] MAX CARD = 1
+[155] JN INPUT = INNER
+[155] MAX CARD = 1
+[156] ONEFETCH = FALSE
+[156] GROUPBYC = FALSE
+[156] GROUPBYN = 0
+[156] AGGMODE  = COMPLETE
+[156] MAX CARD = 1
+[158] PREFETCH = NONE                
+[158] SCANDIR  = FORWARD
+[158] MAXPAGES = ALL
+[158] VISIBLE  = FALSE
+[158] WRAPPING = FALSE
+[158] SPEED    = SLOW
+[158] THROTTLE = FALSE
+[159] UNIQUE   = FALSE
+[159] DUPLWARN = FALSE
+[159] NUMROWS  = 1
+[159] KEYS     = 1
+[159] ROWWIDTH = 76.000000
+[159] TEMPSIZE = 32768
+[159] SORTKEY  = 1: Q185.$C7(A)
+[159] SORTKEY  = 2: Q185.IDLOCALESTOQUE(A)
+[159] SORTKEY  = 3: Q185.DTMOVIMENTO(D)
+[161] EARLYOUT = NONE
+[161] ISCANMAX = IGNORE
+[161] FETCHMAX = IGNORE
+[162] JN INPUT = OUTER
+[162] EARLYOUT = NONE
+[162] ISCANMAX = IGNORE
+[162] FETCHMAX = IGNORE
+[163] JN INPUT = OUTER
+[163] TABLOCK  = INTENT SHARE
+[163] ROWLOCK  = SHARE (CS/RS)
+[163] TBISOLVL = CURSOR STABILITY
+[163] PREFETCH = NONE                
+[163] SCANDIR  = FORWARD
+[163] MAXPAGES = ALL
+[163] VISIBLE  = TRUE
+[163] WRAPPING = TRUE
+[163] SPEED    = SLOW
+[163] THROTTLE = TRUE
+[163] MAX CARD = 1
+[164] JN INPUT = INNER
+[164] TABLOCK  = INTENT SHARE
+[164] ROWLOCK  = SHARE (CS/RS)
+[164] TBISOLVL = CURSOR STABILITY
+[164] PREFETCH = NONE                
+[164] SCANDIR  = FORWARD
+[164] MAXPAGES = ALL
+[164] VISIBLE  = TRUE
+[164] WRAPPING = TRUE
+[164] SPEED    = FAST
+[164] THROTTLE = TRUE
+[164] SKIP_INS = TRUE
+[164] CUR_COMM = TRUE
+[164] LCKAVOID = TRUE
+[165] JN INPUT = INNER
+[165] PREFETCH = SEQUENTIAL          
+[165] MAXPAGES = 1
+[165] TABLOCK  = INTENT SHARE
+[165] ROWLOCK  = SHARE (CS/RS)
+[165] TBISOLVL = CURSOR STABILITY
+[165] VISIBLE  = FALSE
+[165] WRAPPING = FALSE
+[165] SPEED    = SLOW
+[165] THROTTLE = FALSE
+[165] SKIP_INS = TRUE
+[165] CUR_COMM = TRUE
+[165] LCKAVOID = TRUE
+[166] PREFETCH = SEQUENTIAL,READAHEAD
+[166] TABLOCK  = INTENT SHARE
+[166] ROWLOCK  = SHARE (CS/RS)
+[166] TBISOLVL = CURSOR STABILITY
+[166] MAXPAGES = 1
+[166] SCANDIR  = FORWARD
+[166] SKIP_INS = TRUE
+[166] CUR_COMM = TRUE
+[166] LCKAVOID = TRUE
+[167] JN INPUT = INNER
+[168] MAX CARD = 1
+[169] TABLOCK  = INTENT SHARE
+[169] ROWLOCK  = SHARE (CS/RS)
+[169] TBISOLVL = CURSOR STABILITY
+[169] PREFETCH = NONE                
+[169] SCANDIR  = FORWARD
+[169] MAXPAGES = ALL
+[169] VISIBLE  = FALSE
+[169] WRAPPING = FALSE
+[169] SPEED    = SLOW
+[169] THROTTLE = FALSE
+[169] MAX CARD = 1
+[170] CACHEINT = TRUE
+[170] EARLYOUT = NONE
+[170] ISCANMAX = IGNORE
+[170] FETCHMAX = IGNORE
+[171] JN INPUT = OUTER
+[171] EARLYOUT = NONE
+[171] ISCANMAX = IGNORE
+[171] FETCHMAX = IGNORE
+[173] JN INPUT = OUTER
+[173] TABLOCK  = INTENT SHARE
+[173] ROWLOCK  = SHARE (CS/RS)
+[173] TBISOLVL = CURSOR STABILITY
+[173] PREFETCH = NONE                
+[173] SCANDIR  = FORWARD
+[173] MAXPAGES = ALL
+[173] VISIBLE  = FALSE
+[173] WRAPPING = FALSE
+[173] SPEED    = SLOW
+[173] THROTTLE = FALSE
+[173] MAX CARD = 1
+[174] JN INPUT = INNER
+[174] EARLYOUT = NONE
+[174] ISCANMAX = IGNORE
+[174] FETCHMAX = IGNORE
+[176] JN INPUT = OUTER
+[176] TABLOCK  = INTENT SHARE
+[176] ROWLOCK  = SHARE (CS/RS)
+[176] TBISOLVL = CURSOR STABILITY
+[176] PREFETCH = NONE                
+[176] SCANDIR  = FORWARD
+[176] MAXPAGES = ALL
+[176] VISIBLE  = FALSE
+[176] WRAPPING = FALSE
+[176] SPEED    = SLOW
+[176] THROTTLE = FALSE
+[176] MAX CARD = 1
+[177] JN INPUT = INNER
+[177] MAX CARD = 1
+[178] ONEFETCH = FALSE
+[178] GROUPBYC = FALSE
+[178] GROUPBYN = 0
+[178] AGGMODE  = COMPLETE
+[178] MAX CARD = 1
+[180] PREFETCH = NONE                
+[180] SCANDIR  = FORWARD
+[180] MAXPAGES = ALL
+[180] VISIBLE  = FALSE
+[180] WRAPPING = FALSE
+[180] SPEED    = SLOW
+[180] THROTTLE = FALSE
+[181] UNIQUE   = FALSE
+[181] DUPLWARN = FALSE
+[181] NUMROWS  = 1
+[181] KEYS     = 1
+[181] ROWWIDTH = 76.000000
+[181] TEMPSIZE = 32768
+[181] SORTKEY  = 1: Q210.$C7(A)
+[181] SORTKEY  = 2: Q210.IDLOCALESTOQUE(A)
+[181] SORTKEY  = 3: Q210.DTMOVIMENTO(D)
+[183] EARLYOUT = NONE
+[183] ISCANMAX = IGNORE
+[183] FETCHMAX = IGNORE
+[184] JN INPUT = OUTER
+[184] EARLYOUT = NONE
+[184] ISCANMAX = IGNORE
+[184] FETCHMAX = IGNORE
+[185] JN INPUT = OUTER
+[185] TABLOCK  = INTENT SHARE
+[185] ROWLOCK  = SHARE (CS/RS)
+[185] TBISOLVL = CURSOR STABILITY
+[185] PREFETCH = NONE                
+[185] SCANDIR  = FORWARD
+[185] MAXPAGES = ALL
+[185] VISIBLE  = TRUE
+[185] WRAPPING = TRUE
+[185] SPEED    = SLOW
+[185] THROTTLE = TRUE
+[185] MAX CARD = 1
+[186] JN INPUT = INNER
+[186] TABLOCK  = INTENT SHARE
+[186] ROWLOCK  = SHARE (CS/RS)
+[186] TBISOLVL = CURSOR STABILITY
+[186] PREFETCH = NONE                
+[186] SCANDIR  = FORWARD
+[186] MAXPAGES = ALL
+[186] VISIBLE  = TRUE
+[186] WRAPPING = TRUE
+[186] SPEED    = FAST
+[186] THROTTLE = TRUE
+[186] SKIP_INS = TRUE
+[186] CUR_COMM = TRUE
+[186] LCKAVOID = TRUE
+[187] JN INPUT = INNER
+[187] PREFETCH = SEQUENTIAL          
+[187] MAXPAGES = 1
+[187] TABLOCK  = INTENT SHARE
+[187] ROWLOCK  = SHARE (CS/RS)
+[187] TBISOLVL = CURSOR STABILITY
+[187] VISIBLE  = FALSE
+[187] WRAPPING = FALSE
+[187] SPEED    = SLOW
+[187] THROTTLE = FALSE
+[187] SKIP_INS = TRUE
+[187] CUR_COMM = TRUE
+[187] LCKAVOID = TRUE
+[188] PREFETCH = SEQUENTIAL,READAHEAD
+[188] TABLOCK  = INTENT SHARE
+[188] ROWLOCK  = SHARE (CS/RS)
+[188] TBISOLVL = CURSOR STABILITY
+[188] MAXPAGES = 1
+[188] SCANDIR  = FORWARD
+[188] SKIP_INS = TRUE
+[188] CUR_COMM = TRUE
+[188] LCKAVOID = TRUE
+[189] JN INPUT = INNER
+[190] MAX CARD = 1
+[191] TABLOCK  = INTENT SHARE
+[191] ROWLOCK  = SHARE (CS/RS)
+[191] TBISOLVL = CURSOR STABILITY
+[191] PREFETCH = NONE                
+[191] SCANDIR  = FORWARD
+[191] MAXPAGES = ALL
+[191] VISIBLE  = FALSE
+[191] WRAPPING = FALSE
+[191] SPEED    = SLOW
+[191] THROTTLE = FALSE
+[191] MAX CARD = 1
+[192] CACHEINT = TRUE
+[192] EARLYOUT = NONE
+[192] ISCANMAX = IGNORE
+[192] FETCHMAX = IGNORE
+[193] JN INPUT = OUTER
+[193] EARLYOUT = NONE
+[193] ISCANMAX = IGNORE
+[193] FETCHMAX = IGNORE
+[195] JN INPUT = OUTER
+[195] TABLOCK  = INTENT SHARE
+[195] ROWLOCK  = SHARE (CS/RS)
+[195] TBISOLVL = CURSOR STABILITY
+[195] PREFETCH = NONE                
+[195] SCANDIR  = FORWARD
+[195] MAXPAGES = ALL
+[195] VISIBLE  = FALSE
+[195] WRAPPING = FALSE
+[195] SPEED    = SLOW
+[195] THROTTLE = FALSE
+[195] MAX CARD = 1
+[196] JN INPUT = INNER
+[196] EARLYOUT = NONE
+[196] ISCANMAX = IGNORE
+[196] FETCHMAX = IGNORE
+[198] JN INPUT = OUTER
+[198] TABLOCK  = INTENT SHARE
+[198] ROWLOCK  = SHARE (CS/RS)
+[198] TBISOLVL = CURSOR STABILITY
+[198] PREFETCH = NONE                
+[198] SCANDIR  = FORWARD
+[198] MAXPAGES = ALL
+[198] VISIBLE  = FALSE
+[198] WRAPPING = FALSE
+[198] SPEED    = SLOW
+[198] THROTTLE = FALSE
+[198] MAX CARD = 1
+[199] JN INPUT = INNER
+[199] MAX CARD = 1
+[200] ONEFETCH = FALSE
+[200] GROUPBYC = FALSE
+[200] GROUPBYN = 0
+[200] AGGMODE  = COMPLETE
+[200] MAX CARD = 1
+[202] PREFETCH = NONE                
+[202] SCANDIR  = FORWARD
+[202] MAXPAGES = ALL
+[202] VISIBLE  = FALSE
+[202] WRAPPING = FALSE
+[202] SPEED    = SLOW
+[202] THROTTLE = FALSE
+[203] UNIQUE   = FALSE
+[203] DUPLWARN = FALSE
+[203] NUMROWS  = 1
+[203] KEYS     = 1
+[203] ROWWIDTH = 68.000000
+[203] TEMPSIZE = 32768
+[203] SORTKEY  = 1: Q235.$C6(A)
+[203] SORTKEY  = 2: Q235.IDLOCALESTOQUE(A)
+[203] SORTKEY  = 3: Q235.DTMOVIMENTO(D)
+[205] EARLYOUT = NONE
+[205] ISCANMAX = IGNORE
+[205] FETCHMAX = IGNORE
+[206] JN INPUT = OUTER
+[206] EARLYOUT = NONE
+[206] ISCANMAX = IGNORE
+[206] FETCHMAX = IGNORE
+[207] JN INPUT = OUTER
+[207] TABLOCK  = INTENT SHARE
+[207] ROWLOCK  = SHARE (CS/RS)
+[207] TBISOLVL = CURSOR STABILITY
+[207] PREFETCH = NONE                
+[207] SCANDIR  = FORWARD
+[207] MAXPAGES = ALL
+[207] VISIBLE  = TRUE
+[207] WRAPPING = TRUE
+[207] SPEED    = SLOW
+[207] THROTTLE = TRUE
+[207] MAX CARD = 1
+[208] JN INPUT = INNER
+[208] TABLOCK  = INTENT SHARE
+[208] ROWLOCK  = SHARE (CS/RS)
+[208] TBISOLVL = CURSOR STABILITY
+[208] PREFETCH = NONE                
+[208] SCANDIR  = FORWARD
+[208] MAXPAGES = ALL
+[208] VISIBLE  = TRUE
+[208] WRAPPING = TRUE
+[208] SPEED    = FAST
+[208] THROTTLE = TRUE
+[208] SKIP_INS = TRUE
+[208] CUR_COMM = TRUE
+[208] LCKAVOID = TRUE
+[209] JN INPUT = INNER
+[209] PREFETCH = SEQUENTIAL          
+[209] MAXPAGES = 1
+[209] TABLOCK  = INTENT SHARE
+[209] ROWLOCK  = SHARE (CS/RS)
+[209] TBISOLVL = CURSOR STABILITY
+[209] VISIBLE  = FALSE
+[209] WRAPPING = FALSE
+[209] SPEED    = SLOW
+[209] THROTTLE = FALSE
+[209] SKIP_INS = TRUE
+[209] CUR_COMM = TRUE
+[209] LCKAVOID = TRUE
+[210] PREFETCH = SEQUENTIAL,READAHEAD
+[210] TABLOCK  = INTENT SHARE
+[210] ROWLOCK  = SHARE (CS/RS)
+[210] TBISOLVL = CURSOR STABILITY
+[210] MAXPAGES = 1
+[210] SCANDIR  = FORWARD
+[210] SKIP_INS = TRUE
+[210] CUR_COMM = TRUE
+[210] LCKAVOID = TRUE
+[211] JN INPUT = INNER
+[212] MAX CARD = 1
+[213] TABLOCK  = INTENT SHARE
+[213] ROWLOCK  = SHARE (CS/RS)
+[213] TBISOLVL = CURSOR STABILITY
+[213] PREFETCH = NONE                
+[213] SCANDIR  = FORWARD
+[213] MAXPAGES = ALL
+[213] VISIBLE  = FALSE
+[213] WRAPPING = FALSE
+[213] SPEED    = SLOW
+[213] THROTTLE = FALSE
+[213] MAX CARD = 1
+[214] JN INPUT = INNER
+[215] MAX CARD = 1
+[216] TABLOCK  = INTENT SHARE
+[216] ROWLOCK  = SHARE (CS/RS)
+[216] TBISOLVL = CURSOR STABILITY
+[216] PREFETCH = NONE                
+[216] SCANDIR  = FORWARD
+[216] MAXPAGES = ALL
+[216] VISIBLE  = FALSE
+[216] WRAPPING = FALSE
+[216] SPEED    = SLOW
+[216] THROTTLE = FALSE
+[216] MAX CARD = 1
+[217] CACHEINT = TRUE
+[217] EARLYOUT = NONE
+[217] ISCANMAX = IGNORE
+[217] FETCHMAX = IGNORE
+[218] JN INPUT = OUTER
+[218] EARLYOUT = NONE
+[218] ISCANMAX = IGNORE
+[218] FETCHMAX = IGNORE
+[219] JN INPUT = OUTER
+[219] TABLOCK  = INTENT SHARE
+[219] ROWLOCK  = SHARE (CS/RS)
+[219] TBISOLVL = CURSOR STABILITY
+[219] PREFETCH = NONE                
+[219] SCANDIR  = FORWARD
+[219] MAXPAGES = ALL
+[219] VISIBLE  = FALSE
+[219] WRAPPING = FALSE
+[219] SPEED    = SLOW
+[219] THROTTLE = FALSE
+[219] MAX CARD = 1
+[220] JN INPUT = INNER
+[220] EARLYOUT = NONE
+[220] ISCANMAX = IGNORE
+[220] FETCHMAX = IGNORE
+[222] JN INPUT = OUTER
+[222] TABLOCK  = INTENT SHARE
+[222] ROWLOCK  = SHARE (CS/RS)
+[222] TBISOLVL = CURSOR STABILITY
+[222] PREFETCH = NONE                
+[222] SCANDIR  = FORWARD
+[222] MAXPAGES = ALL
+[222] VISIBLE  = FALSE
+[222] WRAPPING = FALSE
+[222] SPEED    = SLOW
+[222] THROTTLE = FALSE
+[222] MAX CARD = 1
+[223] JN INPUT = INNER
+[223] MAX CARD = 1
+[224] MAX CARD = 1
+[225] TABLOCK  = INTENT SHARE
+[225] ROWLOCK  = SHARE (CS/RS)
+[225] TBISOLVL = CURSOR STABILITY
+[225] PREFETCH = NONE                
+[225] SCANDIR  = FORWARD
+[225] MAXPAGES = ALL
+[225] VISIBLE  = FALSE
+[225] WRAPPING = FALSE
+[225] SPEED    = SLOW
+[225] THROTTLE = FALSE
+[225] MAX CARD = 1
+[226] CACHEINT = TRUE
+[226] EARLYOUT = NONE
+[226] ISCANMAX = IGNORE
+[226] FETCHMAX = IGNORE
+[228] JN INPUT = OUTER
+[228] TABLOCK  = INTENT SHARE
+[228] ROWLOCK  = SHARE (CS/RS)
+[228] TBISOLVL = CURSOR STABILITY
+[228] PREFETCH = NONE                
+[228] SCANDIR  = FORWARD
+[228] MAXPAGES = ALL
+[228] VISIBLE  = FALSE
+[228] WRAPPING = FALSE
+[228] SPEED    = SLOW
+[228] THROTTLE = FALSE
+[228] MAX CARD = 1
+[229] JN INPUT = INNER
+[229] EARLYOUT = NONE
+[229] ISCANMAX = IGNORE
+[229] FETCHMAX = IGNORE
+[230] JN INPUT = OUTER
+[230] EARLYOUT = NONE
+[230] ISCANMAX = IGNORE
+[230] FETCHMAX = IGNORE
+[232] JN INPUT = OUTER
+[232] TABLOCK  = INTENT SHARE
+[232] ROWLOCK  = SHARE (CS/RS)
+[232] TBISOLVL = CURSOR STABILITY
+[232] PREFETCH = NONE                
+[232] SCANDIR  = FORWARD
+[232] MAXPAGES = ALL
+[232] VISIBLE  = FALSE
+[232] WRAPPING = FALSE
+[232] SPEED    = SLOW
+[232] THROTTLE = FALSE
+[232] MAX CARD = 1
+[233] JN INPUT = INNER
+[233] MAX CARD = 1
+[234] MAX CARD = 1
+[235] TABLOCK  = INTENT SHARE
+[235] ROWLOCK  = SHARE (CS/RS)
+[235] TBISOLVL = CURSOR STABILITY
+[235] PREFETCH = NONE                
+[235] SCANDIR  = FORWARD
+[235] MAXPAGES = ALL
+[235] VISIBLE  = FALSE
+[235] WRAPPING = FALSE
+[235] SPEED    = SLOW
+[235] THROTTLE = FALSE
+[235] MAX CARD = 1
+[236] CACHEINT = TRUE
+[236] EARLYOUT = NONE
+[236] ISCANMAX = IGNORE
+[236] FETCHMAX = IGNORE
+[237] JN INPUT = OUTER
+[237] EARLYOUT = NONE
+[237] ISCANMAX = IGNORE
+[237] FETCHMAX = IGNORE
+[239] JN INPUT = OUTER
+[239] TABLOCK  = INTENT SHARE
+[239] ROWLOCK  = SHARE (CS/RS)
+[239] TBISOLVL = CURSOR STABILITY
+[239] PREFETCH = NONE                
+[239] SCANDIR  = FORWARD
+[239] MAXPAGES = ALL
+[239] VISIBLE  = FALSE
+[239] WRAPPING = FALSE
+[239] SPEED    = SLOW
+[239] THROTTLE = FALSE
+[239] MAX CARD = 1
+[240] JN INPUT = INNER
+[240] EARLYOUT = NONE
+[240] ISCANMAX = IGNORE
+[240] FETCHMAX = IGNORE
+[242] JN INPUT = OUTER
+[242] TABLOCK  = INTENT SHARE
+[242] ROWLOCK  = SHARE (CS/RS)
+[242] TBISOLVL = CURSOR STABILITY
+[242] PREFETCH = NONE                
+[242] SCANDIR  = FORWARD
+[242] MAXPAGES = ALL
+[242] VISIBLE  = FALSE
+[242] WRAPPING = FALSE
+[242] SPEED    = SLOW
+[242] THROTTLE = FALSE
+[242] MAX CARD = 1
+[243] JN INPUT = INNER
+[243] MAX CARD = 1
+[244] ONEFETCH = FALSE
+[244] GROUPBYC = FALSE
+[244] GROUPBYN = 0
+[244] AGGMODE  = COMPLETE
+[244] MAX CARD = 1
+[246] PREFETCH = NONE                
+[246] SCANDIR  = FORWARD
+[246] MAXPAGES = ALL
+[246] VISIBLE  = FALSE
+[246] WRAPPING = FALSE
+[246] SPEED    = SLOW
+[246] THROTTLE = FALSE
+[247] UNIQUE   = FALSE
+[247] DUPLWARN = FALSE
+[247] NUMROWS  = 1
+[247] KEYS     = 1
+[247] ROWWIDTH = 96.000000
+[247] TEMPSIZE = 32768
+[247] SORTKEY  = 1: Q294.$C7(A)
+[247] SORTKEY  = 2: Q294.DTMOVIMENTO(D)
+[248] ONEFETCH = FALSE
+[248] GROUPBYC = TRUE
+[248] GROUPBYN = 3
+[248] AGGMODE  = COMPLETE
+[248] GROUPBYR = 1: Q292.IDEMPRESAPROPRIETARIA
+[248] GROUPBYR = 2: Q292.IDEMPRESA
+[248] GROUPBYR = 3: Q292.DTMOVIMENTO
+[249] PREFETCH = NONE                
+[249] SCANDIR  = FORWARD
+[249] MAXPAGES = ALL
+[249] VISIBLE  = FALSE
+[249] WRAPPING = FALSE
+[249] SPEED    = SLOW
+[249] THROTTLE = FALSE
+[250] UNIQUE   = FALSE
+[250] DUPLWARN = FALSE
+[250] NUMROWS  = 1
+[250] KEYS     = 1
+[250] ROWWIDTH = 80.000000
+[250] TEMPSIZE = 32768
+[250] SORTKEY  = 1: Q292.DTMOVIMENTO(A)
+[250] SORTKEY  = 2: Q292.IDEMPRESA(A)
+[250] SORTKEY  = 3: Q292.IDEMPRESAPROPRIETARIA(A)
+[252] EARLYOUT = NONE
+[252] ISCANMAX = IGNORE
+[252] FETCHMAX = IGNORE
+[253] JN INPUT = OUTER
+[253] EARLYOUT = NONE
+[253] ISCANMAX = IGNORE
+[253] FETCHMAX = IGNORE
+[254] JN INPUT = OUTER
+[254] TABLOCK  = INTENT SHARE
+[254] ROWLOCK  = SHARE (CS/RS)
+[254] TBISOLVL = CURSOR STABILITY
+[254] PREFETCH = NONE                
+[254] SCANDIR  = FORWARD
+[254] MAXPAGES = ALL
+[254] VISIBLE  = TRUE
+[254] WRAPPING = TRUE
+[254] SPEED    = SLOW
+[254] THROTTLE = TRUE
+[254] MAX CARD = 1
+[255] JN INPUT = INNER
+[255] TABLOCK  = INTENT SHARE
+[255] ROWLOCK  = SHARE (CS/RS)
+[255] TBISOLVL = CURSOR STABILITY
+[255] PREFETCH = NONE                
+[255] SCANDIR  = FORWARD
+[255] MAXPAGES = ALL
+[255] VISIBLE  = TRUE
+[255] WRAPPING = TRUE
+[255] SPEED    = FAST
+[255] THROTTLE = TRUE
+[255] SKIP_INS = TRUE
+[255] CUR_COMM = TRUE
+[255] LCKAVOID = TRUE
+[256] JN INPUT = INNER
+[256] PREFETCH = SEQUENTIAL          
+[256] MAXPAGES = 1
+[256] TABLOCK  = INTENT SHARE
+[256] ROWLOCK  = SHARE (CS/RS)
+[256] TBISOLVL = CURSOR STABILITY
+[256] VISIBLE  = FALSE
+[256] WRAPPING = FALSE
+[256] SPEED    = SLOW
+[256] THROTTLE = FALSE
+[256] SKIP_INS = TRUE
+[256] CUR_COMM = TRUE
+[256] LCKAVOID = TRUE
+[257] PREFETCH = SEQUENTIAL,READAHEAD
+[257] TABLOCK  = INTENT SHARE
+[257] ROWLOCK  = SHARE (CS/RS)
+[257] TBISOLVL = CURSOR STABILITY
+[257] MAXPAGES = 1
+[257] SCANDIR  = FORWARD
+[257] SKIP_INS = TRUE
+[257] CUR_COMM = TRUE
+[257] LCKAVOID = TRUE
+[258] JN INPUT = INNER
+[259] MAX CARD = 1
+[260] TABLOCK  = INTENT SHARE
+[260] ROWLOCK  = SHARE (CS/RS)
+[260] TBISOLVL = CURSOR STABILITY
+[260] PREFETCH = NONE                
+[260] SCANDIR  = FORWARD
+[260] MAXPAGES = ALL
+[260] VISIBLE  = FALSE
+[260] WRAPPING = FALSE
+[260] SPEED    = SLOW
+[260] THROTTLE = FALSE
+[260] MAX CARD = 1
+[261] CACHEINT = TRUE
+[261] EARLYOUT = NONE
+[261] ISCANMAX = IGNORE
+[261] FETCHMAX = IGNORE
+[262] JN INPUT = OUTER
+[262] EARLYOUT = NONE
+[262] ISCANMAX = IGNORE
+[262] FETCHMAX = IGNORE
+[264] JN INPUT = OUTER
+[264] TABLOCK  = INTENT SHARE
+[264] ROWLOCK  = SHARE (CS/RS)
+[264] TBISOLVL = CURSOR STABILITY
+[264] PREFETCH = NONE                
+[264] SCANDIR  = FORWARD
+[264] MAXPAGES = ALL
+[264] VISIBLE  = FALSE
+[264] WRAPPING = FALSE
+[264] SPEED    = SLOW
+[264] THROTTLE = FALSE
+[264] MAX CARD = 1
+[265] JN INPUT = INNER
+[265] EARLYOUT = NONE
+[265] ISCANMAX = IGNORE
+[265] FETCHMAX = IGNORE
+[267] JN INPUT = OUTER
+[267] TABLOCK  = INTENT SHARE
+[267] ROWLOCK  = SHARE (CS/RS)
+[267] TBISOLVL = CURSOR STABILITY
+[267] PREFETCH = NONE                
+[267] SCANDIR  = FORWARD
+[267] MAXPAGES = ALL
+[267] VISIBLE  = FALSE
+[267] WRAPPING = FALSE
+[267] SPEED    = SLOW
+[267] THROTTLE = FALSE
+[267] MAX CARD = 1
+[268] JN INPUT = INNER
+[268] MAX CARD = 1
+[269] ONEFETCH = FALSE
+[269] GROUPBYC = FALSE
+[269] GROUPBYN = 0
+[269] AGGMODE  = COMPLETE
+[269] MAX CARD = 1
+[271] PREFETCH = NONE                
+[271] SCANDIR  = FORWARD
+[271] MAXPAGES = ALL
+[271] VISIBLE  = FALSE
+[271] WRAPPING = FALSE
+[271] SPEED    = SLOW
+[271] THROTTLE = FALSE
+[272] UNIQUE   = FALSE
+[272] DUPLWARN = FALSE
+[272] NUMROWS  = 1
+[272] KEYS     = 1
+[272] ROWWIDTH = 96.000000
+[272] TEMPSIZE = 32768
+[272] SORTKEY  = 1: Q321.$C7(A)
+[272] SORTKEY  = 2: Q321.DTMOVIMENTO(D)
+[273] ONEFETCH = FALSE
+[273] GROUPBYC = TRUE
+[273] GROUPBYN = 3
+[273] AGGMODE  = COMPLETE
+[273] GROUPBYR = 1: Q319.IDEMPRESAPROPRIETARIA
+[273] GROUPBYR = 2: Q319.IDEMPRESA
+[273] GROUPBYR = 3: Q319.DTMOVIMENTO
+[274] PREFETCH = NONE                
+[274] SCANDIR  = FORWARD
+[274] MAXPAGES = ALL
+[274] VISIBLE  = FALSE
+[274] WRAPPING = FALSE
+[274] SPEED    = SLOW
+[274] THROTTLE = FALSE
+[275] UNIQUE   = FALSE
+[275] DUPLWARN = FALSE
+[275] NUMROWS  = 1
+[275] KEYS     = 1
+[275] ROWWIDTH = 80.000000
+[275] TEMPSIZE = 32768
+[275] SORTKEY  = 1: Q319.DTMOVIMENTO(A)
+[275] SORTKEY  = 2: Q319.IDEMPRESA(A)
+[275] SORTKEY  = 3: Q319.IDEMPRESAPROPRIETARIA(A)
+[277] EARLYOUT = NONE
+[277] ISCANMAX = IGNORE
+[277] FETCHMAX = IGNORE
+[278] JN INPUT = OUTER
+[278] EARLYOUT = NONE
+[278] ISCANMAX = IGNORE
+[278] FETCHMAX = IGNORE
+[279] JN INPUT = OUTER
+[279] TABLOCK  = INTENT SHARE
+[279] ROWLOCK  = SHARE (CS/RS)
+[279] TBISOLVL = CURSOR STABILITY
+[279] PREFETCH = NONE                
+[279] SCANDIR  = FORWARD
+[279] MAXPAGES = ALL
+[279] VISIBLE  = TRUE
+[279] WRAPPING = TRUE
+[279] SPEED    = SLOW
+[279] THROTTLE = TRUE
+[279] MAX CARD = 1
+[280] JN INPUT = INNER
+[280] TABLOCK  = INTENT SHARE
+[280] ROWLOCK  = SHARE (CS/RS)
+[280] TBISOLVL = CURSOR STABILITY
+[280] PREFETCH = NONE                
+[280] SCANDIR  = FORWARD
+[280] MAXPAGES = ALL
+[280] VISIBLE  = TRUE
+[280] WRAPPING = TRUE
+[280] SPEED    = FAST
+[280] THROTTLE = TRUE
+[280] SKIP_INS = TRUE
+[280] CUR_COMM = TRUE
+[280] LCKAVOID = TRUE
+[281] JN INPUT = INNER
+[281] PREFETCH = SEQUENTIAL          
+[281] MAXPAGES = 1
+[281] TABLOCK  = INTENT SHARE
+[281] ROWLOCK  = SHARE (CS/RS)
+[281] TBISOLVL = CURSOR STABILITY
+[281] VISIBLE  = FALSE
+[281] WRAPPING = FALSE
+[281] SPEED    = SLOW
+[281] THROTTLE = FALSE
+[281] SKIP_INS = TRUE
+[281] CUR_COMM = TRUE
+[281] LCKAVOID = TRUE
+[282] PREFETCH = SEQUENTIAL,READAHEAD
+[282] TABLOCK  = INTENT SHARE
+[282] ROWLOCK  = SHARE (CS/RS)
+[282] TBISOLVL = CURSOR STABILITY
+[282] MAXPAGES = 1
+[282] SCANDIR  = FORWARD
+[282] SKIP_INS = TRUE
+[282] CUR_COMM = TRUE
+[282] LCKAVOID = TRUE
+[283] JN INPUT = INNER
+[284] MAX CARD = 1
+[285] TABLOCK  = INTENT SHARE
+[285] ROWLOCK  = SHARE (CS/RS)
+[285] TBISOLVL = CURSOR STABILITY
+[285] PREFETCH = NONE                
+[285] SCANDIR  = FORWARD
+[285] MAXPAGES = ALL
+[285] VISIBLE  = FALSE
+[285] WRAPPING = FALSE
+[285] SPEED    = SLOW
+[285] THROTTLE = FALSE
+[285] MAX CARD = 1
+[286] CACHEINT = TRUE
+[286] EARLYOUT = NONE
+[286] ISCANMAX = IGNORE
+[286] FETCHMAX = IGNORE
+[287] JN INPUT = OUTER
+[287] EARLYOUT = NONE
+[287] ISCANMAX = IGNORE
+[287] FETCHMAX = IGNORE
+[289] JN INPUT = OUTER
+[289] TABLOCK  = INTENT SHARE
+[289] ROWLOCK  = SHARE (CS/RS)
+[289] TBISOLVL = CURSOR STABILITY
+[289] PREFETCH = NONE                
+[289] SCANDIR  = FORWARD
+[289] MAXPAGES = ALL
+[289] VISIBLE  = FALSE
+[289] WRAPPING = FALSE
+[289] SPEED    = SLOW
+[289] THROTTLE = FALSE
+[289] MAX CARD = 1
+[290] JN INPUT = INNER
+[290] EARLYOUT = NONE
+[290] ISCANMAX = IGNORE
+[290] FETCHMAX = IGNORE
+[292] JN INPUT = OUTER
+[292] TABLOCK  = INTENT SHARE
+[292] ROWLOCK  = SHARE (CS/RS)
+[292] TBISOLVL = CURSOR STABILITY
+[292] PREFETCH = NONE                
+[292] SCANDIR  = FORWARD
+[292] MAXPAGES = ALL
+[292] VISIBLE  = FALSE
+[292] WRAPPING = FALSE
+[292] SPEED    = SLOW
+[292] THROTTLE = FALSE
+[292] MAX CARD = 1
+[293] JN INPUT = INNER
+[293] MAX CARD = 1
+[294] ONEFETCH = FALSE
+[294] GROUPBYC = FALSE
+[294] GROUPBYN = 0
+[294] AGGMODE  = COMPLETE
+[294] MAX CARD = 1
+[296] PREFETCH = NONE                
+[296] SCANDIR  = FORWARD
+[296] MAXPAGES = ALL
+[296] VISIBLE  = FALSE
+[296] WRAPPING = FALSE
+[296] SPEED    = SLOW
+[296] THROTTLE = FALSE
+[297] UNIQUE   = FALSE
+[297] DUPLWARN = FALSE
+[297] NUMROWS  = 1
+[297] KEYS     = 1
+[297] ROWWIDTH = 96.000000
+[297] TEMPSIZE = 32768
+[297] SORTKEY  = 1: Q348.$C7(A)
+[297] SORTKEY  = 2: Q348.DTMOVIMENTO(D)
+[299] ONEFETCH = FALSE
+[299] GROUPBYC = TRUE
+[299] GROUPBYN = 3
+[299] AGGMODE  = COMPLETE
+[299] GROUPBYR = 1: Q346.IDEMPRESAPROPRIETARIA
+[299] GROUPBYR = 2: Q346.IDEMPRESA
+[299] GROUPBYR = 3: Q346.DTMOVIMENTO
+[300] PREFETCH = NONE                
+[300] SCANDIR  = FORWARD
+[300] MAXPAGES = ALL
+[300] VISIBLE  = FALSE
+[300] WRAPPING = FALSE
+[300] SPEED    = SLOW
+[300] THROTTLE = FALSE
+[301] UNIQUE   = FALSE
+[301] DUPLWARN = FALSE
+[301] NUMROWS  = 1
+[301] KEYS     = 1
+[301] ROWWIDTH = 80.000000
+[301] TEMPSIZE = 32768
+[301] SORTKEY  = 1: Q346.DTMOVIMENTO(A)
+[301] SORTKEY  = 2: Q346.IDEMPRESA(A)
+[301] SORTKEY  = 3: Q346.IDEMPRESAPROPRIETARIA(A)
+[303] EARLYOUT = NONE
+[303] ISCANMAX = IGNORE
+[303] FETCHMAX = IGNORE
+[304] JN INPUT = OUTER
+[304] EARLYOUT = NONE
+[304] ISCANMAX = IGNORE
+[304] FETCHMAX = IGNORE
+[305] JN INPUT = OUTER
+[305] TABLOCK  = INTENT SHARE
+[305] ROWLOCK  = SHARE (CS/RS)
+[305] TBISOLVL = CURSOR STABILITY
+[305] PREFETCH = NONE                
+[305] SCANDIR  = FORWARD
+[305] MAXPAGES = ALL
+[305] VISIBLE  = TRUE
+[305] WRAPPING = TRUE
+[305] SPEED    = SLOW
+[305] THROTTLE = TRUE
+[305] MAX CARD = 1
+[306] JN INPUT = INNER
+[306] TABLOCK  = INTENT SHARE
+[306] ROWLOCK  = SHARE (CS/RS)
+[306] TBISOLVL = CURSOR STABILITY
+[306] PREFETCH = NONE                
+[306] SCANDIR  = FORWARD
+[306] MAXPAGES = ALL
+[306] VISIBLE  = TRUE
+[306] WRAPPING = TRUE
+[306] SPEED    = FAST
+[306] THROTTLE = TRUE
+[306] SKIP_INS = TRUE
+[306] CUR_COMM = TRUE
+[306] LCKAVOID = TRUE
+[307] JN INPUT = INNER
+[307] PREFETCH = SEQUENTIAL          
+[307] MAXPAGES = 1
+[307] TABLOCK  = INTENT SHARE
+[307] ROWLOCK  = SHARE (CS/RS)
+[307] TBISOLVL = CURSOR STABILITY
+[307] VISIBLE  = FALSE
+[307] WRAPPING = FALSE
+[307] SPEED    = SLOW
+[307] THROTTLE = FALSE
+[307] SKIP_INS = TRUE
+[307] CUR_COMM = TRUE
+[307] LCKAVOID = TRUE
+[308] PREFETCH = SEQUENTIAL,READAHEAD
+[308] TABLOCK  = INTENT SHARE
+[308] ROWLOCK  = SHARE (CS/RS)
+[308] TBISOLVL = CURSOR STABILITY
+[308] MAXPAGES = 1
+[308] SCANDIR  = FORWARD
+[308] SKIP_INS = TRUE
+[308] CUR_COMM = TRUE
+[308] LCKAVOID = TRUE
+[309] JN INPUT = INNER
+[310] MAX CARD = 1
+[311] TABLOCK  = INTENT SHARE
+[311] ROWLOCK  = SHARE (CS/RS)
+[311] TBISOLVL = CURSOR STABILITY
+[311] PREFETCH = NONE                
+[311] SCANDIR  = FORWARD
+[311] MAXPAGES = ALL
+[311] VISIBLE  = FALSE
+[311] WRAPPING = FALSE
+[311] SPEED    = SLOW
+[311] THROTTLE = FALSE
+[311] MAX CARD = 1
+[312] CACHEINT = TRUE
+[312] EARLYOUT = NONE
+[312] ISCANMAX = IGNORE
+[312] FETCHMAX = IGNORE
+[313] JN INPUT = OUTER
+[313] EARLYOUT = NONE
+[313] ISCANMAX = IGNORE
+[313] FETCHMAX = IGNORE
+[315] JN INPUT = OUTER
+[315] TABLOCK  = INTENT SHARE
+[315] ROWLOCK  = SHARE (CS/RS)
+[315] TBISOLVL = CURSOR STABILITY
+[315] PREFETCH = NONE                
+[315] SCANDIR  = FORWARD
+[315] MAXPAGES = ALL
+[315] VISIBLE  = FALSE
+[315] WRAPPING = FALSE
+[315] SPEED    = SLOW
+[315] THROTTLE = FALSE
+[315] MAX CARD = 1
+[316] JN INPUT = INNER
+[316] EARLYOUT = NONE
+[316] ISCANMAX = IGNORE
+[316] FETCHMAX = IGNORE
+[318] JN INPUT = OUTER
+[318] TABLOCK  = INTENT SHARE
+[318] ROWLOCK  = SHARE (CS/RS)
+[318] TBISOLVL = CURSOR STABILITY
+[318] PREFETCH = NONE                
+[318] SCANDIR  = FORWARD
+[318] MAXPAGES = ALL
+[318] VISIBLE  = FALSE
+[318] WRAPPING = FALSE
+[318] SPEED    = SLOW
+[318] THROTTLE = FALSE
+[318] MAX CARD = 1
+[319] JN INPUT = INNER
+[319] MAX CARD = 1
+[320] ONEFETCH = FALSE
+[320] GROUPBYC = FALSE
+[320] GROUPBYN = 0
+[320] AGGMODE  = COMPLETE
+[320] MAX CARD = 1
+[322] PREFETCH = NONE                
+[322] SCANDIR  = FORWARD
+[322] MAXPAGES = ALL
+[322] VISIBLE  = FALSE
+[322] WRAPPING = FALSE
+[322] SPEED    = SLOW
+[322] THROTTLE = FALSE
+[323] UNIQUE   = FALSE
+[323] DUPLWARN = FALSE
+[323] NUMROWS  = 1
+[323] KEYS     = 1
+[323] ROWWIDTH = 84.000000
+[323] TEMPSIZE = 32768
+[323] SORTKEY  = 1: Q375.$C6(A)
+[323] SORTKEY  = 2: Q375.DTMOVIMENTO(D)
+[325] ONEFETCH = FALSE
+[325] GROUPBYC = TRUE
+[325] GROUPBYN = 3
+[325] AGGMODE  = COMPLETE
+[325] GROUPBYR = 1: Q373.IDEMPRESAPROPRIETARIA
+[325] GROUPBYR = 2: Q373.IDEMPRESA
+[325] GROUPBYR = 3: Q373.DTMOVIMENTO
+[326] PREFETCH = NONE                
+[326] SCANDIR  = FORWARD
+[326] MAXPAGES = ALL
+[326] VISIBLE  = FALSE
+[326] WRAPPING = FALSE
+[326] SPEED    = SLOW
+[326] THROTTLE = FALSE
+[327] UNIQUE   = FALSE
+[327] DUPLWARN = FALSE
+[327] NUMROWS  = 1
+[327] KEYS     = 1
+[327] ROWWIDTH = 72.000000
+[327] TEMPSIZE = 32768
+[327] SORTKEY  = 1: Q373.DTMOVIMENTO(A)
+[327] SORTKEY  = 2: Q373.IDEMPRESA(A)
+[327] SORTKEY  = 3: Q373.IDEMPRESAPROPRIETARIA(A)
+[329] EARLYOUT = NONE
+[329] ISCANMAX = IGNORE
+[329] FETCHMAX = IGNORE
+[330] JN INPUT = OUTER
+[330] EARLYOUT = NONE
+[330] ISCANMAX = IGNORE
+[330] FETCHMAX = IGNORE
+[331] JN INPUT = OUTER
+[331] TABLOCK  = INTENT SHARE
+[331] ROWLOCK  = SHARE (CS/RS)
+[331] TBISOLVL = CURSOR STABILITY
+[331] PREFETCH = NONE                
+[331] SCANDIR  = FORWARD
+[331] MAXPAGES = ALL
+[331] VISIBLE  = TRUE
+[331] WRAPPING = TRUE
+[331] SPEED    = SLOW
+[331] THROTTLE = TRUE
+[331] MAX CARD = 1
+[332] JN INPUT = INNER
+[332] TABLOCK  = INTENT SHARE
+[332] ROWLOCK  = SHARE (CS/RS)
+[332] TBISOLVL = CURSOR STABILITY
+[332] PREFETCH = NONE                
+[332] SCANDIR  = FORWARD
+[332] MAXPAGES = ALL
+[332] VISIBLE  = TRUE
+[332] WRAPPING = TRUE
+[332] SPEED    = FAST
+[332] THROTTLE = TRUE
+[332] SKIP_INS = TRUE
+[332] CUR_COMM = TRUE
+[332] LCKAVOID = TRUE
+[333] JN INPUT = INNER
+[333] PREFETCH = SEQUENTIAL          
+[333] MAXPAGES = 1
+[333] TABLOCK  = INTENT SHARE
+[333] ROWLOCK  = SHARE (CS/RS)
+[333] TBISOLVL = CURSOR STABILITY
+[333] VISIBLE  = FALSE
+[333] WRAPPING = FALSE
+[333] SPEED    = SLOW
+[333] THROTTLE = FALSE
+[333] SKIP_INS = TRUE
+[333] CUR_COMM = TRUE
+[333] LCKAVOID = TRUE
+[334] PREFETCH = SEQUENTIAL,READAHEAD
+[334] TABLOCK  = INTENT SHARE
+[334] ROWLOCK  = SHARE (CS/RS)
+[334] TBISOLVL = CURSOR STABILITY
+[334] MAXPAGES = 1
+[334] SCANDIR  = FORWARD
+[334] SKIP_INS = TRUE
+[334] CUR_COMM = TRUE
+[334] LCKAVOID = TRUE
+[335] JN INPUT = INNER
+[336] MAX CARD = 1
+[337] TABLOCK  = INTENT SHARE
+[337] ROWLOCK  = SHARE (CS/RS)
+[337] TBISOLVL = CURSOR STABILITY
+[337] PREFETCH = NONE                
+[337] SCANDIR  = FORWARD
+[337] MAXPAGES = ALL
+[337] VISIBLE  = FALSE
+[337] WRAPPING = FALSE
+[337] SPEED    = SLOW
+[337] THROTTLE = FALSE
+[337] MAX CARD = 1
+[338] JN INPUT = INNER
+[339] MAX CARD = 1
+[340] TABLOCK  = INTENT SHARE
+[340] ROWLOCK  = SHARE (CS/RS)
+[340] TBISOLVL = CURSOR STABILITY
+[340] PREFETCH = NONE                
+[340] SCANDIR  = FORWARD
+[340] MAXPAGES = ALL
+[340] VISIBLE  = FALSE
+[340] WRAPPING = FALSE
+[340] SPEED    = SLOW
+[340] THROTTLE = FALSE
+[340] MAX CARD = 1
+[342] CACHEINT = TRUE
+[342] TABLOCK  = INTENT SHARE
+[342] ROWLOCK  = SHARE (CS/RS)
+[342] TBISOLVL = CURSOR STABILITY
+[342] PREFETCH = NONE                
+[342] SCANDIR  = FORWARD
+[342] MAXPAGES = ALL
+[342] VISIBLE  = FALSE
+[342] WRAPPING = FALSE
+[342] SPEED    = SLOW
+[342] THROTTLE = FALSE
+[342] MAX CARD = 1
+[344] CACHEINT = TRUE
+[344] ONEFETCH = TRUE
+[344] GROUPBYC = FALSE
+[344] GROUPBYN = 0
+[344] AGGMODE  = COMPLETE
+[344] MAX CARD = 1
+[345] EARLYOUT = LEFT
+[345] ISCANMAX = IGNORE
+[345] FETCHMAX = IGNORE
+[345] MAX CARD = 1
+[346] JN INPUT = OUTER
+[346] ONEFETCH = FALSE
+[346] GROUPBYC = FALSE
+[346] GROUPBYN = 0
+[346] AGGMODE  = COMPLETE
+[346] MAX CARD = 1
+[347] PREFETCH = NONE                
+[347] TABLOCK  = INTENT SHARE
+[347] ROWLOCK  = SHARE (CS/RS)
+[347] TBISOLVL = CURSOR STABILITY
+[347] MAXPAGES = ALL
+[347] SCANDIR  = FORWARD
+[347] SKIP_INS = TRUE
+[347] CUR_COMM = TRUE
+[347] LCKAVOID = TRUE
+[348] JN INPUT = INNER
+[348] PREFETCH = NONE                
+[348] MAXPAGES = ALL
+[348] TABLOCK  = INTENT SHARE
+[348] ROWLOCK  = SHARE (CS/RS)
+[348] TBISOLVL = CURSOR STABILITY
+[348] VISIBLE  = FALSE
+[348] WRAPPING = FALSE
+[348] SPEED    = SLOW
+[348] THROTTLE = FALSE
+[348] SKIP_INS = TRUE
+[348] CUR_COMM = TRUE
+[348] LCKAVOID = TRUE
+[349] PREFETCH = NONE                
+[349] TABLOCK  = INTENT SHARE
+[349] ROWLOCK  = SHARE (CS/RS)
+[349] TBISOLVL = CURSOR STABILITY
+[349] MAXPAGES = ALL
+[349] SCANDIR  = FORWARD
+[349] SKIP_INS = TRUE
+[349] CUR_COMM = TRUE
+[349] LCKAVOID = TRUE
+[350] JN INPUT = INNER
+[351] MAX CARD = 1
+[352] TABLOCK  = INTENT SHARE
+[352] ROWLOCK  = SHARE (CS/RS)
+[352] TBISOLVL = CURSOR STABILITY
+[352] PREFETCH = NONE                
+[352] SCANDIR  = FORWARD
+[352] MAXPAGES = ALL
+[352] VISIBLE  = FALSE
+[352] WRAPPING = FALSE
+[352] SPEED    = SLOW
+[352] THROTTLE = FALSE
+[352] MAX CARD = 1
+[353] CACHEINT = FALSE
+[353] PREFETCH = NONE                
+[353] TABLOCK  = INTENT SHARE
+[353] ROWLOCK  = SHARE (CS/RS)
+[353] TBISOLVL = CURSOR STABILITY
+[353] MAXPAGES = ALL
+[353] SCANDIR  = FORWARD
+[353] SKIP_INS = TRUE
+[353] CUR_COMM = TRUE
+[353] LCKAVOID = TRUE
+[354] CACHEINT = TRUE
+[354] EARLYOUT = NONE
+[354] ISCANMAX = IGNORE
+[354] FETCHMAX = IGNORE
+[355] JN INPUT = OUTER
+[355] TABLOCK  = INTENT SHARE
+[355] ROWLOCK  = SHARE (CS/RS)
+[355] TBISOLVL = CURSOR STABILITY
+[355] PREFETCH = NONE                
+[355] SCANDIR  = FORWARD
+[355] MAXPAGES = ALL
+[355] VISIBLE  = FALSE
+[355] WRAPPING = FALSE
+[355] SPEED    = SLOW
+[355] THROTTLE = FALSE
+[355] MAX CARD = 1
+[356] JN INPUT = INNER
+[356] PREFETCH = SEQUENTIAL,READAHEAD
+[356] MAXPAGES = 1
+[356] TABLOCK  = INTENT SHARE
+[356] ROWLOCK  = SHARE (CS/RS)
+[356] TBISOLVL = CURSOR STABILITY
+[356] VISIBLE  = FALSE
+[356] WRAPPING = FALSE
+[356] SPEED    = SLOW
+[356] THROTTLE = FALSE
+[356] SKIP_INS = TRUE
+[356] CUR_COMM = TRUE
+[356] LCKAVOID = TRUE
+[357] PREFETCH = SEQUENTIAL,READAHEAD
+[357] TABLOCK  = INTENT SHARE
+[357] ROWLOCK  = SHARE (CS/RS)
+[357] TBISOLVL = CURSOR STABILITY
+[357] MAXPAGES = 1
+[357] SCANDIR  = FORWARD
+[357] SKIP_INS = TRUE
+[357] CUR_COMM = TRUE
+[357] LCKAVOID = TRUE
+[358] JN INPUT = INNER
+[358] PREFETCH = SEQUENTIAL,READAHEAD
+[358] MAXPAGES = 1
+[358] TABLOCK  = INTENT SHARE
+[358] ROWLOCK  = SHARE (CS/RS)
+[358] TBISOLVL = CURSOR STABILITY
+[358] VISIBLE  = FALSE
+[358] WRAPPING = FALSE
+[358] SPEED    = SLOW
+[358] THROTTLE = FALSE
+[358] SKIP_INS = TRUE
+[358] CUR_COMM = TRUE
+[358] LCKAVOID = TRUE
+[359] PREFETCH = SEQUENTIAL,READAHEAD
+[359] TABLOCK  = INTENT SHARE
+[359] ROWLOCK  = SHARE (CS/RS)
+[359] TBISOLVL = CURSOR STABILITY
+[359] MAXPAGES = 1
+[359] SCANDIR  = FORWARD
+[359] SKIP_INS = TRUE
+[359] CUR_COMM = TRUE
+[359] LCKAVOID = TRUE
+[360] JN INPUT = INNER
+[360] PREFETCH = SEQUENTIAL          
+[360] MAXPAGES = 1
+[360] TABLOCK  = INTENT SHARE
+[360] ROWLOCK  = SHARE (CS/RS)
+[360] TBISOLVL = CURSOR STABILITY
+[360] VISIBLE  = FALSE
+[360] WRAPPING = FALSE
+[360] SPEED    = SLOW
+[360] THROTTLE = FALSE
+[360] SKIP_INS = TRUE
+[360] CUR_COMM = TRUE
+[360] LCKAVOID = TRUE
+[361] PREFETCH = SEQUENTIAL,READAHEAD
+[361] TABLOCK  = INTENT SHARE
+[361] ROWLOCK  = SHARE (CS/RS)
+[361] TBISOLVL = CURSOR STABILITY
+[361] MAXPAGES = 1
+[361] SCANDIR  = FORWARD
+[361] SKIP_INS = TRUE
+[361] CUR_COMM = TRUE
+[361] LCKAVOID = TRUE
+[362] JN INPUT = INNER
+[362] ONEFETCH = FALSE
+[362] GROUPBYC = TRUE
+[362] GROUPBYN = 3
+[362] AGGMODE  = COMPLETE
+[362] GROUPBYR = 1: Q38.$C0
+[362] GROUPBYR = 2: Q38.IDPRODUTO
+[362] GROUPBYR = 3: Q38.IDSUBPRODUTO
+[363] PREFETCH = NONE                
+[363] SCANDIR  = FORWARD
+[363] MAXPAGES = ALL
+[363] VISIBLE  = FALSE
+[363] WRAPPING = FALSE
+[363] SPEED    = SLOW
+[363] THROTTLE = FALSE
+[364] UNIQUE   = FALSE
+[364] DUPLWARN = FALSE
+[364] NUMROWS  = 13
+[364] KEYS     = 13
+[364] ROWWIDTH = 24.000000
+[364] TEMPSIZE = 32768
+[364] SORTKEY  = 1: Q38.$C0(A)
+[364] SORTKEY  = 2: Q38.IDPRODUTO(A)
+[364] SORTKEY  = 3: Q38.IDSUBPRODUTO(A)
+[366] EARLYOUT = LEFT
+[366] ISCANMAX = IGNORE
+[366] FETCHMAX = IGNORE
+[367] JN INPUT = OUTER
+[367] ONEFETCH = FALSE
+[367] GROUPBYC = TRUE
+[367] GROUPBYN = 4
+[367] AGGMODE  = COMPLETE
+[367] GROUPBYR = 1: Q14.IDPLANILHA
+[367] GROUPBYR = 2: Q14.IDPRODUTO
+[367] GROUPBYR = 3: Q14.IDSUBPRODUTO
+[367] GROUPBYR = 4: Q14.QTDPRODUTO
+[368] PREFETCH = NONE                
+[368] SCANDIR  = FORWARD
+[368] MAXPAGES = ALL
+[368] VISIBLE  = FALSE
+[368] WRAPPING = FALSE
+[368] SPEED    = SLOW
+[368] THROTTLE = FALSE
+[369] UNIQUE   = TRUE
+[369] DUPLWARN = TRUE
+[369] NUMROWS  = 1
+[369] KEYS     = 1
+[369] ROWWIDTH = 28.000000
+[369] TEMPSIZE = 32768
+[369] SORTKEY  = 1: Q13.IDPRODUTO(A)
+[369] SORTKEY  = 2: Q13.IDSUBPRODUTO(A)
+[369] SORTKEY  = 3: Q13.QTDPRODUTO(A)
+[369] SORTKEY  = 4: Q13.IDPLANILHA(A)
+[370] EARLYOUT = RIGHT
+[370] OUTERJN  = RIGHT (ANTI)
+[370] BITFLTR  = 4096
+[370] TEMPSIZE = 32768
+[370] HASHCODE = 24 BIT
+[370] HASHTBSZ = 49
+[370] TUPBLKSZ = 4000
+[371] JN INPUT = OUTER
+[371] PREFETCH = SEQUENTIAL,READAHEAD
+[371] TABLOCK  = INTENT SHARE
+[371] ROWLOCK  = SHARE (CS/RS)
+[371] TBISOLVL = CURSOR STABILITY
+[371] MAXPAGES = 33
+[371] SCANDIR  = FORWARD
+[371] SKIP_INS = TRUE
+[371] CUR_COMM = TRUE
+[371] LCKAVOID = TRUE
+[372] JN INPUT = INNER
+[373] EARLYOUT = NONE
+[373] ISCANMAX = IGNORE
+[373] FETCHMAX = IGNORE
+[373] OUTERJN  = LEFT
+[374] JN INPUT = OUTER
+[374] EARLYOUT = LEFT
+[374] ISCANMAX = IGNORE
+[374] FETCHMAX = IGNORE
+[375] JN INPUT = OUTER
+[375] PREFETCH = NONE                
+[375] SCANDIR  = FORWARD
+[375] MAXPAGES = ALL
+[375] VISIBLE  = FALSE
+[375] WRAPPING = FALSE
+[375] SPEED    = SLOW
+[375] THROTTLE = FALSE
+[376] UNIQUE   = FALSE
+[376] DUPLWARN = FALSE
+[376] NUMROWS  = 1973
+[376] KEYS     = 324
+[376] ROWWIDTH = 28.000000
+[376] TEMPSIZE = 32768
+[376] SORTKEY  = 1: Q8.IDPLANILHA(A)
+[377] TABLOCK  = INTENT SHARE
+[377] ROWLOCK  = SHARE (CS/RS)
+[377] TBISOLVL = CURSOR STABILITY
+[377] PREFETCH = SEQUENTIAL          
+[377] SCANDIR  = FORWARD
+[377] MAXPAGES = ALL
+[377] VISIBLE  = TRUE
+[377] WRAPPING = TRUE
+[377] SPEED    = FAST
+[377] THROTTLE = TRUE
+[377] SKIP_INS = TRUE
+[377] CUR_COMM = TRUE
+[377] LCKAVOID = TRUE
+[378] JN INPUT = INNER
+[378] PREFETCH = NONE                
+[378] MAXPAGES = 1
+[378] TABLOCK  = INTENT SHARE
+[378] ROWLOCK  = SHARE (CS/RS)
+[378] TBISOLVL = CURSOR STABILITY
+[378] VISIBLE  = FALSE
+[378] WRAPPING = FALSE
+[378] SPEED    = SLOW
+[378] THROTTLE = FALSE
+[378] SKIP_INS = TRUE
+[378] CUR_COMM = TRUE
+[378] LCKAVOID = TRUE
+[379] PREFETCH = SEQUENTIAL,READAHEAD
+[379] TABLOCK  = INTENT SHARE
+[379] ROWLOCK  = SHARE (CS/RS)
+[379] TBISOLVL = CURSOR STABILITY
+[379] MAXPAGES = 1
+[379] SCANDIR  = FORWARD
+[379] SKIP_INS = TRUE
+[379] CUR_COMM = TRUE
+[379] LCKAVOID = TRUE
+[380] JN INPUT = INNER
+[380] PREFETCH = NONE                
+[380] MAXPAGES = 1
+[380] TABLOCK  = INTENT SHARE
+[380] ROWLOCK  = SHARE (CS/RS)
+[380] TBISOLVL = CURSOR STABILITY
+[380] VISIBLE  = FALSE
+[380] WRAPPING = FALSE
+[380] SPEED    = SLOW
+[380] THROTTLE = FALSE
+[380] SKIP_INS = TRUE
+[380] CUR_COMM = TRUE
+[380] LCKAVOID = TRUE
+[381] PREFETCH = SEQUENTIAL,READAHEAD
+[381] TABLOCK  = INTENT SHARE
+[381] ROWLOCK  = SHARE (CS/RS)
+[381] TBISOLVL = CURSOR STABILITY
+[381] MAXPAGES = 1
+[381] SCANDIR  = FORWARD
+[381] SKIP_INS = TRUE
+[381] CUR_COMM = TRUE
+[381] LCKAVOID = TRUE
+[382] JN INPUT = INNER
+[382] ONEFETCH = FALSE
+[382] GROUPBYC = TRUE
+[382] GROUPBYN = 0
+[382] AGGMODE  = COMPLETE
+[382] MAX CARD = 1
+[383] PREFETCH = SEQUENTIAL,READAHEAD
+[383] MAXPAGES = 1
+[383] TABLOCK  = INTENT SHARE
+[383] ROWLOCK  = SHARE (CS/RS)
+[383] TBISOLVL = CURSOR STABILITY
+[383] VISIBLE  = FALSE
+[383] WRAPPING = FALSE
+[383] SPEED    = SLOW
+[383] THROTTLE = FALSE
+[383] SKIP_INS = TRUE
+[383] CUR_COMM = TRUE
+[383] LCKAVOID = TRUE
+[384] PREFETCH = SEQUENTIAL,READAHEAD
+[384] TABLOCK  = INTENT SHARE
+[384] ROWLOCK  = SHARE (CS/RS)
+[384] TBISOLVL = CURSOR STABILITY
+[384] MAXPAGES = 1
+[384] SCANDIR  = FORWARD
+[384] SKIP_INS = TRUE
+[384] CUR_COMM = TRUE
+[384] LCKAVOID = TRUE
+[385] ONEFETCH = FALSE
+[385] GROUPBYC = TRUE
+[385] GROUPBYN = 5
+[385] AGGMODE  = COMPLETE
+[385] GROUPBYR = 1: Q34.IDPRODUTO
+[385] GROUPBYR = 2: Q34.IDSUBPRODUTO
+[385] GROUPBYR = 3: Q34.QTDPRODUTO
+[385] GROUPBYR = 4: Q34.$C5
+[385] GROUPBYR = 5: Q34.IDPLANILHA
+[386] PREFETCH = NONE                
+[386] SCANDIR  = FORWARD
+[386] MAXPAGES = ALL
+[386] VISIBLE  = FALSE
+[386] WRAPPING = FALSE
+[386] SPEED    = SLOW
+[386] THROTTLE = FALSE
+[387] UNIQUE   = FALSE
+[387] DUPLWARN = FALSE
+[387] NUMROWS  = 13
+[387] KEYS     = 13
+[387] ROWWIDTH = 64.000000
+[387] TEMPSIZE = 32768
+[387] SORTKEY  = 1: Q34.$C5(A)
+[387] SORTKEY  = 2: Q34.QTDPRODUTO(A)
+[387] SORTKEY  = 3: Q34.IDPRODUTO(A)
+[387] SORTKEY  = 4: Q34.IDPLANILHA(A)
+[387] SORTKEY  = 5: Q34.IDSUBPRODUTO(A)
+[388] EARLYOUT = LEFT
+[388] ISCANMAX = IGNORE
+[388] FETCHMAX = IGNORE
+[389] JN INPUT = OUTER
+[389] EARLYOUT = NONE
+[389] ISCANMAX = IGNORE
+[389] FETCHMAX = IGNORE
+[390] JN INPUT = OUTER
+[390] ONEFETCH = FALSE
+[390] GROUPBYC = TRUE
+[390] GROUPBYN = 6
+[390] AGGMODE  = COMPLETE
+[390] GROUPBYR = 1: Q23.IDPLANILHA
+[390] GROUPBYR = 2: Q23.NUMNOTAREMESSA
+[390] GROUPBYR = 3: Q23.SERIENOTAREMESSA
+[390] GROUPBYR = 4: Q23.IDPRODUTO
+[390] GROUPBYR = 5: Q23.IDSUBPRODUTO
+[390] GROUPBYR = 6: Q23.QTDPRODUTO
+[391] PREFETCH = NONE                
+[391] SCANDIR  = FORWARD
+[391] MAXPAGES = ALL
+[391] VISIBLE  = FALSE
+[391] WRAPPING = FALSE
+[391] SPEED    = SLOW
+[391] THROTTLE = FALSE
+[392] UNIQUE   = FALSE
+[392] DUPLWARN = FALSE
+[392] NUMROWS  = 13
+[392] KEYS     = 13
+[392] ROWWIDTH = 48.000000
+[392] TEMPSIZE = 32768
+[392] SORTKEY  = 1: Q23.IDPRODUTO(A)
+[392] SORTKEY  = 2: Q23.IDSUBPRODUTO(A)
+[392] SORTKEY  = 3: Q23.QTDPRODUTO(A)
+[392] SORTKEY  = 4: Q23.IDPLANILHA(A)
+[392] SORTKEY  = 5: Q23.NUMNOTAREMESSA(A)
+[392] SORTKEY  = 6: Q23.SERIENOTAREMESSA(A)
+[394] EARLYOUT = NONE
+[394] ISCANMAX = IGNORE
+[394] FETCHMAX = IGNORE
+[394] OUTERJN  = LEFT
+[395] JN INPUT = OUTER
+[395] EARLYOUT = LEFT
+[395] ISCANMAX = IGNORE
+[395] FETCHMAX = IGNORE
+[396] JN INPUT = OUTER
+[396] PREFETCH = NONE                
+[396] SCANDIR  = FORWARD
+[396] MAXPAGES = ALL
+[396] VISIBLE  = FALSE
+[396] WRAPPING = FALSE
+[396] SPEED    = SLOW
+[396] THROTTLE = FALSE
+[397] UNIQUE   = FALSE
+[397] DUPLWARN = FALSE
+[397] NUMROWS  = 498
+[397] KEYS     = 324
+[397] ROWWIDTH = 56.000000
+[397] TEMPSIZE = 32768
+[397] SORTKEY  = 1: Q19.IDPLANILHA(A)
+[398] EARLYOUT = NONE
+[398] BITFLTR  = FALSE
+[398] TEMPSIZE = 32768
+[398] HASHCODE = 24 BIT
+[398] HASHTBSZ = 1973
+[398] TUPBLKSZ = 4000
+[399] JN INPUT = OUTER
+[399] TABLOCK  = INTENT SHARE
+[399] ROWLOCK  = SHARE (CS/RS)
+[399] TBISOLVL = CURSOR STABILITY
+[399] PREFETCH = SEQUENTIAL          
+[399] SCANDIR  = FORWARD
+[399] MAXPAGES = ALL
+[399] VISIBLE  = TRUE
+[399] WRAPPING = TRUE
+[399] SPEED    = FAST
+[399] THROTTLE = TRUE
+[399] SKIP_INS = TRUE
+[399] CUR_COMM = TRUE
+[399] LCKAVOID = TRUE
+[400] JN INPUT = INNER
+[400] TABLOCK  = INTENT SHARE
+[400] ROWLOCK  = SHARE (CS/RS)
+[400] TBISOLVL = CURSOR STABILITY
+[400] PREFETCH = SEQUENTIAL          
+[400] SCANDIR  = FORWARD
+[400] MAXPAGES = ALL
+[400] VISIBLE  = TRUE
+[400] WRAPPING = TRUE
+[400] SPEED    = FAST
+[400] THROTTLE = TRUE
+[400] SKIP_INS = TRUE
+[400] CUR_COMM = TRUE
+[400] LCKAVOID = TRUE
+[401] JN INPUT = INNER
+[401] PREFETCH = NONE                
+[401] MAXPAGES = 1
+[401] TABLOCK  = INTENT SHARE
+[401] ROWLOCK  = SHARE (CS/RS)
+[401] TBISOLVL = CURSOR STABILITY
+[401] VISIBLE  = FALSE
+[401] WRAPPING = FALSE
+[401] SPEED    = SLOW
+[401] THROTTLE = FALSE
+[401] SKIP_INS = TRUE
+[401] CUR_COMM = TRUE
+[401] LCKAVOID = TRUE
+[402] PREFETCH = SEQUENTIAL,READAHEAD
+[402] TABLOCK  = INTENT SHARE
+[402] ROWLOCK  = SHARE (CS/RS)
+[402] TBISOLVL = CURSOR STABILITY
+[402] MAXPAGES = 1
+[402] SCANDIR  = FORWARD
+[402] SKIP_INS = TRUE
+[402] CUR_COMM = TRUE
+[402] LCKAVOID = TRUE
+[403] JN INPUT = INNER
+[403] PREFETCH = NONE                
+[403] MAXPAGES = 1
+[403] TABLOCK  = INTENT SHARE
+[403] ROWLOCK  = SHARE (CS/RS)
+[403] TBISOLVL = CURSOR STABILITY
+[403] VISIBLE  = FALSE
+[403] WRAPPING = FALSE
+[403] SPEED    = SLOW
+[403] THROTTLE = FALSE
+[403] SKIP_INS = TRUE
+[403] CUR_COMM = TRUE
+[403] LCKAVOID = TRUE
+[404] PREFETCH = SEQUENTIAL,READAHEAD
+[404] TABLOCK  = INTENT SHARE
+[404] ROWLOCK  = SHARE (CS/RS)
+[404] TBISOLVL = CURSOR STABILITY
+[404] MAXPAGES = 1
+[404] SCANDIR  = FORWARD
+[404] SKIP_INS = TRUE
+[404] CUR_COMM = TRUE
+[404] LCKAVOID = TRUE
+[405] JN INPUT = INNER
+[405] ONEFETCH = FALSE
+[405] GROUPBYC = TRUE
+[405] GROUPBYN = 1
+[405] AGGMODE  = COMPLETE
+[405] GROUPBYR = 1: Q31.IDPLANILHADEVOLUCAO
+[406] EARLYOUT = LEFT
+[406] ISCANMAX = IGNORE
+[406] FETCHMAX = IGNORE
+[407] JN INPUT = OUTER
+[407] PREFETCH = NONE                
+[407] SCANDIR  = FORWARD
+[407] MAXPAGES = ALL
+[407] VISIBLE  = FALSE
+[407] WRAPPING = FALSE
+[407] SPEED    = SLOW
+[407] THROTTLE = FALSE
+[408] UNIQUE   = FALSE
+[408] DUPLWARN = FALSE
+[408] NUMROWS  = 1
+[408] KEYS     = 1
+[408] ROWWIDTH = 28.000000
+[408] TEMPSIZE = 32768
+[408] SORTKEY  = 1: Q30.IDPLANILHADEVOLUCAO(A)
+[409] PREFETCH = SEQUENTIAL,READAHEAD
+[409] MAXPAGES = 1
+[409] TABLOCK  = INTENT SHARE
+[409] ROWLOCK  = SHARE (CS/RS)
+[409] TBISOLVL = CURSOR STABILITY
+[409] VISIBLE  = FALSE
+[409] WRAPPING = FALSE
+[409] SPEED    = SLOW
+[409] THROTTLE = FALSE
+[409] SKIP_INS = TRUE
+[409] CUR_COMM = TRUE
+[409] LCKAVOID = TRUE
+[410] PREFETCH = SEQUENTIAL,READAHEAD
+[410] TABLOCK  = INTENT SHARE
+[410] ROWLOCK  = SHARE (CS/RS)
+[410] TBISOLVL = CURSOR STABILITY
+[410] MAXPAGES = 1
+[410] SCANDIR  = FORWARD
+[410] SKIP_INS = TRUE
+[410] CUR_COMM = TRUE
+[410] LCKAVOID = TRUE
+[411] JN INPUT = INNER
+[411] PREFETCH = NONE                
+[411] MAXPAGES = 1
+[411] TABLOCK  = INTENT SHARE
+[411] ROWLOCK  = SHARE (CS/RS)
+[411] TBISOLVL = CURSOR STABILITY
+[411] VISIBLE  = FALSE
+[411] WRAPPING = FALSE
+[411] SPEED    = SLOW
+[411] THROTTLE = FALSE
+[411] SKIP_INS = TRUE
+[411] CUR_COMM = TRUE
+[411] LCKAVOID = TRUE
+[412] PREFETCH = SEQUENTIAL,READAHEAD
+[412] TABLOCK  = INTENT SHARE
+[412] ROWLOCK  = SHARE (CS/RS)
+[412] TBISOLVL = CURSOR STABILITY
+[412] MAXPAGES = 1
+[412] SCANDIR  = FORWARD
+[412] SKIP_INS = TRUE
+[412] CUR_COMM = TRUE
+[412] LCKAVOID = TRUE
+[413] JN INPUT = INNER
+[413] ONEFETCH = FALSE
+[413] GROUPBYC = TRUE
+[413] GROUPBYN = 0
+[413] AGGMODE  = COMPLETE
+[413] MAX CARD = 1
+[414] PREFETCH = SEQUENTIAL,READAHEAD
+[414] MAXPAGES = 1
+[414] TABLOCK  = INTENT SHARE
+[414] ROWLOCK  = SHARE (CS/RS)
+[414] TBISOLVL = CURSOR STABILITY
+[414] VISIBLE  = FALSE
+[414] WRAPPING = FALSE
+[414] SPEED    = SLOW
+[414] THROTTLE = FALSE
+[414] SKIP_INS = TRUE
+[414] CUR_COMM = TRUE
+[414] LCKAVOID = TRUE
+[415] PREFETCH = SEQUENTIAL,READAHEAD
+[415] TABLOCK  = INTENT SHARE
+[415] ROWLOCK  = SHARE (CS/RS)
+[415] TBISOLVL = CURSOR STABILITY
+[415] MAXPAGES = 1
+[415] SCANDIR  = FORWARD
+[415] SKIP_INS = TRUE
+[415] CUR_COMM = TRUE
+[415] LCKAVOID = TRUE
+[416] JN INPUT = INNER
+[416] EARLYOUT = NONE
+[416] ISCANMAX = IGNORE
+[416] FETCHMAX = IGNORE
+[417] JN INPUT = OUTER
+[417] EARLYOUT = NONE
+[417] ISCANMAX = IGNORE
+[417] FETCHMAX = IGNORE
+[418] JN INPUT = OUTER
+[418] TABLOCK  = INTENT SHARE
+[418] ROWLOCK  = SHARE (CS/RS)
+[418] TBISOLVL = CURSOR STABILITY
+[418] PREFETCH = NONE                
+[418] SCANDIR  = FORWARD
+[418] MAXPAGES = ALL
+[418] VISIBLE  = TRUE
+[418] WRAPPING = TRUE
+[418] SPEED    = SLOW
+[418] THROTTLE = TRUE
+[418] MAX CARD = 1
+[419] JN INPUT = INNER
+[419] PREFETCH = NONE                
+[419] SCANDIR  = FORWARD
+[419] MAXPAGES = ALL
+[419] VISIBLE  = FALSE
+[419] WRAPPING = FALSE
+[419] SPEED    = SLOW
+[419] THROTTLE = FALSE
+[420] SLOWMAT  = FALSE
+[420] CSETEMP  = FALSE
+[420] TEMPSIZE = 32768
+[421] EARLYOUT = LEFT
+[421] ISCANMAX = IGNORE
+[421] FETCHMAX = IGNORE
+[422] JN INPUT = OUTER
+[422] PREFETCH = SEQUENTIAL          
+[422] MAXPAGES = 1
+[422] TABLOCK  = INTENT SHARE
+[422] ROWLOCK  = SHARE (CS/RS)
+[422] TBISOLVL = CURSOR STABILITY
+[422] VISIBLE  = FALSE
+[422] WRAPPING = FALSE
+[422] SPEED    = SLOW
+[422] THROTTLE = FALSE
+[422] SKIP_INS = TRUE
+[422] CUR_COMM = TRUE
+[422] LCKAVOID = TRUE
+[423] PREFETCH = NONE                
+[423] TABLOCK  = INTENT SHARE
+[423] ROWLOCK  = SHARE (CS/RS)
+[423] TBISOLVL = CURSOR STABILITY
+[423] MAXPAGES = ALL
+[423] SCANDIR  = FORWARD
+[423] SKIP_INS = TRUE
+[423] CUR_COMM = TRUE
+[423] LCKAVOID = TRUE
+[424] JN INPUT = INNER
+[424] PREFETCH = NONE                
+[424] MAXPAGES = 1
+[424] TABLOCK  = INTENT SHARE
+[424] ROWLOCK  = SHARE (CS/RS)
+[424] TBISOLVL = CURSOR STABILITY
+[424] VISIBLE  = FALSE
+[424] WRAPPING = FALSE
+[424] SPEED    = SLOW
+[424] THROTTLE = FALSE
+[424] SKIP_INS = TRUE
+[424] CUR_COMM = TRUE
+[424] LCKAVOID = TRUE
+[425] PREFETCH = NONE                
+[425] TABLOCK  = INTENT SHARE
+[425] ROWLOCK  = SHARE (CS/RS)
+[425] TBISOLVL = CURSOR STABILITY
+[425] MAXPAGES = ALL
+[425] SCANDIR  = FORWARD
+[425] SKIP_INS = TRUE
+[425] CUR_COMM = TRUE
+[425] LCKAVOID = TRUE
+[426] JN INPUT = INNER
+[426] PREFETCH = NONE                
+[426] MAXPAGES = 1
+[426] TABLOCK  = INTENT SHARE
+[426] ROWLOCK  = SHARE (CS/RS)
+[426] TBISOLVL = CURSOR STABILITY
+[426] VISIBLE  = FALSE
+[426] WRAPPING = FALSE
+[426] SPEED    = SLOW
+[426] THROTTLE = FALSE
+[426] SKIP_INS = TRUE
+[426] CUR_COMM = TRUE
+[426] LCKAVOID = TRUE
+[427] NUMROWS  = 2
+[428] UNIQUE   = TRUE
+[428] DUPLWARN = TRUE
+[428] NUMROWS  = 2
+[428] KEYS     = 2
+[428] ROWWIDTH = 20.000000
+[428] TEMPSIZE = 32768
+[428] SORTKEY  = 1: Q463.$RID$(A)
+[429] PREFETCH = SEQUENTIAL,READAHEAD
+[429] TABLOCK  = INTENT NONE
+[429] ROWLOCK  = NONE
+[429] TBISOLVL = CURSOR STABILITY
+[429] MAXPAGES = 1
+[429] SCANDIR  = FORWARD
+[429] SKIP_INS = TRUE
+[429] CUR_COMM = TRUE
+[429] UR_EXTRA = TRUE
+[429] LCKAVOID = TRUE
+[430] JN INPUT = INNER
+[430] PREFETCH = NONE                
+[430] TABLOCK  = INTENT SHARE
+[430] ROWLOCK  = SHARE (CS/RS)
+[430] TBISOLVL = CURSOR STABILITY
+[430] MAXPAGES = ALL
+[430] SCANDIR  = FORWARD
+[430] SKIP_INS = TRUE
+[430] CUR_COMM = TRUE
+[430] LCKAVOID = TRUE
+[431] JN INPUT = INNER
+[431] PREFETCH = NONE                
+[431] MAXPAGES = 1
+[431] TABLOCK  = INTENT SHARE
+[431] ROWLOCK  = SHARE (CS/RS)
+[431] TBISOLVL = CURSOR STABILITY
+[431] VISIBLE  = FALSE
+[431] WRAPPING = FALSE
+[431] SPEED    = SLOW
+[431] THROTTLE = FALSE
+[431] SKIP_INS = TRUE
+[431] CUR_COMM = TRUE
+[431] LCKAVOID = TRUE
+[432] PREFETCH = SEQUENTIAL,READAHEAD
+[432] TABLOCK  = INTENT SHARE
+[432] ROWLOCK  = SHARE (CS/RS)
+[432] TBISOLVL = CURSOR STABILITY
+[432] MAXPAGES = 1
+[432] SCANDIR  = FORWARD
+[432] SKIP_INS = TRUE
+[432] CUR_COMM = TRUE
+[432] LCKAVOID = TRUE
+[433] JN INPUT = INNER
+[433] PREFETCH = SEQUENTIAL,READAHEAD
+[433] MAXPAGES = 1
+[433] TABLOCK  = INTENT SHARE
+[433] ROWLOCK  = SHARE (CS/RS)
+[433] TBISOLVL = CURSOR STABILITY
+[433] VISIBLE  = FALSE
+[433] WRAPPING = FALSE
+[433] SPEED    = SLOW
+[433] THROTTLE = FALSE
+[433] SKIP_INS = TRUE
+[433] CUR_COMM = TRUE
+[433] LCKAVOID = TRUE
+[434] PREFETCH = SEQUENTIAL,READAHEAD
+[434] TABLOCK  = INTENT SHARE
+[434] ROWLOCK  = SHARE (CS/RS)
+[434] TBISOLVL = CURSOR STABILITY
+[434] MAXPAGES = 1
+[434] SCANDIR  = FORWARD
+[434] SKIP_INS = TRUE
+[434] CUR_COMM = TRUE
+[434] LCKAVOID = TRUE
+[435] JN INPUT = INNER
+[435] PREFETCH = SEQUENTIAL,READAHEAD
+[435] MAXPAGES = 1
+[435] TABLOCK  = INTENT SHARE
+[435] ROWLOCK  = SHARE (CS/RS)
+[435] TBISOLVL = CURSOR STABILITY
+[435] VISIBLE  = FALSE
+[435] WRAPPING = FALSE
+[435] SPEED    = SLOW
+[435] THROTTLE = FALSE
+[435] SKIP_INS = TRUE
+[435] CUR_COMM = TRUE
+[435] LCKAVOID = TRUE
+[436] PREFETCH = SEQUENTIAL,READAHEAD
+[436] TABLOCK  = INTENT SHARE
+[436] ROWLOCK  = SHARE (CS/RS)
+[436] TBISOLVL = CURSOR STABILITY
+[436] MAXPAGES = 1
+[436] SCANDIR  = FORWARD
+[436] SKIP_INS = TRUE
+[436] CUR_COMM = TRUE
+[436] LCKAVOID = TRUE

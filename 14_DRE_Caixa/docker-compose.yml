@@ -1,0 +1,43 @@
+# DRE em regime de caixa: um container de banco (PostgreSQL) e um da aplicacao (API + web + ETL).
+# Uso: copie .env.example para .env, preencha as senhas e rode:  docker compose up -d --build
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: dre-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${PG_DATABASE:-dre_caixa}
+      POSTGRES_USER: ${PG_USER:-dre}
+      POSTGRES_PASSWORD: ${PG_PASSWORD:?defina PG_PASSWORD no arquivo .env}
+      TZ: ${TZ:-America/Cuiaba}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # schema criado na primeira subida; a aplicacao tambem o aplica (idempotente) a cada start
+      - ./app/sql/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    # Sem portas publicadas: o banco so e acessivel pela rede interna do compose.
+    # Para consultar de fora, descomente:
+    # ports: ["127.0.0.1:5433:5432"]
+
+  app:
+    build: .
+    container_name: dre-app
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file: .env
+    environment:
+      PG_HOST: db
+      PG_PORT: "5432"
+      APP_SECRET_KEY: ${APP_SECRET_KEY:?defina APP_SECRET_KEY no arquivo .env (veja .env.example)}
+    ports:
+      # Somente esta maquina enquanto nao houver login. Para a rede, defina APP_BIND=0.0.0.0 no .env
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8080}:8000"
+
+volumes:
+  pgdata:

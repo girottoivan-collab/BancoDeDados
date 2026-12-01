@@ -1,0 +1,23 @@
+{
+  "contexto": [
+    {
+      "CAPTURA": "2026-11-09 11:11:40.779567",
+      "ISOLAMENTO": "  "
+    }
+  ],
+  "original": {
+    "custo_total": 618356.5625,
+    "seconds": 18.1074865,
+    "linhas": 16206
+  },
+  "union_all": {
+    "custo_total": 693371.1875,
+    "seconds": 41.0995652,
+    "linhas": 16206
+  },
+  "comparacao_multiconjunto": {
+    "somente_original": 0,
+    "somente_union_all": 0
+  },
+  "limite": "Comparacao da etapa alterada em execucoes sequenciais sob isolamento da sessao; sem snapshot imutavel e sem execucao integral do relatorio. Empates de data podem tornar ROW_NUMBER nao deterministico."
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DRE Caixa</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Cpath d='M8 22V10m6 12V14m6 8V8m4 14' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo" aria-hidden="true"></span><div><h1>DRE em regime de caixa</h1><p id="subtitulo">Carregando…</p></div></div>
+    <div class="actions">
+      <button id="btn-expandir" class="btn" type="button">Expandir tudo</button>
+      <button id="btn-recolher" class="btn" type="button">Recolher</button>
+      <button id="btn-csv" class="btn" type="button">Exportar CSV</button>
+      <a class="btn" href="/admin.html">Administração</a>
+      <button id="btn-tema" class="btn icon" type="button" aria-label="Alternar tema" title="Alternar tema">◐</button>
+    </div>
+  </header>
+
+  <form id="filtros" class="filters" autocomplete="off">
+    <label>De <input type="date" id="f-inicio" required></label>
+    <label>Até <input type="date" id="f-fim" required></label>
+    <label>Visão
+      <select id="f-visao">
+        <option value="mensal">Mensal</option>
+        <option value="total">Total do período</option>
+        <option value="diaria">Diária (até 93 dias)</option>
+      </select>
+    </label>
+    <fieldset id="f-empresas"><legend>Empresas</legend></fieldset>
+    <button class="btn primary" type="submit">Aplicar</button>
+  </form>
+
+  <section class="kpis" id="kpis" aria-live="polite"></section>
+
+  <main>
+    <div id="aviso" class="aviso" hidden></div>
+    <div class="table-wrap">
+      <table id="dre" role="treegrid" aria-label="DRE em regime de caixa">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="rodape" id="rodape"></p>
+  </main>
+
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div><h2 id="drawer-titulo">Lançamentos</h2><p id="drawer-sub"></p></div>
+      <button id="drawer-fechar" class="btn icon" type="button" aria-label="Fechar">✕</button>
+    </div>
+    <div class="drawer-body"><table id="lanc"><thead></thead><tbody></tbody></table>
+      <button id="lanc-mais" class="btn" type="button" hidden>Carregar mais</button></div>
+  </aside>
+  <div id="scrim" class="scrim" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

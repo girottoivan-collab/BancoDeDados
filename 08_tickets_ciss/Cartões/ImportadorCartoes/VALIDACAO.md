@@ -1,4 +1,28 @@
-# Validação — 22/10/2026
+# Validação — atualizado em 29/10/2026
+
+## SP V9 / release de banco 1.3.4 - 29/10/2026
+
+- 43 verificações da comparação normal/invertida e remoção de zeros à esquerda: zeros na planilha, no retorno ou em ambos, códigos alfanuméricos, zeros internos preservados, case sensitivity, código zero, nulos/vazios, autorização com mais de 18 caracteres por zeros iniciais e proteção de conversão numérica.
+- SELECT e UPDATE usam o mesmo critério. Dados originais mantidos em AUTORIZACAO/NSU no histórico e em IDAUTORIZACAO no retorno; somente CODTERMINAL é alterado.
+- Mais 22 verificações das regras anteriores, 13 de concorrência/checkpoint/commit de 100 e 9 da release consolidada: total de 87 verificações aprovadas no DB2.
+- Todos os testes executados em objetos isolados, removidos ao final. Nenhuma definição real da SP ou movimento real alterado; implantação no ambiente de destino permanece manual.
+- V8 e releases anteriores preservadas. Arquivos novos: `sql/17_procedure_v9_autorizacao_sem_zeros.sql` e `sql/releases/objetos_v1.3.4.sql`. Aplicativo não exige alteração; continua sem DDL.
+- Documentado o efeito da expressão de normalização no plano de acesso, para revisão no ambiente operacional que já apresentou lentidão. Nenhum índice criado automaticamente.
+
+## Reabertura dos status 3 - 23/10/2026
+
+- `sql/16_reabrir_status3_pendentes.sql`: 16 verificações DB2 em tabelas isoladas com identity real, chave de origem e FK de importação.
+- Confirmados transferência apenas de status 3, preservação dos demais status/pendentes, novos IDs gerados, conservação de valor/dados/origem/data de importação e repetição sem duplicação.
+- Conflito de origem, FK inválida, execução ativa e disputa pelo checkpoint recusados com rollback; timeout anterior restaurado.
+- Nenhum registro real reaberto. O arquivo foi gerado para execução manual no ambiente de destino e não chama a SP.
+
+## SP V8 / release de banco 1.3.3 - 23/10/2026
+
+- 25 verificações específicas de autorização/NSU invertidos: busca normal preservada, inversão exige as duas comparações, CNPJ/valor obrigatórios em ambos os ramos, zeros iniciais, autorização alfanumérica, limite/overflow DECIMAL(18,0), literal case sensitive, múltiplos retornos e rollback por linha.
+- Um retorno que atende aos dois ramos do OR é contado/atualizado somente uma vez. Retornos distintos de cada ramo são contabilizados corretamente.
+- Mais 22 verificações das regras anteriores, 13 de concorrência/checkpoint/commit de 100 e 9 da release completa, totalizando 69 verificações aprovadas no DB2.
+- Testes executados somente em objetos isolados no BIGSM, removidos ao final; nenhum movimento real processado nem definição real da SP alterada. O ambiente operacional informado pelo usuário é outro e requer implantação manual.
+- V7 e release 1.3.2 preservadas. Nova SP: `sql/15_procedure_v8_autorizacao_nsu_invertidos.sql`. Release consolidada: `sql/releases/objetos_v1.3.3.sql`. O aplicativo permanece sem DDL.
 
 ## Versão 1.3.2 - implantação separada do aplicativo - 22/10/2026
 

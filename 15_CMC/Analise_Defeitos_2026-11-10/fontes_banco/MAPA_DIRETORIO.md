@@ -1,0 +1,41 @@
+# Fontes instaladas no FERRARI
+
+Exportacao somente leitura do catalogo Db2 em 10/11/2026. Nenhum arquivo foi implantado.
+
+- SP_PROCESSA_CUSTO_MEDIO_COMPRA_CMC.sql
+- SP_PROCESSA_CUSTO_MEDIO_COMPRA_CMC_ALL.sql
+- SP_PROCESSA_CUSTO_MEDIO_EMPRESA.sql
+- TR_ATCMC_FILA_AD.sql
+- TR_ATCMC_FILA_AI.sql
+- TR_ATCMC_FILA_AU.sql
+- TR_ESTSIN_CUSTOMEDIO_AD.sql
+- TR_ESTSIN_CUSTOMEDIO_AI.sql
+- TR_ESTSIN_CUSTOMEDIO_AU.sql
+- UF_BUSCACUSTOMEDIO.sql
+- UF_BUSCACUSTOMEDIOATUAL.sql
+- UF_CALCULADORA_CMC.sql
+- UF_SALDOEST_DTPOSICAO_CMC.sql
+- UF_TPOPERACAO_CMC.sql
+- VALIDA_CTR_CMC.sql
+
+## Inventario validado em 2026-12-01
+
+Arquivos versionados ou preparados para versionamento; arquivos locais ignorados nao sao listados.
+
+### Arquivos
+
+- `SP_PROCESSA_CUSTO_MEDIO_COMPRA_CMC.sql`
+- `SP_PROCESSA_CUSTO_MEDIO_COMPRA_CMC_ALL.sql`
+- `SP_PROCESSA_CUSTO_MEDIO_EMPRESA.sql`
+- `TR_ATCMC_FILA_AD.sql`
+- `TR_ATCMC_FILA_AI.sql`
+- `TR_ATCMC_FILA_AU.sql`
+- `TR_ESTSIN_CUSTOMEDIO_AD.sql`
+- `TR_ESTSIN_CUSTOMEDIO_AI.sql`
+- `TR_ESTSIN_CUSTOMEDIO_AU.sql`
+- `UF_BUSCACUSTOMEDIO.sql`
+- `UF_BUSCACUSTOMEDIOATUAL.sql`
+- `UF_CALCULADORA_CMC.sql`
+- `UF_SALDOEST_DTPOSICAO_CMC.sql`
+- `UF_TPOPERACAO_CMC.sql`
+- `VALIDA_CTR_CMC.sql`

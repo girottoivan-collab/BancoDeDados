@@ -118,6 +118,24 @@ adiciona, por nota, data, número, série, CST PIS/COFINS, valores de IPI, frete
 acessórios, descontos e acréscimos de `ESTOQUE_ANALITICO`, além de desconto,
 frete, seguro, outros, IPI, ICMS-ST e PMVAST do XML.
 
+## Validação independente da fonte
+
+`VALIDACAO_FONTE_TRIBUTACAO_FORNECEDOR.sql` é uma consulta independente por
+fornecedor e tributação/CST. Ela retorna perfil de Produtor Rural, Regime
+Federal, `TOTAL_NOTAS`, `NOTAS_CAD`, `NOTAS_XML`, `NOTAS_MISTO` e os três
+percentuais. Uma nota com mais de um tipo tributário é apresentada pela
+combinação ordenada dos CSTs distintos, por exemplo `40-41`, `40-50` ou
+`40-41-50-90`. As fontes sempre obedecem:
+
+Os filtros adicionais são `:RA_CST` (CST via `MOD(IDSITTRIB, 100)`),
+`:RA_PRODUTOR_RURAL` (`T`, `F` ou vazio) e `:RA_REGIME_FEDERAL`, utilizado
+diretamente em `IN (:RA_REGIME_FEDERAL)` para receber a lista de regimes.
+`TOTAL_NOTAS_RETORNADAS` traz o total de notas após todos os filtros para
+permitir cálculos de representatividade. `TOTAL_NOTAS_FORNECEDOR` soma os
+tipos retornados para o mesmo fornecedor, também após os filtros aplicados.
+
+`NOTAS_CAD + NOTAS_XML + NOTAS_MISTO = TOTAL_NOTAS`.
+
 ## Origem e escopo
 
 - Banco: `NOPONTO`.

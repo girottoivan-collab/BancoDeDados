@@ -1,20 +1,21 @@
-﻿# Mapa do diretorio 14_DRE_Caixa
+# Mapa do diretorio 14_DRE_Caixa
 
-## Objetivo
+## Inventario validado em 2026-12-01
 
-Consultas e estudos de DRE de caixa.
+Arquivos versionados ou preparados para versionamento; arquivos locais ignorados nao sao listados.
 
-## Subdiretorios imediatos
+### Arquivos
 
-- Nenhum subdiretorio imediato.
+- `.env.example`
+- `.gitignore`
+- `Dockerfile`
+- `Insert_DRE_DETALHES_20102026.sql`
+- `PROJETO_DRE_CAIXA.md`
+- `README.md`
+- `SELECT ANALITICO (2).txt`
+- `SELECT SINTETICO (1).txt`
+- `docker-compose.yml`
 
-## Arquivos imediatos
+### Subdiretorios
 
-- `DRE_Novo.sql`: Script SQL de consulta, DDL, DML, function, trigger, view ou procedure.
-- `DRE_Novo_sintetico_totais.sql`: Script SQL de consulta, DDL, DML, function, trigger, view ou procedure.
-- `MAPA_DIRETORIO.md`: Mapa local do diretorio.
-
-## Regras locais
-
-- Atualize este mapa quando arquivos ou subpastas deste diretorio forem adicionados, removidos ou renomeados.
-- Mantenha arquivos relacionados ao mesmo assunto juntos para facilitar busca e versionamento.
+- `app`
